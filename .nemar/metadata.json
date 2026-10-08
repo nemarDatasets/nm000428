@@ -1,0 +1,112 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Elahian, Bahareh": {},
+    "Lado, Nathan": {},
+    "Misra, Amrit": {},
+    "Moxon, Karen": {},
+    "Fried, Itzhak": {},
+    "Sharan, Ashwini": {},
+    "Yeasin, Mohammed": {},
+    "Staba, Richard": {},
+    "Bragin, Anatol": {},
+    "Avoli, Massimo": {},
+    "Sperling, Michael": {},
+    "Weiss, Shennan": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.1245217",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1002/ana.25325",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000428",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000428",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "NIH",
+      "award_number": "R01 NS033310"
+    },
+    {
+      "funder_name": "Commonwealth Universal Research Enhancement program",
+      "award_number": "4100077067"
+    },
+    {
+      "funder_name": "NIH",
+      "award_number": "K23 NS094633"
+    },
+    {
+      "funder_name": "NIH",
+      "award_number": "R01 NS084017"
+    },
+    {
+      "funder_name": "NIH",
+      "award_number": "NS033221"
+    }
+  ],
+  "title": "Microelectrode LFP during spontaneous low-voltage fast onset seizures in mesial temporal lobe epilepsy (Elahian et al., 2018)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "38.96 GB (543 files)"
+  ],
+  "formats": [
+    ".csv",
+    ".eeg",
+    ".json",
+    ".m",
+    ".mat",
+    ".png",
+    ".py",
+    ".rtf",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".xlsx"
+  ],
+  "description": "Microelectrode local field potential recordings from Behnke-Fried combined macro-/micro-depth electrodes in patients with medically refractory mesial temporal lobe epilepsy, captured during spontaneous seizures with low-voltage fast onset. Data were collected at UCLA and Thomas Jefferson University and accompany a study showing that such seizures begin with increased interneuron firing. This BIDS dataset repackages the raw microelectrode signals from the Zenodo release as long peri-ictal recordings and shorter spike-sorting clips.",
+  "methods_description": "Wide-bandwidth (0.001-8 kHz) LFPs were recorded from microelectrode contacts at 40 kS/s with an Atlas system (Neuralynx). Some recordings used Cheetah (Neuralynx) or NeuroPort (Blackrock) systems at roughly 28-30 kS/s. Units were sorted with Wave_clus after 300-3000 Hz filtering. The original MATLAB vectors were converted losslessly to BrainVision format.",
+  "keywords": [
+    {
+      "term": "local field potential"
+    },
+    {
+      "term": "microelectrode"
+    },
+    {
+      "term": "low-voltage fast seizure onset"
+    },
+    {
+      "term": "interneurons"
+    },
+    {
+      "term": "Epilepsy, Temporal Lobe",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004833"
+    },
+    {
+      "term": "intracranial EEG"
+    }
+  ],
+  "source_hash": "870b3acd8dc1613438110fae1ccecfc31023c596bdf520c590c3636b6cf4d9cc"
+}

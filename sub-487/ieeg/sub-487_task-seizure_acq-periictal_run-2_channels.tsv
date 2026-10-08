@@ -1,0 +1,24 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+LA1	SEEG	µV	n/a	n/a	40000.0	n/a	LA	good	n/a	microelectrode LFP; left amygdala
+LA2	SEEG	µV	n/a	n/a	40000.0	n/a	LA	good	n/a	microelectrode LFP; left amygdala
+LA3	SEEG	µV	n/a	n/a	40000.0	n/a	LA	good	n/a	microelectrode LFP; left amygdala
+LA4	SEEG	µV	n/a	n/a	40000.0	n/a	LA	good	n/a	microelectrode LFP; left amygdala
+LA5	SEEG	µV	n/a	n/a	40000.0	n/a	LA	good	n/a	microelectrode LFP; left amygdala
+LA6	SEEG	µV	n/a	n/a	40000.0	n/a	LA	good	n/a	microelectrode LFP; left amygdala
+LA7	SEEG	µV	n/a	n/a	40000.0	n/a	LA	good	n/a	microelectrode LFP; left amygdala
+LA8	SEEG	µV	n/a	n/a	40000.0	n/a	LA	good	n/a	microelectrode LFP; left amygdala
+LAH1	SEEG	µV	n/a	n/a	40000.0	n/a	LAH	good	n/a	microelectrode LFP; left anterior hippocampus
+LAH2	SEEG	µV	n/a	n/a	40000.0	n/a	LAH	good	n/a	microelectrode LFP; left anterior hippocampus
+LAH3	SEEG	µV	n/a	n/a	40000.0	n/a	LAH	good	n/a	microelectrode LFP; left anterior hippocampus
+LAH4	SEEG	µV	n/a	n/a	40000.0	n/a	LAH	good	n/a	microelectrode LFP; left anterior hippocampus
+LAH5	SEEG	µV	n/a	n/a	40000.0	n/a	LAH	good	n/a	microelectrode LFP; left anterior hippocampus
+LAH7	SEEG	µV	n/a	n/a	40000.0	n/a	LAH	good	n/a	microelectrode LFP; left anterior hippocampus
+LAH8	SEEG	µV	n/a	n/a	40000.0	n/a	LAH	good	n/a	microelectrode LFP; left anterior hippocampus
+LEC1	SEEG	µV	n/a	n/a	40000.0	n/a	LEC	good	n/a	microelectrode LFP; left entorhinal cortex
+LEC2	SEEG	µV	n/a	n/a	40000.0	n/a	LEC	good	n/a	microelectrode LFP; left entorhinal cortex
+LEC3	SEEG	µV	n/a	n/a	40000.0	n/a	LEC	good	n/a	microelectrode LFP; left entorhinal cortex
+LEC4	SEEG	µV	n/a	n/a	40000.0	n/a	LEC	good	n/a	microelectrode LFP; left entorhinal cortex
+LEC5	SEEG	µV	n/a	n/a	40000.0	n/a	LEC	good	n/a	microelectrode LFP; left entorhinal cortex
+LEC6	SEEG	µV	n/a	n/a	40000.0	n/a	LEC	good	n/a	microelectrode LFP; left entorhinal cortex
+LEC7	SEEG	µV	n/a	n/a	40000.0	n/a	LEC	good	n/a	microelectrode LFP; left entorhinal cortex
+LEC8	SEEG	µV	n/a	n/a	40000.0	n/a	LEC	good	n/a	microelectrode LFP; left entorhinal cortex

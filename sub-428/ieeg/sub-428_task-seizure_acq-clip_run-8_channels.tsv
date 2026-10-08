@@ -1,0 +1,4 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+CSC36	SEEG	n/a	n/a	n/a	30000.0	n/a	CSC	good	n/a	Wave_clus input clip; integer A/D counts as released (scale to uV not stated); source WC_in_36_b428.mat
+CSC37	SEEG	n/a	n/a	n/a	30000.0	n/a	CSC	good	n/a	Wave_clus input clip; integer A/D counts as released (scale to uV not stated); source WC_in_37_b428.mat
+CSC40	SEEG	n/a	n/a	n/a	30000.0	n/a	CSC	good	n/a	Wave_clus input clip; integer A/D counts as released (scale to uV not stated); source WC_in_40_b428.mat

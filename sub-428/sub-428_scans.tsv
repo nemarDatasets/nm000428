@@ -1,0 +1,10 @@
+filename	acq_time	source_group	segment	source_files
+ieeg/sub-428_task-seizure_acq-clip_run-1_ieeg.vhdr	n/a	WC_in*428	clip (sz)	WC_in_41428.mat;WC_in_43428.mat
+ieeg/sub-428_task-seizure_acq-clip_run-2_ieeg.vhdr	n/a	WC_in*428	clip (sz)	WC_in_45428.mat
+ieeg/sub-428_task-seizure_acq-clip_run-3_ieeg.vhdr	n/a	WC_in*a428	clip (a)	WC_in_46_a428.mat
+ieeg/sub-428_task-seizure_acq-clip_run-4_ieeg.vhdr	n/a	WC_in*a428	clip (a)	WC_in_37_a428.mat
+ieeg/sub-428_task-seizure_acq-clip_run-5_ieeg.vhdr	n/a	WC_in*a428	clip (a)	WC_in_35_a428.mat;WC_in_36_a428.mat
+ieeg/sub-428_task-seizure_acq-clip_run-6_ieeg.vhdr	n/a	WC_in*b428	clip (b)	WC_in_46_b428.mat;WC_in_48_b428.mat
+ieeg/sub-428_task-seizure_acq-clip_run-7_ieeg.vhdr	n/a	WC_in*b428	clip (b)	WC_in_33_b428.mat;WC_in_34_b428.mat;WC_in_35_b428.mat;WC_in_39_b428.mat
+ieeg/sub-428_task-seizure_acq-clip_run-8_ieeg.vhdr	n/a	WC_in*b428	clip (b)	WC_in_36_b428.mat;WC_in_37_b428.mat;WC_in_40_b428.mat
+ieeg/sub-428_task-seizure_acq-clip_run-9_ieeg.vhdr	n/a	WC_in*b428	clip (b)	WC_in_38_b428.mat

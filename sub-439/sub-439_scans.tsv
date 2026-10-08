@@ -1,0 +1,11 @@
+filename	acq_time	source_group	segment	source_files
+ieeg/sub-439_task-seizure_acq-clip_run-1_ieeg.vhdr	n/a	WC_in*439	clip (sz)	WC_in_10439.mat
+ieeg/sub-439_task-seizure_acq-clip_run-2_ieeg.vhdr	n/a	WC_in*439	clip (sz)	WC_in_13439.mat;WC_in_14439.mat;WC_in_15439.mat
+ieeg/sub-439_task-seizure_acq-clip_run-3_ieeg.vhdr	n/a	WC_in*439	clip (sz)	WC_in_12439.mat
+ieeg/sub-439_task-seizure_acq-clip_run-4_ieeg.vhdr	n/a	WC_in*439	clip (sz)	WC_in_11439.mat
+ieeg/sub-439_task-seizure_acq-clip_run-5_ieeg.vhdr	n/a	WC_in*439	clip (sz)	WC_in_16439.mat
+ieeg/sub-439_task-seizure_acq-clip_run-6_ieeg.vhdr	n/a	WC_in*439	clip (sz)	WC_in_6439.mat
+ieeg/sub-439_task-seizure_acq-clip_run-7_ieeg.vhdr	n/a	WC_in*439	clip (sz)	WC_in_27439.mat
+ieeg/sub-439_task-seizure_acq-clip_run-8_ieeg.vhdr	n/a	WC_in*439	clip (sz)	WC_in_3439.mat
+ieeg/sub-439_task-seizure_acq-clip_run-9_ieeg.vhdr	n/a	WC_in*439	clip (sz)	WC_in_7439.mat
+ieeg/sub-439_task-seizure_acq-clip_run-10_ieeg.vhdr	n/a	WC_in*439	clip (sz)	WC_in_32439.mat;WC_in_49439.mat

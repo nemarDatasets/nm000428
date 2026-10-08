@@ -1,0 +1,5 @@
+{
+  "iEEGCoordinateSystem": "Other",
+  "iEEGCoordinateUnits": "n/a",
+  "iEEGCoordinateSystemDescription": "No electrode coordinates are released. x, y, z = n/a; anatomical_label from the electrode-name abbreviations defined in the article figure legends (n/a where the article does not define the abbreviation or the channel is only numbered)."
+}

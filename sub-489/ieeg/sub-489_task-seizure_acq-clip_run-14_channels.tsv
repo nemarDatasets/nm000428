@@ -1,0 +1,2 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+RAH6	SEEG	n/a	n/a	n/a	40000.0	n/a	RAH	good	n/a	Wave_clus input clip; integer A/D counts as released (other clips of this patient equal counts x 3000/32768 uV of the long recording; not verifiable for this one); source 489_2wave_in_RAH6.mat; right anterior hippocampus

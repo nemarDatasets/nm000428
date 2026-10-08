@@ -1,0 +1,2 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+CSC14	SEEG	µV	n/a	n/a	32556.0	n/a	CSC	good	n/a	Wave_clus input clip; float values on a 1000/32768 uV grid (written losslessly as counts x 1000/32768 uV); source WC_in_14TJU-492.mat

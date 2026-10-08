@@ -1,0 +1,8 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+LA2	SEEG	µV	n/a	n/a	40000.0	n/a	LA	good	n/a	microelectrode LFP; left amygdala
+LA3	SEEG	µV	n/a	n/a	40000.0	n/a	LA	good	n/a	microelectrode LFP; left amygdala
+LA4	SEEG	µV	n/a	n/a	40000.0	n/a	LA	good	n/a	microelectrode LFP; left amygdala
+LA5	SEEG	µV	n/a	n/a	40000.0	n/a	LA	good	n/a	microelectrode LFP; left amygdala
+LA6	SEEG	µV	n/a	n/a	40000.0	n/a	LA	good	n/a	microelectrode LFP; left amygdala
+LEC1	SEEG	µV	n/a	n/a	40000.0	n/a	LEC	good	n/a	microelectrode LFP; left entorhinal cortex
+LEC3	SEEG	µV	n/a	n/a	40000.0	n/a	LEC	good	n/a	microelectrode LFP; left entorhinal cortex

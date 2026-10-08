@@ -1,0 +1,13031 @@
+{
+ "clips": {
+  "487wave_in_LA1.mat": {
+   "group": "487wave_in",
+   "ch": "LA1",
+   "n": 37200000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -22370.0,
+   "max": 12672.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "487wave_out_LA1.mat"
+  },
+  "487wave_in_LA2.mat": {
+   "group": "487wave_in",
+   "ch": "LA2",
+   "n": 37200000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -29011.0,
+   "max": 10808.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "487wave_out_LA2.mat",
+   "lag_vs_first_ms": 100,
+   "corr_at_lag": 0.8011374866069303,
+   "corr_lag0": 0.8009643673637251
+  },
+  "487wave_in_LA3.mat": {
+   "group": "487wave_in",
+   "ch": "LA3",
+   "n": 37200000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -3859.0,
+   "max": 14499.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "487wave_out_LA3.mat",
+   "lag_vs_first_ms": 0,
+   "corr_at_lag": 0.9783292009173647,
+   "corr_lag0": 0.9783292009173647
+  },
+  "487wave_in_LA4.mat": {
+   "group": "487wave_in",
+   "ch": "LA4",
+   "n": 37200000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -8213.0,
+   "max": 11842.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "487wave_out_LA4.mat",
+   "lag_vs_first_ms": 0,
+   "corr_at_lag": 0.8456318670200106,
+   "corr_lag0": 0.8456318670200106
+  },
+  "487wave_in_LA5.mat": {
+   "group": "487wave_in",
+   "ch": "LA5",
+   "n": 37200000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -15448.0,
+   "max": 13926.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "487wave_out_LA5.mat",
+   "lag_vs_first_ms": 0,
+   "corr_at_lag": 0.9588374182519563,
+   "corr_lag0": 0.9588374182519563
+  },
+  "487wave_in_LA6.mat": {
+   "group": "487wave_in",
+   "ch": "LA6",
+   "n": 37200000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -19454.0,
+   "max": 10517.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "487wave_out_LA6.mat",
+   "lag_vs_first_ms": 0,
+   "corr_at_lag": 0.8357152176001085,
+   "corr_lag0": 0.8357152176001085
+  },
+  "487wave_in_LA7.mat": {
+   "group": "487wave_in",
+   "ch": "LA7",
+   "n": 37200000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -13596.0,
+   "max": 11569.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "487wave_out_LA7.mat",
+   "lag_vs_first_ms": 0,
+   "corr_at_lag": 0.9735562286873899,
+   "corr_lag0": 0.9735562286873899
+  },
+  "487wave_in_LA8.mat": {
+   "group": "487wave_in",
+   "ch": "LA8",
+   "n": 37200000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -4315.0,
+   "max": 16058.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "487wave_out_LA8.mat",
+   "lag_vs_first_ms": 0,
+   "corr_at_lag": 0.9733126886233217,
+   "corr_lag0": 0.9733126886233217
+  },
+  "487wave_in_LAH1.mat": {
+   "group": "487wave_in",
+   "ch": "LAH1",
+   "n": 37520000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -7028.0,
+   "max": 7595.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "487wave_out_LAH1.mat",
+   "lag_vs_first_ms": 133,
+   "corr_at_lag": 0.527146637644058,
+   "corr_lag0": 0.5036757918028736
+  },
+  "487wave_in_LAH2.mat": {
+   "group": "487wave_in",
+   "ch": "LAH2",
+   "n": 37520000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -21682.0,
+   "max": 25596.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "487wave_out_LAH2.mat",
+   "lag_vs_first_ms": 0,
+   "corr_at_lag": 0.41405143904663577,
+   "corr_lag0": 0.41405143904663577
+  },
+  "487wave_in_LAH3.mat": {
+   "group": "487wave_in",
+   "ch": "LAH3",
+   "n": 37520000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -15686.0,
+   "max": 22941.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "487wave_out_LAH3.mat",
+   "lag_vs_first_ms": 0,
+   "corr_at_lag": 0.4775750310059022,
+   "corr_lag0": 0.4775750310059022
+  },
+  "487wave_in_LAH6.mat": {
+   "group": "487wave_in",
+   "ch": "LAH6",
+   "n": 37520000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -32767.0,
+   "max": 21087.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "487wave_out_LAH6.mat",
+   "lag_vs_first_ms": 0,
+   "corr_at_lag": 0.5867883336474677,
+   "corr_lag0": 0.5867883336474677
+  },
+  "487wave_in_LEC2.mat": {
+   "group": "487wave_in",
+   "ch": "LEC2",
+   "n": 37400000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -9847.0,
+   "max": 13933.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "487wave_out_LEC2.mat",
+   "lag_vs_first_ms": -133,
+   "corr_at_lag": 0.8372341651015688,
+   "corr_lag0": 0.8213007000838985
+  },
+  "487wave_in_LEC3.mat": {
+   "group": "487wave_in",
+   "ch": "LEC3",
+   "n": 37432000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -4315.0,
+   "max": 12736.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "487wave_out_LEC3.mat",
+   "lag_vs_first_ms": -150,
+   "corr_at_lag": 0.8421025744895936,
+   "corr_lag0": 0.826298148514585
+  },
+  "487wave_in_LEC4.mat": {
+   "group": "487wave_in",
+   "ch": "LEC4",
+   "n": 37600000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -7597.0,
+   "max": 13166.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "487wave_out_LEC4.mat",
+   "lag_vs_first_ms": -550,
+   "corr_at_lag": 0.7969100866923948,
+   "corr_lag0": 0.780684001891458
+  },
+  "487wave_in_LEC5.mat": {
+   "group": "487wave_in",
+   "ch": "LEC5",
+   "n": 37520000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -12797.0,
+   "max": 19613.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "487wave_out_LEC5.mat",
+   "lag_vs_first_ms": -550,
+   "corr_at_lag": 0.81501300971593,
+   "corr_lag0": 0.79069886855963
+  },
+  "487wave_in_LEC6.mat": {
+   "group": "487wave_in",
+   "ch": "LEC6",
+   "n": 37600000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -32767.0,
+   "max": 14267.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "487wave_out_LEC6.mat",
+   "lag_vs_first_ms": -150,
+   "corr_at_lag": 0.8113797029536903,
+   "corr_lag0": 0.7916528153740384
+  },
+  "487wave_in_LEC7.mat": {
+   "group": "487wave_in",
+   "ch": "LEC7",
+   "n": 37520000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -12140.0,
+   "max": 12109.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "487wave_out_LEC7.mat",
+   "lag_vs_first_ms": -150,
+   "corr_at_lag": 0.8526146571534041,
+   "corr_lag0": 0.8455542536081518
+  },
+  "487wave_in_LEC8.mat": {
+   "group": "487wave_in",
+   "ch": "LEC8",
+   "n": 37520000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -4757.0,
+   "max": 10040.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "487wave_out_LEC8.mat",
+   "lag_vs_first_ms": -550,
+   "corr_at_lag": 0.7863803677347152,
+   "corr_lag0": 0.7660650032103319
+  },
+  "488wave_in_LPGH1.mat": {
+   "group": "488wave_in",
+   "ch": "LPGH1",
+   "n": 48400000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -14113.0,
+   "max": 7669.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "488wave_out_LPGH1.mat"
+  },
+  "488wave_in_LPGH4.mat": {
+   "group": "488wave_in",
+   "ch": "LPGH4",
+   "n": 48400000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -32767.0,
+   "max": 32767.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "488wave_out_LPGH4.mat",
+   "lag_vs_first_ms": -3,
+   "corr_at_lag": -0.1719345560271906,
+   "corr_lag0": -0.16374604356432768
+  },
+  "488wave_in_LPGH5.mat": {
+   "group": "488wave_in",
+   "ch": "LPGH5",
+   "n": 48400000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -32767.0,
+   "max": 22869.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "488wave_out_LPGH5.mat",
+   "lag_vs_first_ms": -2,
+   "corr_at_lag": -0.1744884503289247,
+   "corr_lag0": -0.16950290399198165
+  },
+  "488wave_in_LPGH6.mat": {
+   "group": "488wave_in",
+   "ch": "LPGH6",
+   "n": 48400000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -32767.0,
+   "max": 30084.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "488wave_out_LPGH6.mat",
+   "lag_vs_first_ms": -3,
+   "corr_at_lag": -0.1659032532143224,
+   "corr_lag0": -0.15411927699416764
+  },
+  "488wave_in_LPGH7.mat": {
+   "group": "488wave_in",
+   "ch": "LPGH7",
+   "n": 48400000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -32767.0,
+   "max": 32767.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "488wave_out_LPGH7.mat",
+   "lag_vs_first_ms": -2,
+   "corr_at_lag": -0.18905726829271327,
+   "corr_lag0": -0.1795241965723557
+  },
+  "488wave_in_LTP3.mat": {
+   "group": "488wave_in",
+   "ch": "LTP3",
+   "n": 48600000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -27431.0,
+   "max": 10352.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "488wave_out_LTP3.mat",
+   "lag_vs_first_ms": -47001,
+   "corr_at_lag": 0.09410547749084426,
+   "corr_lag0": 0.03916823681758069
+  },
+  "488wave_in_LTP4.mat": {
+   "group": "488wave_in",
+   "ch": "LTP4",
+   "n": 48600000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -27644.0,
+   "max": 5739.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "488wave_out_LTP4.mat",
+   "lag_vs_first_ms": -1432,
+   "corr_at_lag": -0.12679433091304498,
+   "corr_lag0": 0.0620718031030471
+  },
+  "488wave_in_LTP5.mat": {
+   "group": "488wave_in",
+   "ch": "LTP5",
+   "n": 48600000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -12972.0,
+   "max": 3633.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "488wave_out_LTP5.mat",
+   "lag_vs_first_ms": 1517,
+   "corr_at_lag": 0.10368187570563411,
+   "corr_lag0": -0.030557827535445926
+  },
+  "488wave_in_LTP7.mat": {
+   "group": "488wave_in",
+   "ch": "LTP7",
+   "n": 48400000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -15163.0,
+   "max": 3722.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "488wave_out_LTP7.mat",
+   "lag_vs_first_ms": -38498,
+   "corr_at_lag": -0.09328839300807097,
+   "corr_lag0": 0.034442088428992254
+  },
+  "488wave_in_LTP8.mat": {
+   "group": "488wave_in",
+   "ch": "LTP8",
+   "n": 48400000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -23006.0,
+   "max": 5782.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "488wave_out_LTP8.mat",
+   "lag_vs_first_ms": -5926,
+   "corr_at_lag": -0.12384710194763593,
+   "corr_lag0": 0.0485559936780348
+  },
+  "488wave_in_RA1.mat": {
+   "group": "488wave_in",
+   "ch": "RA1",
+   "n": 48600000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -32767.0,
+   "max": 32767.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "488wave_out_RA1.mat",
+   "lag_vs_first_ms": 49458,
+   "corr_at_lag": -0.10277700878811154,
+   "corr_lag0": -0.006787786134656581
+  },
+  "488wave_in_RA2.mat": {
+   "group": "488wave_in",
+   "ch": "RA2",
+   "n": 48600000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -32767.0,
+   "max": 31265.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "488wave_out_RA2.mat",
+   "lag_vs_first_ms": -357,
+   "corr_at_lag": 0.08533925007959312,
+   "corr_lag0": 0.049269171067738746
+  },
+  "488wave_in_RA4.mat": {
+   "group": "488wave_in",
+   "ch": "RA4",
+   "n": 48600000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -32767.0,
+   "max": 29150.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "488wave_out_RA4.mat",
+   "lag_vs_first_ms": -340,
+   "corr_at_lag": 0.09112825818919694,
+   "corr_lag0": 0.03172534732927392
+  },
+  "488wave_in_REC1.mat": {
+   "group": "488wave_in",
+   "ch": "REC1",
+   "n": 48400000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -902.0,
+   "max": 2229.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "488wave_out_REC1.mat",
+   "lag_vs_first_ms": 1775,
+   "corr_at_lag": -0.12435868635546586,
+   "corr_lag0": 0.0392981317460899
+  },
+  "488wave_in_REC2.mat": {
+   "group": "488wave_in",
+   "ch": "REC2",
+   "n": 48400000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -32767.0,
+   "max": 10540.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "488wave_out_REC2.mat",
+   "lag_vs_first_ms": 4561,
+   "corr_at_lag": 0.10110731437024037,
+   "corr_lag0": 0.027248252928190855
+  },
+  "488wave_in_REC3.mat": {
+   "group": "488wave_in",
+   "ch": "REC3",
+   "n": 48320000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -32767.0,
+   "max": 4365.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "488wave_out_REC3.mat",
+   "lag_vs_first_ms": -6474,
+   "corr_at_lag": 0.10232202602281713,
+   "corr_lag0": 0.018325588401957575
+  },
+  "488wave_in_REC4.mat": {
+   "group": "488wave_in",
+   "ch": "REC4",
+   "n": 48400000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -32767.0,
+   "max": 3198.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "488wave_out_REC4.mat",
+   "lag_vs_first_ms": 4578,
+   "corr_at_lag": 0.10164971889718222,
+   "corr_lag0": 0.0268079160040805
+  },
+  "488wave_in_REC5.mat": {
+   "group": "488wave_in",
+   "ch": "REC5",
+   "n": 48400000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -32767.0,
+   "max": 3309.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "488wave_out_REC5.mat",
+   "lag_vs_first_ms": 29111,
+   "corr_at_lag": -0.09895908349990756,
+   "corr_lag0": 0.036930858481990604
+  },
+  "488wave_in_REC6.mat": {
+   "group": "488wave_in",
+   "ch": "REC6",
+   "n": 48400000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -32767.0,
+   "max": 3801.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "488wave_out_REC6.mat",
+   "lag_vs_first_ms": 4578,
+   "corr_at_lag": 0.10581834690838726,
+   "corr_lag0": 0.03965393863179289
+  },
+  "489_2wave_in_LA2.mat": {
+   "group": "489_2wave_in",
+   "ch": "LA2",
+   "n": 46880000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -32767.0,
+   "max": 32767.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489_2wave_out_LA2.mat"
+  },
+  "489_2wave_in_LA3.mat": {
+   "group": "489_2wave_in",
+   "ch": "LA3",
+   "n": 46800000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -32767.0,
+   "max": 16935.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489_2wave_out_LA3.mat",
+   "lag_vs_first_ms": 0,
+   "corr_at_lag": 0.739157258149622,
+   "corr_lag0": 0.739157258149622
+  },
+  "489_2wave_in_LA4.mat": {
+   "group": "489_2wave_in",
+   "ch": "LA4",
+   "n": 46720000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -32767.0,
+   "max": 17776.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489_2wave_out_LA4.mat",
+   "lag_vs_first_ms": 0,
+   "corr_at_lag": 0.8235637188141172,
+   "corr_lag0": 0.8235637188141172
+  },
+  "489_2wave_in_LA5.mat": {
+   "group": "489_2wave_in",
+   "ch": "LA5",
+   "n": 46720000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -32767.0,
+   "max": 32767.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489_2wave_out_LA5.mat",
+   "lag_vs_first_ms": -67,
+   "corr_at_lag": 0.40809801014781794,
+   "corr_lag0": 0.3215492231204025
+  },
+  "489_2wave_in_LA6.mat": {
+   "group": "489_2wave_in",
+   "ch": "LA6",
+   "n": 46680000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -32767.0,
+   "max": 32767.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489_2wave_out_LA6.mat",
+   "lag_vs_first_ms": 0,
+   "corr_at_lag": 0.7660721736492072,
+   "corr_lag0": 0.7660721736492072
+  },
+  "489_2wave_in_LEC1.mat": {
+   "group": "489_2wave_in",
+   "ch": "LEC1",
+   "n": 46800000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -3964.0,
+   "max": 6606.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": null,
+   "out_file": null,
+   "lag_vs_first_ms": 1380,
+   "corr_at_lag": -0.5552621069829695,
+   "corr_lag0": -0.47724491294044785
+  },
+  "489_2wave_in_LEC2.mat": {
+   "group": "489_2wave_in",
+   "ch": "LEC2",
+   "n": 46880000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -32767.0,
+   "max": 32767.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489_2wave_out_LEC2.mat",
+   "lag_vs_first_ms": 7358,
+   "corr_at_lag": -0.30752008268064335,
+   "corr_lag0": 0.059547541461250054
+  },
+  "489_2wave_in_LEC3.mat": {
+   "group": "489_2wave_in",
+   "ch": "LEC3",
+   "n": 46760000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -32767.0,
+   "max": 31161.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489_2wave_out_LEC3.mat",
+   "lag_vs_first_ms": 108,
+   "corr_at_lag": -0.17165515939871615,
+   "corr_lag0": -0.12571995830406682
+  },
+  "489_2wave_in_LEC4.mat": {
+   "group": "489_2wave_in",
+   "ch": "LEC4",
+   "n": 46840000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -32767.0,
+   "max": 11165.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489_2wave_out_LEC4.mat",
+   "lag_vs_first_ms": 1917,
+   "corr_at_lag": 0.3202184187688446,
+   "corr_lag0": 0.07278217091937617
+  },
+  "489_2wave_in_LEC5.mat": {
+   "group": "489_2wave_in",
+   "ch": "LEC5",
+   "n": 46760000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -32767.0,
+   "max": 32767.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489_2wave_out_LEC5.mat",
+   "lag_vs_first_ms": 500,
+   "corr_at_lag": 0.236604294616166,
+   "corr_lag0": 0.17907075179241605
+  },
+  "489_2wave_in_LSTG1.mat": {
+   "group": "489_2wave_in",
+   "ch": "LSTG1",
+   "n": 49200000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -32767.0,
+   "max": 32767.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489_2wave_out_LSTG1.mat",
+   "lag_vs_first_ms": 0,
+   "corr_at_lag": 0.21690921828208817,
+   "corr_lag0": 0.21690921828208817
+  },
+  "489_2wave_in_LSTG2.mat": {
+   "group": "489_2wave_in",
+   "ch": "LSTG2",
+   "n": 49200000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -32767.0,
+   "max": 25196.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489_2wave_out_LSTG2.mat",
+   "lag_vs_first_ms": 15572,
+   "corr_at_lag": 0.1418446019634249,
+   "corr_lag0": 0.09807665259221665
+  },
+  "489_2wave_in_LSTG3.mat": {
+   "group": "489_2wave_in",
+   "ch": "LSTG3",
+   "n": 49120000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -32767.0,
+   "max": 15868.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489_2wave_out_LSTG3.mat",
+   "lag_vs_first_ms": 50,
+   "corr_at_lag": 0.15125995656829047,
+   "corr_lag0": 0.14226972096809817
+  },
+  "489_2wave_in_LSTG5.mat": {
+   "group": "489_2wave_in",
+   "ch": "LSTG5",
+   "n": 49120000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -32767.0,
+   "max": 22235.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489_2wave_out_LSTG5.mat",
+   "lag_vs_first_ms": 67,
+   "corr_at_lag": 0.1909724074355911,
+   "corr_lag0": 0.17591777868781888
+  },
+  "489_2wave_in_LSTG6.mat": {
+   "group": "489_2wave_in",
+   "ch": "LSTG6",
+   "n": 49200000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -32767.0,
+   "max": 32767.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489_2wave_out_LSTG6.mat",
+   "lag_vs_first_ms": 67,
+   "corr_at_lag": 0.16168465619689631,
+   "corr_lag0": 0.15569102479561303
+  },
+  "489_2wave_in_LSTG7.mat": {
+   "group": "489_2wave_in",
+   "ch": "LSTG7",
+   "n": 49440000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -32767.0,
+   "max": 22031.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489_2wave_out_LSTG7.mat",
+   "lag_vs_first_ms": 3803,
+   "corr_at_lag": -0.15949826715038726,
+   "corr_lag0": 0.14263410297487583
+  },
+  "489_2wave_in_LSTG8.mat": {
+   "group": "489_2wave_in",
+   "ch": "LSTG8",
+   "n": 49200000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -32767.0,
+   "max": 32767.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489_2wave_out_LSTG8.mat",
+   "lag_vs_first_ms": -30000,
+   "corr_at_lag": -0.1496534078319548,
+   "corr_lag0": 0.11480449111704184
+  },
+  "489_2wave_in_RAH2.mat": {
+   "group": "489_2wave_in",
+   "ch": "RAH2",
+   "n": 47880000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -32767.0,
+   "max": 32767.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489_2wave_out_RAH2.mat",
+   "lag_vs_first_ms": -32556,
+   "corr_at_lag": 0.1276255500477694,
+   "corr_lag0": 0.0573403929314599
+  },
+  "489_2wave_in_RAH3.mat": {
+   "group": "489_2wave_in",
+   "ch": "RAH3",
+   "n": 47880000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -32767.0,
+   "max": 32767.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489_2wave_out_RAH3.mat",
+   "lag_vs_first_ms": -32659,
+   "corr_at_lag": 0.12508621003523307,
+   "corr_lag0": 0.03746160049994001
+  },
+  "489_2wave_in_RAH4.mat": {
+   "group": "489_2wave_in",
+   "ch": "RAH4",
+   "n": 47880000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -32767.0,
+   "max": 32767.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489_2wave_out_RAH4.mat",
+   "lag_vs_first_ms": -32656,
+   "corr_at_lag": 0.12020716382166846,
+   "corr_lag0": 0.055292077523273184
+  },
+  "489_2wave_in_RAH6.mat": {
+   "group": "489_2wave_in",
+   "ch": "RAH6",
+   "n": 47880000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -32767.0,
+   "max": 32767.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489_2wave_out_RAH6.mat",
+   "lag_vs_first_ms": -32656,
+   "corr_at_lag": 0.12981368574371177,
+   "corr_lag0": 0.05315428186100879
+  },
+  "489wave_in_LA1.mat": {
+   "group": "489wave_in",
+   "ch": "LA1",
+   "n": 36400000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -11158.0,
+   "max": 15925.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489wave_out_LA1.mat"
+  },
+  "489wave_in_LA2.mat": {
+   "group": "489wave_in",
+   "ch": "LA2",
+   "n": 36400000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -11289.0,
+   "max": 15533.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489wave_out_LA2.mat",
+   "lag_vs_first_ms": 0,
+   "corr_at_lag": 0.5287988796494235,
+   "corr_lag0": 0.5287988796494235
+  },
+  "489wave_in_LA3.mat": {
+   "group": "489wave_in",
+   "ch": "LA3",
+   "n": 36340000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -12408.0,
+   "max": 14952.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489wave_out_LA3.mat",
+   "lag_vs_first_ms": 0,
+   "corr_at_lag": 0.6134191790763316,
+   "corr_lag0": 0.6134191790763316
+  },
+  "489wave_in_LA4.mat": {
+   "group": "489wave_in",
+   "ch": "LA4",
+   "n": 36280000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -9620.0,
+   "max": 14449.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489wave_out_LA4.mat",
+   "lag_vs_first_ms": 0,
+   "corr_at_lag": 0.5757692759991024,
+   "corr_lag0": 0.5757692759991024
+  },
+  "489wave_in_LA5.mat": {
+   "group": "489wave_in",
+   "ch": "LA5",
+   "n": 36280000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -7236.0,
+   "max": 14208.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489wave_out_LA5.mat",
+   "lag_vs_first_ms": -50,
+   "corr_at_lag": 0.4155206224987423,
+   "corr_lag0": 0.4109717586247345
+  },
+  "489wave_in_LA6.mat": {
+   "group": "489wave_in",
+   "ch": "LA6",
+   "n": 36284000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -9313.0,
+   "max": 13346.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489wave_out_LA6.mat",
+   "lag_vs_first_ms": 0,
+   "corr_at_lag": 0.4999719468554755,
+   "corr_lag0": 0.4999719468554755
+  },
+  "489wave_in_LA8.mat": {
+   "group": "489wave_in",
+   "ch": "LA8",
+   "n": 36324000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -7219.0,
+   "max": 12571.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489wave_out_LA8.mat",
+   "lag_vs_first_ms": -67,
+   "corr_at_lag": 0.4248932115677122,
+   "corr_lag0": 0.41339217104891934
+  },
+  "489wave_in_LEC1.mat": {
+   "group": "489wave_in",
+   "ch": "LEC1",
+   "n": 36020000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -2075.0,
+   "max": 1992.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489wave_out_LEC1.mat",
+   "lag_vs_first_ms": -8790,
+   "corr_at_lag": 0.12137648804953684,
+   "corr_lag0": 0.02790334061469552
+  },
+  "489wave_in_LEC2.mat": {
+   "group": "489wave_in",
+   "ch": "LEC2",
+   "n": 36040000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -9294.0,
+   "max": 17208.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489wave_out_LEC2.mat",
+   "lag_vs_first_ms": -2275,
+   "corr_at_lag": -0.19691043687545565,
+   "corr_lag0": 0.12584883774780664
+  },
+  "489wave_in_LEC3.mat": {
+   "group": "489wave_in",
+   "ch": "LEC3",
+   "n": 36040000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -24407.0,
+   "max": 17368.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489wave_out_LEC3.mat",
+   "lag_vs_first_ms": -1883,
+   "corr_at_lag": 0.1516698582815672,
+   "corr_lag0": 0.0756523737603021
+  },
+  "489wave_in_LEC4.mat": {
+   "group": "489wave_in",
+   "ch": "LEC4",
+   "n": 36040000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -24175.0,
+   "max": 9572.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489wave_out_LEC4.mat",
+   "lag_vs_first_ms": 13663,
+   "corr_at_lag": 0.1492309087297999,
+   "corr_lag0": 0.040522163022555305
+  },
+  "489wave_in_LEC6.mat": {
+   "group": "489wave_in",
+   "ch": "LEC6",
+   "n": 36040000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -13860.0,
+   "max": 8786.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489wave_out_LEC6.mat",
+   "lag_vs_first_ms": 13630,
+   "corr_at_lag": 0.13889473279445932,
+   "corr_lag0": 0.059611700651520126
+  },
+  "489wave_in_LEC7.mat": {
+   "group": "489wave_in",
+   "ch": "LEC7",
+   "n": 36040000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -12508.0,
+   "max": 13733.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489wave_out_LEC7.mat",
+   "lag_vs_first_ms": 117,
+   "corr_at_lag": 0.14719972316214128,
+   "corr_lag0": 0.06954409520541828
+  },
+  "489wave_in_LEC8.mat": {
+   "group": "489wave_in",
+   "ch": "LEC8",
+   "n": 36040000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -10712.0,
+   "max": 6327.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489wave_out_LEC8.mat",
+   "lag_vs_first_ms": -5732,
+   "corr_at_lag": 0.1472018914418874,
+   "corr_lag0": 0.05578394577729921
+  },
+  "489wave_in_LMH2.mat": {
+   "group": "489wave_in",
+   "ch": "LMH2",
+   "n": 36120000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -7412.0,
+   "max": 3852.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489wave_out_LMH2.mat",
+   "lag_vs_first_ms": 4498,
+   "corr_at_lag": 0.14328506789711762,
+   "corr_lag0": 0.05947465641776738
+  },
+  "489wave_in_LMH3.mat": {
+   "group": "489wave_in",
+   "ch": "LMH3",
+   "n": 36160000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -9857.0,
+   "max": 14393.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489wave_out_LMH3.mat",
+   "lag_vs_first_ms": 4499,
+   "corr_at_lag": 0.13304794161969047,
+   "corr_lag0": 0.06956087582304475
+  },
+  "489wave_in_LMH4.mat": {
+   "group": "489wave_in",
+   "ch": "LMH4",
+   "n": 36160000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -18991.0,
+   "max": 9343.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489wave_out_LMH4.mat",
+   "lag_vs_first_ms": 4499,
+   "corr_at_lag": 0.12754689462139104,
+   "corr_lag0": 0.06532271985896823
+  },
+  "489wave_in_LMH7.mat": {
+   "group": "489wave_in",
+   "ch": "LMH7",
+   "n": 36120000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -9218.0,
+   "max": 7355.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489wave_out_LMH7.mat",
+   "lag_vs_first_ms": 166,
+   "corr_at_lag": 0.1260980108270663,
+   "corr_lag0": 0.05783724530382417
+  },
+  "489wave_in_LMH8.mat": {
+   "group": "489wave_in",
+   "ch": "LMH8",
+   "n": 36160000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -7828.0,
+   "max": 17341.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489wave_out_LMH8.mat",
+   "lag_vs_first_ms": -10672,
+   "corr_at_lag": -0.12162975470314273,
+   "corr_lag0": 0.06319368638732857
+  },
+  "489wave_in_LPGH4.mat": {
+   "group": "489wave_in",
+   "ch": "LPGH4",
+   "n": 36800000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -13044.0,
+   "max": 5329.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489wave_out_LPGH4.mat",
+   "lag_vs_first_ms": -199,
+   "corr_at_lag": 0.1953340342700094,
+   "corr_lag0": 0.1616451280557391
+  },
+  "489wave_in_RAH1.mat": {
+   "group": "489wave_in",
+   "ch": "RAH1",
+   "n": 37400000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -6884.0,
+   "max": 4100.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489wave_out_RAH1.mat",
+   "lag_vs_first_ms": -184,
+   "corr_at_lag": -0.10449140142438336,
+   "corr_lag0": -0.09717877577331092
+  },
+  "489wave_in_RAH2.mat": {
+   "group": "489wave_in",
+   "ch": "RAH2",
+   "n": 37400000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -17967.0,
+   "max": 32767.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489wave_out_RAH2.mat",
+   "lag_vs_first_ms": 426,
+   "corr_at_lag": -0.21985526365347524,
+   "corr_lag0": 0.12983120925690364
+  },
+  "489wave_in_RAH4.mat": {
+   "group": "489wave_in",
+   "ch": "RAH4",
+   "n": 37420000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -17816.0,
+   "max": 30477.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489wave_out_RAH4.mat",
+   "lag_vs_first_ms": 643,
+   "corr_at_lag": -0.23684302744078797,
+   "corr_lag0": 0.11776347556049538
+  },
+  "489wave_in_RAH5.mat": {
+   "group": "489wave_in",
+   "ch": "RAH5",
+   "n": 37440000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -15883.0,
+   "max": 30088.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489wave_out_RAH5.mat",
+   "lag_vs_first_ms": 643,
+   "corr_at_lag": -0.250676952949482,
+   "corr_lag0": 0.1359717795151822
+  },
+  "489wave_in_RAH6.mat": {
+   "group": "489wave_in",
+   "ch": "RAH6",
+   "n": 37440000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -26550.0,
+   "max": 29810.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489wave_out_RAH6.mat",
+   "lag_vs_first_ms": 660,
+   "corr_at_lag": -0.22995009352604606,
+   "corr_lag0": 0.1507645359083257
+  },
+  "489wave_in_RAH7.mat": {
+   "group": "489wave_in",
+   "ch": "RAH7",
+   "n": 37440000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -25548.0,
+   "max": 32767.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489wave_out_RAH7.mat",
+   "lag_vs_first_ms": 426,
+   "corr_at_lag": -0.1949252750558854,
+   "corr_lag0": 0.0811313058865983
+  },
+  "489wave_in_RAH8.mat": {
+   "group": "489wave_in",
+   "ch": "RAH8",
+   "n": 37440000,
+   "dtype": "float64",
+   "keys": [
+    "data",
+    "sr"
+   ],
+   "int": true,
+   "min": -20826.0,
+   "max": 29015.0,
+   "uvgrid": false,
+   "sr_file": 40000.0,
+   "sr_out": 40000.0,
+   "out_file": "489wave_out_RAH8.mat",
+   "lag_vs_first_ms": 643,
+   "corr_at_lag": -0.2433470889211651,
+   "corr_lag0": 0.15169713341714336
+  },
+  "WC_in1_newTJU-492.mat": {
+   "group": "WC_in:newTJU-492",
+   "ch": "1",
+   "n": 15626880,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": false,
+   "min": -415.0390625,
+   "max": 469.05517578125,
+   "uvgrid": true,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null
+  },
+  "WC_in2462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "2",
+   "n": 15015000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -723.0,
+   "max": 933.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null
+  },
+  "WC_in3462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "3",
+   "n": 15075000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -765.0,
+   "max": 783.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null
+  },
+  "WC_in3_newTJU-492.mat": {
+   "group": "WC_in:newTJU-492",
+   "ch": "3",
+   "n": 15887328,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": false,
+   "min": -706.634521484375,
+   "max": 2882.99560546875,
+   "uvgrid": true,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null
+  },
+  "WC_in41462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "41",
+   "n": 15132000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -1577.0,
+   "max": 2455.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null
+  },
+  "WC_in42462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "42",
+   "n": 15132000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -2156.0,
+   "max": 4108.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null
+  },
+  "WC_in43462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "43",
+   "n": 15135000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -1323.0,
+   "max": 2023.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null
+  },
+  "WC_in44462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "44",
+   "n": 15135000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -1149.0,
+   "max": 1981.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null
+  },
+  "WC_in45462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "45",
+   "n": 15132000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -2908.0,
+   "max": 6158.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null
+  },
+  "WC_in46462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "46",
+   "n": 15135000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -1285.0,
+   "max": 2292.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null
+  },
+  "WC_in47462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "47",
+   "n": 15135000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -2543.0,
+   "max": 5402.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null
+  },
+  "WC_in48462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "48",
+   "n": 15135000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -1151.0,
+   "max": 2411.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null
+  },
+  "WC_in4_newTJU-492.mat": {
+   "group": "WC_in:newTJU-492",
+   "ch": "4",
+   "n": 15887328,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": false,
+   "min": -263.214111328125,
+   "max": 1948.699951171875,
+   "uvgrid": true,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null
+  },
+  "WC_in53462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "53",
+   "n": 15090000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -1588.0,
+   "max": 1169.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null
+  },
+  "WC_in59462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "59",
+   "n": 15090000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -1287.0,
+   "max": 1651.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null
+  },
+  "WC_in5_newTJU-492.mat": {
+   "group": "WC_in:newTJU-492",
+   "ch": "5",
+   "n": 15887328,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": false,
+   "min": -541.534423828125,
+   "max": 2392.88330078125,
+   "uvgrid": true,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null
+  },
+  "WC_in61462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "61",
+   "n": 15060000,
+   "dtype": "int16",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -3086.0,
+   "max": 4073.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null
+  },
+  "WC_in62462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "62",
+   "n": 15135000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -3215.0,
+   "max": 4917.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null
+  },
+  "WC_in63462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "63",
+   "n": 15141000,
+   "dtype": "int16",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -2276.0,
+   "max": 1428.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null
+  },
+  "WC_in64462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "64",
+   "n": 15135000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -2711.0,
+   "max": 3728.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null
+  },
+  "WC_in65462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "65",
+   "n": 15315000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -3028.0,
+   "max": 5104.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null
+  },
+  "WC_in_10439.mat": {
+   "group": "WC_in:439",
+   "ch": "10",
+   "n": 8190000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -2210.0,
+   "max": 3144.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null
+  },
+  "WC_in_104462.mat": {
+   "group": "WC_in:462",
+   "ch": "104",
+   "n": 2280400,
+   "dtype": "int16",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -8882.0,
+   "max": 15036.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 40000.0,
+   "out_file": "WC_out_104462.mat"
+  },
+  "WC_in_10462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "10",
+   "n": 14940000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -2663.0,
+   "max": 3655.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null
+  },
+  "WC_in_105462.mat": {
+   "group": "WC_in:462",
+   "ch": "105",
+   "n": 2208000,
+   "dtype": "int16",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -8223.0,
+   "max": 8907.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 40000.0,
+   "out_file": "WC_out_105462.mat",
+   "lag_vs_first_ms": 0,
+   "corr_at_lag": 0.6651558408442216,
+   "corr_lag0": 0.6651558408442216
+  },
+  "WC_in_106462.mat": {
+   "group": "WC_in:462",
+   "ch": "106",
+   "n": 2265200,
+   "dtype": "int16",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -21711.0,
+   "max": 32767.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 40000.0,
+   "out_file": "WC_out_106462.mat",
+   "lag_vs_first_ms": 0,
+   "corr_at_lag": 0.6510217782653094,
+   "corr_lag0": 0.6510217782653094
+  },
+  "WC_in_107462.mat": {
+   "group": "WC_in:462",
+   "ch": "107",
+   "n": 2320000,
+   "dtype": "int16",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -11421.0,
+   "max": 32767.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 40000.0,
+   "out_file": "WC_out_107462.mat",
+   "lag_vs_first_ms": 0,
+   "corr_at_lag": 0.7421587031518635,
+   "corr_lag0": 0.7421587031518635
+  },
+  "WC_in_108462.mat": {
+   "group": "WC_in:462",
+   "ch": "108",
+   "n": 2319600,
+   "dtype": "int16",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -16319.0,
+   "max": 32429.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 40000.0,
+   "out_file": "WC_out_108462.mat",
+   "lag_vs_first_ms": 0,
+   "corr_at_lag": 0.6963760029148625,
+   "corr_lag0": 0.6963760029148625
+  },
+  "WC_in_109462.mat": {
+   "group": "WC_in:462",
+   "ch": "109",
+   "n": 2255200,
+   "dtype": "int16",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -17699.0,
+   "max": 32767.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 40000.0,
+   "out_file": "WC_out_109462.mat",
+   "lag_vs_first_ms": 0,
+   "corr_at_lag": 0.7010372897780724,
+   "corr_lag0": 0.7010372897780724
+  },
+  "WC_in_10TJU-49.mat": {
+   "group": "WC_in:TJU-49",
+   "ch": "10",
+   "err": "'data'"
+  },
+  "WC_in_10TJU-492.mat": {
+   "group": "WC_in:TJU-492",
+   "ch": "10",
+   "n": 15040872,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": false,
+   "min": -673.2177734375,
+   "max": 699.76806640625,
+   "uvgrid": true,
+   "sr_file": null,
+   "sr_out": 32556.0,
+   "out_file": "WC_out_10TJU-492.mat"
+  },
+  "WC_in_111462.mat": {
+   "group": "WC_in:462",
+   "ch": "111",
+   "n": 2312800,
+   "dtype": "int16",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -16267.0,
+   "max": 20301.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 40000.0,
+   "out_file": "WC_out_111462.mat",
+   "lag_vs_first_ms": 443,
+   "corr_at_lag": -0.23219331463141807,
+   "corr_lag0": 0.16914676414710106
+  },
+  "WC_in_113462.mat": {
+   "group": "WC_in:462",
+   "ch": "113",
+   "n": 2399600,
+   "dtype": "int16",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -14484.0,
+   "max": 13617.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 40000.0,
+   "out_file": "WC_out_113462.mat",
+   "lag_vs_first_ms": -17,
+   "corr_at_lag": 0.27848068053971853,
+   "corr_lag0": 0.24621962089323726
+  },
+  "WC_in_11439.mat": {
+   "group": "WC_in:439",
+   "ch": "11",
+   "n": 8355000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -2149.0,
+   "max": 3657.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null
+  },
+  "WC_in_114462.mat": {
+   "group": "WC_in:462",
+   "ch": "114",
+   "n": 2348400,
+   "dtype": "int16",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -14714.0,
+   "max": 20675.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 40000.0,
+   "out_file": "WC_out_114462.mat",
+   "lag_vs_first_ms": -17,
+   "corr_at_lag": 0.22315387403463224,
+   "corr_lag0": 0.21106083364252737
+  },
+  "WC_in_11462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "11",
+   "n": 15090000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -2952.0,
+   "max": 5667.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_11462_2.mat"
+  },
+  "WC_in_115462.mat": {
+   "group": "WC_in:462",
+   "ch": "115",
+   "n": 2385200,
+   "dtype": "int16",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -15030.0,
+   "max": 17632.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 40000.0,
+   "out_file": "WC_out_115462.mat",
+   "lag_vs_first_ms": -17,
+   "corr_at_lag": 0.24156291880191377,
+   "corr_lag0": 0.21688414372817322
+  },
+  "WC_in_116462.mat": {
+   "group": "WC_in:462",
+   "ch": "116",
+   "n": 2330800,
+   "dtype": "int16",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -14836.0,
+   "max": 14157.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 40000.0,
+   "out_file": "WC_out_116462.mat",
+   "lag_vs_first_ms": 2641,
+   "corr_at_lag": -0.2025432923270725,
+   "corr_lag0": 0.13926777382785216
+  },
+  "WC_in_117462.mat": {
+   "group": "WC_in:462",
+   "ch": "117",
+   "n": 2352800,
+   "dtype": "int16",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -11893.0,
+   "max": 9035.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 40000.0,
+   "out_file": "WC_out_117462.mat",
+   "lag_vs_first_ms": -30,
+   "corr_at_lag": 0.29272011151007843,
+   "corr_lag0": 0.2538278235477693
+  },
+  "WC_in_118462.mat": {
+   "group": "WC_in:462",
+   "ch": "118",
+   "n": 2360000,
+   "dtype": "int16",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -23127.0,
+   "max": 11189.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 40000.0,
+   "out_file": "WC_out_118462.mat",
+   "lag_vs_first_ms": 418,
+   "corr_at_lag": 0.1753599037405352,
+   "corr_lag0": 0.034235868281136596
+  },
+  "WC_in_119462.mat": {
+   "group": "WC_in:462",
+   "ch": "119",
+   "n": 2360000,
+   "dtype": "int16",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -22421.0,
+   "max": 12254.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 40000.0,
+   "out_file": "WC_out_119462.mat",
+   "lag_vs_first_ms": 418,
+   "corr_at_lag": 0.1564003502428214,
+   "corr_lag0": 0.006495961190269283
+  },
+  "WC_in_11TJU-49.mat": {
+   "group": "WC_in:TJU-49",
+   "ch": "11",
+   "err": "'data'"
+  },
+  "WC_in_11TJU-492.mat": {
+   "group": "WC_in:TJU-492",
+   "ch": "11",
+   "n": 14790190,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": false,
+   "min": -264.2822265625,
+   "max": 555.877685546875,
+   "uvgrid": true,
+   "sr_file": null,
+   "sr_out": 32556.0,
+   "out_file": "WC_out_11TJU-492.mat",
+   "lag_vs_first_ms": 518,
+   "corr_at_lag": 0.5987645840850955,
+   "corr_lag0": 0.5326663458552129
+  },
+  "WC_in_120462.mat": {
+   "group": "WC_in:462",
+   "ch": "120",
+   "n": 2255600,
+   "dtype": "int16",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -21851.0,
+   "max": 11079.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null,
+   "lag_vs_first_ms": 1909,
+   "corr_at_lag": -0.17284540653411387,
+   "corr_lag0": -0.0036597044660780734
+  },
+  "WC_in_12439.mat": {
+   "group": "WC_in:439",
+   "ch": "12",
+   "n": 8244000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -3115.0,
+   "max": 5973.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null
+  },
+  "WC_in_12462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "12",
+   "n": 15090000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -4283.0,
+   "max": 4087.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_12462_2.mat"
+  },
+  "WC_in_12TJU-492.mat": {
+   "group": "WC_in:TJU-492",
+   "ch": "12",
+   "n": 16671927,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": false,
+   "min": -470.123291015625,
+   "max": 463.2568359375,
+   "uvgrid": true,
+   "sr_file": null,
+   "sr_out": 32556.0,
+   "out_file": "WC_out_12TJU-492.mat",
+   "lag_vs_first_ms": 55934,
+   "corr_at_lag": 0.16040339384720007,
+   "corr_lag0": 0.1313944736574533
+  },
+  "WC_in_13439.mat": {
+   "group": "WC_in:439",
+   "ch": "13",
+   "n": 8220000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -3211.0,
+   "max": 3585.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_13439.mat"
+  },
+  "WC_in_13462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "13",
+   "n": 15090000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -4088.0,
+   "max": 4168.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_13462_2.mat"
+  },
+  "WC_in_13TJU-492.mat": {
+   "group": "WC_in:TJU-492",
+   "ch": "13",
+   "n": 14799957,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": false,
+   "min": -683.441162109375,
+   "max": 626.068115234375,
+   "uvgrid": true,
+   "sr_file": null,
+   "sr_out": 32556.0,
+   "out_file": "WC_out_13TJU-492.mat",
+   "lag_vs_first_ms": 0,
+   "corr_at_lag": 0.9271130858367204,
+   "corr_lag0": 0.9271130858367204
+  },
+  "WC_in_14439.mat": {
+   "group": "WC_in:439",
+   "ch": "14",
+   "n": 8220000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -2305.0,
+   "max": 3636.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_14439.mat"
+  },
+  "WC_in_14462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "14",
+   "n": 15090000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -8223.0,
+   "max": 8792.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_14462_2.mat"
+  },
+  "WC_in_14TJU-492.mat": {
+   "group": "WC_in:TJU-492",
+   "ch": "14",
+   "n": 15464100,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": false,
+   "min": -815.277099609375,
+   "max": 1038.055419921875,
+   "uvgrid": true,
+   "sr_file": null,
+   "sr_out": 32556.0,
+   "out_file": "WC_out_14TJU-492.mat",
+   "lag_vs_first_ms": 2,
+   "corr_at_lag": 0.719883838013754,
+   "corr_lag0": 0.7079003117632883
+  },
+  "WC_in_15439.mat": {
+   "group": "WC_in:439",
+   "ch": "15",
+   "n": 8220000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -1760.0,
+   "max": 3928.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_15439.mat"
+  },
+  "WC_in_15462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "15",
+   "n": 15090000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -7496.0,
+   "max": 7864.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_15462_2.mat"
+  },
+  "WC_in_15TJU-492.mat": {
+   "group": "WC_in:TJU-492",
+   "ch": "15",
+   "n": 15135284,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": false,
+   "min": -602.11181640625,
+   "max": 724.79248046875,
+   "uvgrid": true,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null,
+   "lag_vs_first_ms": 3,
+   "corr_at_lag": 0.6510877440363668,
+   "corr_lag0": 0.6335091911769274
+  },
+  "WC_in_16439.mat": {
+   "group": "WC_in:439",
+   "ch": "16",
+   "n": 8736000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -3445.0,
+   "max": 4939.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_16439.mat"
+  },
+  "WC_in_16462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "16",
+   "n": 15060000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -4099.0,
+   "max": 5239.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null
+  },
+  "WC_in_16TJU-492.mat": {
+   "group": "WC_in:TJU-492",
+   "ch": "16",
+   "n": 15060405,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": false,
+   "min": -443.42041015625,
+   "max": 681.45751953125,
+   "uvgrid": true,
+   "sr_file": null,
+   "sr_out": 32556.0,
+   "out_file": "WC_out_16TJU-492.mat",
+   "lag_vs_first_ms": 7,
+   "corr_at_lag": 0.6743952468095749,
+   "corr_lag0": 0.6004500008209674
+  },
+  "WC_in_17462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "17",
+   "n": 15042000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -31537.0,
+   "max": 32768.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null
+  },
+  "WC_in_17TJU-492.mat": {
+   "group": "WC_in:TJU-492",
+   "ch": "17",
+   "n": 15063661,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": false,
+   "min": -456.085205078125,
+   "max": 530.242919921875,
+   "uvgrid": true,
+   "sr_file": null,
+   "sr_out": 32556.0,
+   "out_file": "WC_out_17TJU-492.mat",
+   "lag_vs_first_ms": 0,
+   "corr_at_lag": 0.7746880457638705,
+   "corr_lag0": 0.7746880457638705
+  },
+  "WC_in_18462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "18",
+   "n": 15030000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -32519.0,
+   "max": 32768.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null
+  },
+  "WC_in_19TJU-49.mat": {
+   "group": "WC_in:TJU-49",
+   "ch": "19",
+   "err": "'data'"
+  },
+  "WC_in_19TJU-492.mat": {
+   "group": "WC_in:TJU-492",
+   "ch": "19",
+   "n": 15301320,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": false,
+   "min": -1021.270751953125,
+   "max": 593.719482421875,
+   "uvgrid": true,
+   "sr_file": null,
+   "sr_out": 32556.0,
+   "out_file": "WC_out_19TJU-492.mat",
+   "lag_vs_first_ms": -6,
+   "corr_at_lag": 0.7526686869839405,
+   "corr_lag0": 0.7404172513431856
+  },
+  "WC_in_1TJU-492.mat": {
+   "group": "WC_in:TJU-492",
+   "ch": "1",
+   "n": 16675183,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": false,
+   "min": -415.0390625,
+   "max": 653.076171875,
+   "uvgrid": true,
+   "sr_file": null,
+   "sr_out": 32556.0,
+   "out_file": "WC_out_1TJU-492.mat",
+   "lag_vs_first_ms": -233,
+   "corr_at_lag": -0.43855415298222067,
+   "corr_lag0": -0.370853524766473
+  },
+  "WC_in_21461.mat": {
+   "group": "WC_in:461",
+   "ch": "21",
+   "n": 9516000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -2008.0,
+   "max": 1556.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_21461.mat"
+  },
+  "WC_in_22462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "22",
+   "n": 15030000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -30701.0,
+   "max": 32328.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_22462_2.mat"
+  },
+  "WC_in_22TJU-492.mat": {
+   "group": "WC_in:TJU-492",
+   "ch": "22",
+   "n": 15050638,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": false,
+   "min": -906.06689453125,
+   "max": 953.9794921875,
+   "uvgrid": true,
+   "sr_file": null,
+   "sr_out": 32556.0,
+   "out_file": "WC_out_22TJU-492.mat",
+   "lag_vs_first_ms": -8,
+   "corr_at_lag": 0.7931577536179168,
+   "corr_lag0": 0.7492260018715369
+  },
+  "WC_in_23462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "23",
+   "n": 15030000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -32035.0,
+   "max": 32768.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_23462_2.mat"
+  },
+  "WC_in_24462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "24",
+   "n": 15051000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -13719.0,
+   "max": 32768.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_24462_2.mat"
+  },
+  "WC_in_24TJU-49.mat": {
+   "group": "WC_in:TJU-49",
+   "ch": "24",
+   "err": "'data'"
+  },
+  "WC_in_24TJU-492.mat": {
+   "group": "WC_in:TJU-492",
+   "ch": "24",
+   "n": 15236208,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": false,
+   "min": -731.353759765625,
+   "max": 874.0234375,
+   "uvgrid": true,
+   "sr_file": null,
+   "sr_out": 32556.0,
+   "out_file": "WC_out_24TJU-492.mat",
+   "lag_vs_first_ms": 1,
+   "corr_at_lag": -0.40856098593401885,
+   "corr_lag0": -0.4073396928674659
+  },
+  "WC_in_25462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "25",
+   "n": 15120000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -351.0,
+   "max": 283.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_25462_2.mat"
+  },
+  "WC_in_26462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "26",
+   "n": 15150000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -1675.0,
+   "max": 1786.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_26462_2.mat"
+  },
+  "WC_in_26TJU-49.mat": {
+   "group": "WC_in:TJU-49",
+   "ch": "26",
+   "err": "'data'"
+  },
+  "WC_in_26TJU-492.mat": {
+   "group": "WC_in:TJU-492",
+   "ch": "26",
+   "n": 15464100,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": false,
+   "min": -1047.36328125,
+   "max": 557.708740234375,
+   "uvgrid": true,
+   "sr_file": null,
+   "sr_out": 32556.0,
+   "out_file": "WC_out_26TJU-492.mat",
+   "lag_vs_first_ms": -7,
+   "corr_at_lag": 0.8081814079458979,
+   "corr_lag0": 0.7964744073873387
+  },
+  "WC_in_27439.mat": {
+   "group": "WC_in:439",
+   "ch": "27",
+   "n": 9000000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -9957.0,
+   "max": 5574.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null
+  },
+  "WC_in_27462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "27",
+   "n": 15543000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -2040.0,
+   "max": 3285.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_27462_2.mat"
+  },
+  "WC_in_27TJU-492.mat": {
+   "group": "WC_in:TJU-492",
+   "ch": "27",
+   "n": 16766340,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": false,
+   "min": -356.597900390625,
+   "max": 353.240966796875,
+   "uvgrid": true,
+   "sr_file": null,
+   "sr_out": 32556.0,
+   "out_file": "WC_out_27TJU-492.mat",
+   "lag_vs_first_ms": 1915,
+   "corr_at_lag": -0.3219846418568571,
+   "corr_lag0": 0.009961088681580034
+  },
+  "WC_in_28462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "28",
+   "n": 15171000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -1710.0,
+   "max": 1280.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null
+  },
+  "WC_in_28TJU-492.mat": {
+   "group": "WC_in:TJU-492",
+   "ch": "28",
+   "n": 16766340,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": false,
+   "min": -708.465576171875,
+   "max": 1436.614990234375,
+   "uvgrid": true,
+   "sr_file": null,
+   "sr_out": 32556.0,
+   "out_file": "WC_out_28TJU-492.mat",
+   "lag_vs_first_ms": -10,
+   "corr_at_lag": -0.3273003005661891,
+   "corr_lag0": -0.3027126006122506
+  },
+  "WC_in_29462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "29",
+   "n": 15129000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -1428.0,
+   "max": 1876.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null
+  },
+  "WC_in_29TJU-492.mat": {
+   "group": "WC_in:TJU-492",
+   "ch": "29",
+   "n": 16684950,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": false,
+   "min": -748.138427734375,
+   "max": 610.65673828125,
+   "uvgrid": true,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null,
+   "lag_vs_first_ms": 0,
+   "corr_at_lag": 0.23143927950159943,
+   "corr_lag0": 0.23143927950159943
+  },
+  "WC_in_30462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "30",
+   "n": 15129000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -1161.0,
+   "max": 1461.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null
+  },
+  "WC_in_30TJU-492.mat": {
+   "group": "WC_in:TJU-492",
+   "ch": "30",
+   "n": 16701228,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": false,
+   "min": -602.874755859375,
+   "max": 665.283203125,
+   "uvgrid": true,
+   "sr_file": null,
+   "sr_out": 32556.0,
+   "out_file": "WC_out_30TJU-492.mat",
+   "lag_vs_first_ms": 2087,
+   "corr_at_lag": 0.1627529534981595,
+   "corr_lag0": 0.1137443438420904
+  },
+  "WC_in_31462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "31",
+   "n": 15159000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -1995.0,
+   "max": 1527.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null
+  },
+  "WC_in_31TJU-492.mat": {
+   "group": "WC_in:TJU-492",
+   "ch": "31",
+   "n": 16684950,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": false,
+   "min": -603.179931640625,
+   "max": 666.19873046875,
+   "uvgrid": true,
+   "sr_file": null,
+   "sr_out": 32556.0,
+   "out_file": "WC_out_31TJU-492.mat",
+   "lag_vs_first_ms": 2087,
+   "corr_at_lag": 0.16362205135323732,
+   "corr_lag0": 0.11277596670659462
+  },
+  "WC_in_32439.mat": {
+   "group": "WC_in:439",
+   "ch": "32",
+   "n": 9600000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -4641.0,
+   "max": 4119.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null
+  },
+  "WC_in_32462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "32",
+   "n": 15156000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -839.0,
+   "max": 641.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null
+  },
+  "WC_in_32TJU-492.mat": {
+   "group": "WC_in:TJU-492",
+   "ch": "32",
+   "n": 16007785,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": false,
+   "min": -4999.847412109375,
+   "max": 4999.847412109375,
+   "uvgrid": true,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null,
+   "lag_vs_first_ms": 15,
+   "corr_at_lag": 0.1784982450610105,
+   "corr_lag0": 0.17423490636054287
+  },
+  "WC_in_33462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "33",
+   "n": 15450000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -9228.0,
+   "max": 4172.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_33462_2.mat"
+  },
+  "WC_in_33_b428.mat": {
+   "group": "WC_in:b428",
+   "ch": "33",
+   "n": 10248000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -2410.0,
+   "max": 3156.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null
+  },
+  "WC_in_3439.mat": {
+   "group": "WC_in:439",
+   "ch": "3",
+   "n": 9003000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -1527.0,
+   "max": 4436.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_3439.mat"
+  },
+  "WC_in_34461.mat": {
+   "group": "WC_in:461",
+   "ch": "34",
+   "n": 9759000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -6700.0,
+   "max": 5764.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_34461.mat",
+   "lag_vs_first_ms": -8,
+   "corr_at_lag": -0.1614024545336943,
+   "corr_lag0": -0.10947165617486071
+  },
+  "WC_in_34_b428.mat": {
+   "group": "WC_in:b428",
+   "ch": "34",
+   "n": 10248000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -2175.0,
+   "max": 2878.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_34_b428.mat"
+  },
+  "WC_in_35461.mat": {
+   "group": "WC_in:461",
+   "ch": "35",
+   "n": 9756000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -2319.0,
+   "max": 1275.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_35461.mat",
+   "lag_vs_first_ms": 117,
+   "corr_at_lag": 0.09187483284462976,
+   "corr_lag0": 0.03443844720830818
+  },
+  "WC_in_35_a428.mat": {
+   "group": "WC_in:a428",
+   "ch": "35",
+   "n": 9546000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -1112.0,
+   "max": 1399.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_35_a428.mat"
+  },
+  "WC_in_35_b428.mat": {
+   "group": "WC_in:b428",
+   "ch": "35",
+   "n": 10248000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -1112.0,
+   "max": 1514.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_35_b428.mat"
+  },
+  "WC_in_36461.mat": {
+   "group": "WC_in:461",
+   "ch": "36",
+   "n": 9672000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -3815.0,
+   "max": 5617.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_36461.mat",
+   "lag_vs_first_ms": 24362,
+   "corr_at_lag": 0.09748858349536277,
+   "corr_lag0": 0.018007782423296002
+  },
+  "WC_in_36_a428.mat": {
+   "group": "WC_in:a428",
+   "ch": "36",
+   "n": 9546000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -1125.0,
+   "max": 1406.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_36_a428.mat",
+   "lag_vs_first_ms": 0,
+   "corr_at_lag": 0.8409400508745971,
+   "corr_lag0": 0.8409400508745971
+  },
+  "WC_in_36_b428.mat": {
+   "group": "WC_in:b428",
+   "ch": "36",
+   "n": 10251000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -1125.0,
+   "max": 1406.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_36_b428.mat"
+  },
+  "WC_in_37461.mat": {
+   "group": "WC_in:461",
+   "ch": "37",
+   "n": 9756000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -2279.0,
+   "max": 1434.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_37461.mat",
+   "lag_vs_first_ms": -1591,
+   "corr_at_lag": -0.14109082750021493,
+   "corr_lag0": 0.09153429649324243
+  },
+  "WC_in_37_a428.mat": {
+   "group": "WC_in:a428",
+   "ch": "37",
+   "n": 9540000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -1014.0,
+   "max": 1196.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_37_a428.mat",
+   "lag_vs_first_ms": 0,
+   "corr_at_lag": 0.7908967978247087,
+   "corr_lag0": 0.7908967978247087
+  },
+  "WC_in_37_b428.mat": {
+   "group": "WC_in:b428",
+   "ch": "37",
+   "n": 10251000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -1014.0,
+   "max": 1504.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_37_b428.mat"
+  },
+  "WC_in_38461.mat": {
+   "group": "WC_in:461",
+   "ch": "38",
+   "n": 9753000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -6113.0,
+   "max": 5884.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_38461.mat",
+   "lag_vs_first_ms": -166,
+   "corr_at_lag": 0.10770812609742828,
+   "corr_lag0": 0.057750945103180996
+  },
+  "WC_in_38_b428.mat": {
+   "group": "WC_in:b428",
+   "ch": "38",
+   "n": 10257000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -922.0,
+   "max": 1163.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_38_b428.mat"
+  },
+  "WC_in_39461.mat": {
+   "group": "WC_in:461",
+   "ch": "39",
+   "n": 9777000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -6537.0,
+   "max": 2505.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_39461.mat",
+   "lag_vs_first_ms": 84,
+   "corr_at_lag": 0.21442111826440285,
+   "corr_lag0": 0.15058164667054327
+  },
+  "WC_in_39_b428.mat": {
+   "group": "WC_in:b428",
+   "ch": "39",
+   "n": 10248000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -895.0,
+   "max": 1149.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_39_b428.mat"
+  },
+  "WC_in_3TJU-492.mat": {
+   "group": "WC_in:TJU-492",
+   "ch": "3",
+   "n": 16688205,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": false,
+   "min": -706.634521484375,
+   "max": 2882.99560546875,
+   "uvgrid": true,
+   "sr_file": null,
+   "sr_out": 32556.0,
+   "out_file": "WC_out_3TJU-492.mat",
+   "lag_vs_first_ms": -13,
+   "corr_at_lag": 0.16975324127883343,
+   "corr_lag0": 0.15022261207588625
+  },
+  "WC_in_40461.mat": {
+   "group": "WC_in:461",
+   "ch": "40",
+   "n": 9756000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -2959.0,
+   "max": 1466.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_40461.mat",
+   "lag_vs_first_ms": 525,
+   "corr_at_lag": -0.12647200160167088,
+   "corr_lag0": 0.019517275374702183
+  },
+  "WC_in_40_b428.mat": {
+   "group": "WC_in:b428",
+   "ch": "40",
+   "n": 10251000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -793.0,
+   "max": 1060.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_40_b428.mat"
+  },
+  "WC_in_41428.mat": {
+   "group": "WC_in:428",
+   "ch": "41",
+   "n": 9546000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -4003.0,
+   "max": 2463.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_41428.mat"
+  },
+  "WC_in_41461.mat": {
+   "group": "WC_in:461",
+   "ch": "41",
+   "n": 9678000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -4447.0,
+   "max": 12239.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_41461.mat",
+   "lag_vs_first_ms": -175,
+   "corr_at_lag": -0.12461226992321789,
+   "corr_lag0": 0.05221691143180709
+  },
+  "WC_in_42461.mat": {
+   "group": "WC_in:461",
+   "ch": "42",
+   "n": 9807000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -19505.0,
+   "max": 8898.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_42461.mat",
+   "lag_vs_first_ms": 1641,
+   "corr_at_lag": -0.11350245153021221,
+   "corr_lag0": 0.10635243844407039
+  },
+  "WC_in_43428.mat": {
+   "group": "WC_in:428",
+   "ch": "43",
+   "n": 9546000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -3888.0,
+   "max": 2588.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_43428.mat",
+   "lag_vs_first_ms": 0,
+   "corr_at_lag": 0.9586358118510884,
+   "corr_lag0": 0.9586358118510884
+  },
+  "WC_in_43461.mat": {
+   "group": "WC_in:461",
+   "ch": "43",
+   "n": 9876000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -12976.0,
+   "max": 2782.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_43461.mat",
+   "lag_vs_first_ms": 34,
+   "corr_at_lag": 0.11943440505797535,
+   "corr_lag0": 0.11426751697832485
+  },
+  "WC_in_4462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "4",
+   "n": 15078000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -932.0,
+   "max": 1010.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_4462_2.mat"
+  },
+  "WC_in_45428.mat": {
+   "group": "WC_in:428",
+   "ch": "45",
+   "n": 9570000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -3964.0,
+   "max": 2036.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_45428.mat",
+   "lag_vs_first_ms": 0,
+   "corr_at_lag": 0.8881389050579603,
+   "corr_lag0": 0.8881389050579603
+  },
+  "WC_in_45461.mat": {
+   "group": "WC_in:461",
+   "ch": "45",
+   "n": 9759000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -2348.0,
+   "max": 5841.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_45461.mat",
+   "lag_vs_first_ms": -176,
+   "corr_at_lag": -0.135949466835975,
+   "corr_lag0": 0.09277083396062578
+  },
+  "WC_in_46_a428.mat": {
+   "group": "WC_in:a428",
+   "ch": "46",
+   "n": 9519000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -3521.0,
+   "max": 2000.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_46_a428.mat",
+   "lag_vs_first_ms": -9,
+   "corr_at_lag": 0.4751983089227366,
+   "corr_lag0": 0.46351943032480875
+  },
+  "WC_in_46_b428.mat": {
+   "group": "WC_in:b428",
+   "ch": "46",
+   "n": 10194000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -4034.0,
+   "max": 2293.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_46_b428.mat"
+  },
+  "WC_in_48461.mat": {
+   "group": "WC_in:461",
+   "ch": "48",
+   "n": 9834000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -2259.0,
+   "max": 3345.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_48461.mat",
+   "lag_vs_first_ms": -34,
+   "corr_at_lag": 0.20674324042375194,
+   "corr_lag0": 0.18351287185017492
+  },
+  "WC_in_48_b428.mat": {
+   "group": "WC_in:b428",
+   "ch": "48",
+   "n": 10194000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -4164.0,
+   "max": 2694.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_48_b428.mat"
+  },
+  "WC_in_49439.mat": {
+   "group": "WC_in:439",
+   "ch": "49",
+   "n": 9600000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -14760.0,
+   "max": 9101.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null
+  },
+  "WC_in_49461.mat": {
+   "group": "WC_in:461",
+   "ch": "49",
+   "n": 9549000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -2608.0,
+   "max": 7895.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_49461.mat",
+   "lag_vs_first_ms": -484,
+   "corr_at_lag": 0.10837944674567751,
+   "corr_lag0": 0.011640014523063019
+  },
+  "WC_in_4TJU-492.mat": {
+   "group": "WC_in:TJU-492",
+   "ch": "4",
+   "n": 16642627,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": false,
+   "min": -546.722412109375,
+   "max": 1948.699951171875,
+   "uvgrid": true,
+   "sr_file": null,
+   "sr_out": 32556.0,
+   "out_file": "WC_out_4TJU-492.mat",
+   "lag_vs_first_ms": 29345,
+   "corr_at_lag": 0.18339018266382154,
+   "corr_lag0": -0.006477501307376347
+  },
+  "WC_in_50461.mat": {
+   "group": "WC_in:461",
+   "ch": "50",
+   "n": 9492000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -3178.0,
+   "max": 2913.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_50461.mat",
+   "lag_vs_first_ms": 6408,
+   "corr_at_lag": -0.10031532439075899,
+   "corr_lag0": 0.053334166487905926
+  },
+  "WC_in_51461.mat": {
+   "group": "WC_in:461",
+   "ch": "51",
+   "n": 9573000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -2835.0,
+   "max": 2550.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_51461.mat",
+   "lag_vs_first_ms": 6408,
+   "corr_at_lag": -0.09626370774461053,
+   "corr_lag0": 0.07606535089522616
+  },
+  "WC_in_52461.mat": {
+   "group": "WC_in:461",
+   "ch": "52",
+   "n": 9594000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -3451.0,
+   "max": 4331.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_52461.mat",
+   "lag_vs_first_ms": 6391,
+   "corr_at_lag": -0.10213630377036134,
+   "corr_lag0": 0.0496854271641804
+  },
+  "WC_in_53461.mat": {
+   "group": "WC_in:461",
+   "ch": "53",
+   "n": 9597000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -1408.0,
+   "max": 3772.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_53461.mat",
+   "lag_vs_first_ms": -400,
+   "corr_at_lag": 0.13270679723264564,
+   "corr_lag0": 0.014306951907344895
+  },
+  "WC_in_54461.mat": {
+   "group": "WC_in:461",
+   "ch": "54",
+   "n": 9525000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -7020.0,
+   "max": 3665.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_54461.mat",
+   "lag_vs_first_ms": 24297,
+   "corr_at_lag": 0.10596327690449579,
+   "corr_lag0": -0.0027932516624520854
+  },
+  "WC_in_5462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "5",
+   "n": 15075000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -894.0,
+   "max": 838.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null
+  },
+  "WC_in_55461.mat": {
+   "group": "WC_in:461",
+   "ch": "55",
+   "n": 9561000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -1440.0,
+   "max": 3376.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_55461.mat",
+   "lag_vs_first_ms": 50080,
+   "corr_at_lag": -0.09589371901819725,
+   "corr_lag0": 0.04540738883100069
+  },
+  "WC_in_56461.mat": {
+   "group": "WC_in:461",
+   "ch": "56",
+   "n": 9558000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -1941.0,
+   "max": 3607.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null,
+   "lag_vs_first_ms": 117,
+   "corr_at_lag": 0.10717261957323988,
+   "corr_lag0": 0.08356266125859065
+  },
+  "WC_in_57461.mat": {
+   "group": "WC_in:461",
+   "ch": "57",
+   "n": 9513000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -1125.0,
+   "max": 945.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_57461.mat",
+   "lag_vs_first_ms": 24,
+   "corr_at_lag": -0.24881689626874043,
+   "corr_lag0": 0.0004491142402268286
+  },
+  "WC_in_58461.mat": {
+   "group": "WC_in:461",
+   "ch": "58",
+   "n": 9510000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -1279.0,
+   "max": 5401.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_58461.mat",
+   "lag_vs_first_ms": 74,
+   "corr_at_lag": -0.27353503478111935,
+   "corr_lag0": 0.030423294179219643
+  },
+  "WC_in_59461.mat": {
+   "group": "WC_in:461",
+   "ch": "59",
+   "n": 9510000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -1658.0,
+   "max": 1174.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_59461.mat",
+   "lag_vs_first_ms": 399,
+   "corr_at_lag": 0.16562797293113515,
+   "corr_lag0": 0.06764075730653513
+  },
+  "WC_in_5TJU-492.mat": {
+   "group": "WC_in:TJU-492",
+   "ch": "5",
+   "n": 16675183,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": false,
+   "min": -579.071044921875,
+   "max": 2392.88330078125,
+   "uvgrid": true,
+   "sr_file": null,
+   "sr_out": 32556.0,
+   "out_file": "WC_out_5TJU-492.mat",
+   "lag_vs_first_ms": -6250,
+   "corr_at_lag": -0.1802186944383033,
+   "corr_lag0": -0.018665388679146765
+  },
+  "WC_in_60461.mat": {
+   "group": "WC_in:461",
+   "ch": "60",
+   "n": 9519000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -1438.0,
+   "max": 1146.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_60461.mat",
+   "lag_vs_first_ms": -25,
+   "corr_at_lag": -0.28995340454891516,
+   "corr_lag0": -0.1356787907807941
+  },
+  "WC_in_62461.mat": {
+   "group": "WC_in:461",
+   "ch": "62",
+   "n": 9516000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -1105.0,
+   "max": 711.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_62461.mat",
+   "lag_vs_first_ms": 41,
+   "corr_at_lag": -0.2735482834994475,
+   "corr_lag0": -0.058857658401301145
+  },
+  "WC_in_63461.mat": {
+   "group": "WC_in:461",
+   "ch": "63",
+   "n": 9516000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -2932.0,
+   "max": 1085.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null,
+   "lag_vs_first_ms": 25,
+   "corr_at_lag": -0.24184928063850747,
+   "corr_lag0": -0.029556542482136957
+  },
+  "WC_in_6439.mat": {
+   "group": "WC_in:439",
+   "ch": "6",
+   "n": 8940000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -2861.0,
+   "max": 2394.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_6439.mat"
+  },
+  "WC_in_64461.mat": {
+   "group": "WC_in:461",
+   "ch": "64",
+   "n": 9522000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -4274.0,
+   "max": 1572.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_64461.mat",
+   "lag_vs_first_ms": 8,
+   "corr_at_lag": -0.23173450375503907,
+   "corr_lag0": -0.031673162427197005
+  },
+  "WC_in_6462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "6",
+   "n": 15060000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -640.0,
+   "max": 919.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_6462_2.mat"
+  },
+  "WC_in_7439.mat": {
+   "group": "WC_in:439",
+   "ch": "7",
+   "n": 9027000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -1527.0,
+   "max": 1050.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_7439.mat"
+  },
+  "WC_in_7462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "7",
+   "n": 15090000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -677.0,
+   "max": 784.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null
+  },
+  "WC_in_80462.mat": {
+   "group": "WC_in:462",
+   "ch": "80",
+   "n": 2294800,
+   "dtype": "int16",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -6083.0,
+   "max": 11171.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 40000.0,
+   "out_file": "WC_out_80462.mat",
+   "lag_vs_first_ms": -5664,
+   "corr_at_lag": 0.1966001612453875,
+   "corr_lag0": 0.12958567338774984
+  },
+  "WC_in_81462.mat": {
+   "group": "WC_in:462",
+   "ch": "81",
+   "n": 2256800,
+   "dtype": "int16",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -8150.0,
+   "max": 18190.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 40000.0,
+   "out_file": "WC_out_81462.mat",
+   "lag_vs_first_ms": 3683,
+   "corr_at_lag": 0.20967554335652033,
+   "corr_lag0": 0.0979197979432377
+  },
+  "WC_in_82462.mat": {
+   "group": "WC_in:462",
+   "ch": "82",
+   "n": 2294800,
+   "dtype": "int16",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -7261.0,
+   "max": 16740.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 40000.0,
+   "out_file": "WC_out_82462.mat",
+   "lag_vs_first_ms": -3382,
+   "corr_at_lag": 0.19491859125346864,
+   "corr_lag0": 0.11246380329709255
+  },
+  "WC_in_8462_2.mat": {
+   "group": "WC_in:462_2",
+   "ch": "8",
+   "n": 15090000,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -1639.0,
+   "max": 1035.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 30000.0,
+   "out_file": "WC_out_8462_2.mat"
+  },
+  "WC_in_88462.mat": {
+   "group": "WC_in:462",
+   "ch": "88",
+   "n": 2284800,
+   "dtype": "int16",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -6981.0,
+   "max": 20921.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 40000.0,
+   "out_file": "WC_out_88462.mat",
+   "lag_vs_first_ms": -4948,
+   "corr_at_lag": 0.18778815089083276,
+   "corr_lag0": 0.06906294523279986
+  },
+  "WC_in_97462.mat": {
+   "group": "WC_in:462",
+   "ch": "97",
+   "n": 2286000,
+   "dtype": "int16",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -5879.0,
+   "max": 5827.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 40000.0,
+   "out_file": "WC_out_97462.mat",
+   "lag_vs_first_ms": 15844,
+   "corr_at_lag": 0.1343926862054979,
+   "corr_lag0": 0.03583845646629375
+  },
+  "WC_in_98462.mat": {
+   "group": "WC_in:462",
+   "ch": "98",
+   "n": 2316800,
+   "dtype": "int16",
+   "keys": [
+    "data"
+   ],
+   "int": true,
+   "min": -6935.0,
+   "max": 5455.0,
+   "uvgrid": false,
+   "sr_file": null,
+   "sr_out": 40000.0,
+   "out_file": "WC_out_98462.mat",
+   "lag_vs_first_ms": 2141,
+   "corr_at_lag": -0.1326673420971654,
+   "corr_lag0": 0.037407593994546115
+  },
+  "WC_in_9TJU-492.mat": {
+   "group": "WC_in:TJU-492",
+   "ch": "9",
+   "n": 15167840,
+   "dtype": "float64",
+   "keys": [
+    "data"
+   ],
+   "int": false,
+   "min": -1207.733154296875,
+   "max": 672.607421875,
+   "uvgrid": true,
+   "sr_file": null,
+   "sr_out": null,
+   "out_file": null,
+   "lag_vs_first_ms": 1,
+   "corr_at_lag": 0.7616601043468515,
+   "corr_lag0": 0.7598282955325519
+  }
+ },
+ "groups": {
+  "487wave_in": [
+   "487wave_in_LA1.mat",
+   "487wave_in_LA2.mat",
+   "487wave_in_LA3.mat",
+   "487wave_in_LA4.mat",
+   "487wave_in_LA5.mat",
+   "487wave_in_LA6.mat",
+   "487wave_in_LA7.mat",
+   "487wave_in_LA8.mat",
+   "487wave_in_LAH1.mat",
+   "487wave_in_LAH2.mat",
+   "487wave_in_LAH3.mat",
+   "487wave_in_LAH6.mat",
+   "487wave_in_LEC2.mat",
+   "487wave_in_LEC3.mat",
+   "487wave_in_LEC4.mat",
+   "487wave_in_LEC5.mat",
+   "487wave_in_LEC6.mat",
+   "487wave_in_LEC7.mat",
+   "487wave_in_LEC8.mat"
+  ],
+  "488wave_in": [
+   "488wave_in_LPGH1.mat",
+   "488wave_in_LPGH4.mat",
+   "488wave_in_LPGH5.mat",
+   "488wave_in_LPGH6.mat",
+   "488wave_in_LPGH7.mat",
+   "488wave_in_LTP3.mat",
+   "488wave_in_LTP4.mat",
+   "488wave_in_LTP5.mat",
+   "488wave_in_LTP7.mat",
+   "488wave_in_LTP8.mat",
+   "488wave_in_RA1.mat",
+   "488wave_in_RA2.mat",
+   "488wave_in_RA4.mat",
+   "488wave_in_REC1.mat",
+   "488wave_in_REC2.mat",
+   "488wave_in_REC3.mat",
+   "488wave_in_REC4.mat",
+   "488wave_in_REC5.mat",
+   "488wave_in_REC6.mat"
+  ],
+  "489_2wave_in": [
+   "489_2wave_in_LA2.mat",
+   "489_2wave_in_LA3.mat",
+   "489_2wave_in_LA4.mat",
+   "489_2wave_in_LA5.mat",
+   "489_2wave_in_LA6.mat",
+   "489_2wave_in_LEC1.mat",
+   "489_2wave_in_LEC2.mat",
+   "489_2wave_in_LEC3.mat",
+   "489_2wave_in_LEC4.mat",
+   "489_2wave_in_LEC5.mat",
+   "489_2wave_in_LSTG1.mat",
+   "489_2wave_in_LSTG2.mat",
+   "489_2wave_in_LSTG3.mat",
+   "489_2wave_in_LSTG5.mat",
+   "489_2wave_in_LSTG6.mat",
+   "489_2wave_in_LSTG7.mat",
+   "489_2wave_in_LSTG8.mat",
+   "489_2wave_in_RAH2.mat",
+   "489_2wave_in_RAH3.mat",
+   "489_2wave_in_RAH4.mat",
+   "489_2wave_in_RAH6.mat"
+  ],
+  "489wave_in": [
+   "489wave_in_LA1.mat",
+   "489wave_in_LA2.mat",
+   "489wave_in_LA3.mat",
+   "489wave_in_LA4.mat",
+   "489wave_in_LA5.mat",
+   "489wave_in_LA6.mat",
+   "489wave_in_LA8.mat",
+   "489wave_in_LEC1.mat",
+   "489wave_in_LEC2.mat",
+   "489wave_in_LEC3.mat",
+   "489wave_in_LEC4.mat",
+   "489wave_in_LEC6.mat",
+   "489wave_in_LEC7.mat",
+   "489wave_in_LEC8.mat",
+   "489wave_in_LMH2.mat",
+   "489wave_in_LMH3.mat",
+   "489wave_in_LMH4.mat",
+   "489wave_in_LMH7.mat",
+   "489wave_in_LMH8.mat",
+   "489wave_in_LPGH4.mat",
+   "489wave_in_RAH1.mat",
+   "489wave_in_RAH2.mat",
+   "489wave_in_RAH4.mat",
+   "489wave_in_RAH5.mat",
+   "489wave_in_RAH6.mat",
+   "489wave_in_RAH7.mat",
+   "489wave_in_RAH8.mat"
+  ],
+  "WC_in:newTJU-492": [
+   "WC_in1_newTJU-492.mat",
+   "WC_in3_newTJU-492.mat",
+   "WC_in4_newTJU-492.mat",
+   "WC_in5_newTJU-492.mat"
+  ],
+  "WC_in:462_2": [
+   "WC_in2462_2.mat",
+   "WC_in3462_2.mat",
+   "WC_in41462_2.mat",
+   "WC_in42462_2.mat",
+   "WC_in43462_2.mat",
+   "WC_in44462_2.mat",
+   "WC_in45462_2.mat",
+   "WC_in46462_2.mat",
+   "WC_in47462_2.mat",
+   "WC_in48462_2.mat",
+   "WC_in53462_2.mat",
+   "WC_in59462_2.mat",
+   "WC_in61462_2.mat",
+   "WC_in62462_2.mat",
+   "WC_in63462_2.mat",
+   "WC_in64462_2.mat",
+   "WC_in65462_2.mat",
+   "WC_in_10462_2.mat",
+   "WC_in_11462_2.mat",
+   "WC_in_12462_2.mat",
+   "WC_in_13462_2.mat",
+   "WC_in_14462_2.mat",
+   "WC_in_15462_2.mat",
+   "WC_in_16462_2.mat",
+   "WC_in_17462_2.mat",
+   "WC_in_18462_2.mat",
+   "WC_in_22462_2.mat",
+   "WC_in_23462_2.mat",
+   "WC_in_24462_2.mat",
+   "WC_in_25462_2.mat",
+   "WC_in_26462_2.mat",
+   "WC_in_27462_2.mat",
+   "WC_in_28462_2.mat",
+   "WC_in_29462_2.mat",
+   "WC_in_30462_2.mat",
+   "WC_in_31462_2.mat",
+   "WC_in_32462_2.mat",
+   "WC_in_33462_2.mat",
+   "WC_in_4462_2.mat",
+   "WC_in_5462_2.mat",
+   "WC_in_6462_2.mat",
+   "WC_in_7462_2.mat",
+   "WC_in_8462_2.mat"
+  ],
+  "WC_in:439": [
+   "WC_in_10439.mat",
+   "WC_in_11439.mat",
+   "WC_in_12439.mat",
+   "WC_in_13439.mat",
+   "WC_in_14439.mat",
+   "WC_in_15439.mat",
+   "WC_in_16439.mat",
+   "WC_in_27439.mat",
+   "WC_in_32439.mat",
+   "WC_in_3439.mat",
+   "WC_in_49439.mat",
+   "WC_in_6439.mat",
+   "WC_in_7439.mat"
+  ],
+  "WC_in:462": [
+   "WC_in_104462.mat",
+   "WC_in_105462.mat",
+   "WC_in_106462.mat",
+   "WC_in_107462.mat",
+   "WC_in_108462.mat",
+   "WC_in_109462.mat",
+   "WC_in_111462.mat",
+   "WC_in_113462.mat",
+   "WC_in_114462.mat",
+   "WC_in_115462.mat",
+   "WC_in_116462.mat",
+   "WC_in_117462.mat",
+   "WC_in_118462.mat",
+   "WC_in_119462.mat",
+   "WC_in_120462.mat",
+   "WC_in_80462.mat",
+   "WC_in_81462.mat",
+   "WC_in_82462.mat",
+   "WC_in_88462.mat",
+   "WC_in_97462.mat",
+   "WC_in_98462.mat"
+  ],
+  "WC_in:TJU-49": [
+   "WC_in_10TJU-49.mat",
+   "WC_in_11TJU-49.mat",
+   "WC_in_19TJU-49.mat",
+   "WC_in_24TJU-49.mat",
+   "WC_in_26TJU-49.mat"
+  ],
+  "WC_in:TJU-492": [
+   "WC_in_10TJU-492.mat",
+   "WC_in_11TJU-492.mat",
+   "WC_in_12TJU-492.mat",
+   "WC_in_13TJU-492.mat",
+   "WC_in_14TJU-492.mat",
+   "WC_in_15TJU-492.mat",
+   "WC_in_16TJU-492.mat",
+   "WC_in_17TJU-492.mat",
+   "WC_in_19TJU-492.mat",
+   "WC_in_1TJU-492.mat",
+   "WC_in_22TJU-492.mat",
+   "WC_in_24TJU-492.mat",
+   "WC_in_26TJU-492.mat",
+   "WC_in_27TJU-492.mat",
+   "WC_in_28TJU-492.mat",
+   "WC_in_29TJU-492.mat",
+   "WC_in_30TJU-492.mat",
+   "WC_in_31TJU-492.mat",
+   "WC_in_32TJU-492.mat",
+   "WC_in_3TJU-492.mat",
+   "WC_in_4TJU-492.mat",
+   "WC_in_5TJU-492.mat",
+   "WC_in_9TJU-492.mat"
+  ],
+  "WC_in:461": [
+   "WC_in_21461.mat",
+   "WC_in_34461.mat",
+   "WC_in_35461.mat",
+   "WC_in_36461.mat",
+   "WC_in_37461.mat",
+   "WC_in_38461.mat",
+   "WC_in_39461.mat",
+   "WC_in_40461.mat",
+   "WC_in_41461.mat",
+   "WC_in_42461.mat",
+   "WC_in_43461.mat",
+   "WC_in_45461.mat",
+   "WC_in_48461.mat",
+   "WC_in_49461.mat",
+   "WC_in_50461.mat",
+   "WC_in_51461.mat",
+   "WC_in_52461.mat",
+   "WC_in_53461.mat",
+   "WC_in_54461.mat",
+   "WC_in_55461.mat",
+   "WC_in_56461.mat",
+   "WC_in_57461.mat",
+   "WC_in_58461.mat",
+   "WC_in_59461.mat",
+   "WC_in_60461.mat",
+   "WC_in_62461.mat",
+   "WC_in_63461.mat",
+   "WC_in_64461.mat"
+  ],
+  "WC_in:b428": [
+   "WC_in_33_b428.mat",
+   "WC_in_34_b428.mat",
+   "WC_in_35_b428.mat",
+   "WC_in_36_b428.mat",
+   "WC_in_37_b428.mat",
+   "WC_in_38_b428.mat",
+   "WC_in_39_b428.mat",
+   "WC_in_40_b428.mat",
+   "WC_in_46_b428.mat",
+   "WC_in_48_b428.mat"
+  ],
+  "WC_in:a428": [
+   "WC_in_35_a428.mat",
+   "WC_in_36_a428.mat",
+   "WC_in_37_a428.mat",
+   "WC_in_46_a428.mat"
+  ],
+  "WC_in:428": [
+   "WC_in_41428.mat",
+   "WC_in_43428.mat",
+   "WC_in_45428.mat"
+  ]
+ },
+ "subset": [
+  {
+   "clip": "487wave_in_LA1.mat",
+   "long": "487_038_LA1.mat",
+   "coarse_start": 44945080,
+   "coarse_r": 0.9906216758629734,
+   "start": 44945066,
+   "max_abs_diff_uV": 2.2737367544323206e-13,
+   "frac_exact": 1.0,
+   "clip_inside": true,
+   "first_bad": null
+  },
+  {
+   "clip": "487wave_in_LA1.mat",
+   "long": "487_044_LA1.mat",
+   "coarse_start": 54415760,
+   "coarse_r": 0.49085359939951667
+  },
+  {
+   "clip": "487wave_in_LA2.mat",
+   "long": "487_038_LA2.mat",
+   "coarse_start": 44945080,
+   "coarse_r": 0.9915002218616439,
+   "start": 44945066,
+   "max_abs_diff_uV": 4.547473508864641e-13,
+   "frac_exact": 1.0,
+   "clip_inside": true,
+   "first_bad": null
+  },
+  {
+   "clip": "487wave_in_LA2.mat",
+   "long": "487_044_LA2.mat",
+   "coarse_start": 54415760,
+   "coarse_r": 0.5504789709331188
+  },
+  {
+   "clip": "487wave_in_LA3.mat",
+   "long": "487_038_LA3.mat",
+   "coarse_start": 44945080,
+   "coarse_r": 0.989842022407898,
+   "start": 44945066,
+   "max_abs_diff_uV": 1.1368683772161603e-13,
+   "frac_exact": 1.0,
+   "clip_inside": true,
+   "first_bad": null
+  },
+  {
+   "clip": "487wave_in_LA3.mat",
+   "long": "487_044_LA3.mat",
+   "coarse_start": 54416440,
+   "coarse_r": 0.5488734291026713
+  },
+  {
+   "clip": "487wave_in_LA4.mat",
+   "long": "487_038_LA4.mat",
+   "coarse_start": 44945080,
+   "coarse_r": 0.9918429787212601,
+   "start": 44945066,
+   "max_abs_diff_uV": 1.1368683772161603e-13,
+   "frac_exact": 1.0,
+   "clip_inside": true,
+   "first_bad": null
+  },
+  {
+   "clip": "487wave_in_LA4.mat",
+   "long": "487_044_LA4.mat",
+   "coarse_start": 54387760,
+   "coarse_r": 0.4007776041565689
+  },
+  {
+   "clip": "487wave_in_LA5.mat",
+   "long": "487_038_LA5.mat",
+   "coarse_start": 44945080,
+   "coarse_r": 0.9895085060906087,
+   "start": 44945066,
+   "max_abs_diff_uV": 2.2737367544323206e-13,
+   "frac_exact": 1.0,
+   "clip_inside": true,
+   "first_bad": null
+  },
+  {
+   "clip": "487wave_in_LA5.mat",
+   "long": "487_044_LA5.mat",
+   "coarse_start": 54406440,
+   "coarse_r": 0.4322432268098228
+  },
+  {
+   "clip": "487wave_in_LA6.mat",
+   "long": "487_038_LA6.mat",
+   "coarse_start": 44945080,
+   "coarse_r": 0.9929153275190302,
+   "start": 44945066,
+   "max_abs_diff_uV": 2.2737367544323206e-13,
+   "frac_exact": 1.0,
+   "clip_inside": true,
+   "first_bad": null
+  },
+  {
+   "clip": "487wave_in_LA6.mat",
+   "long": "487_044_LA6.mat",
+   "coarse_start": 4843880,
+   "coarse_r": 0.3421396028631007
+  },
+  {
+   "clip": "487wave_in_LA7.mat",
+   "long": "487_038_LA7.mat",
+   "coarse_start": 44945080,
+   "coarse_r": 0.9905769686063091,
+   "start": 44945066,
+   "max_abs_diff_uV": 2.2737367544323206e-13,
+   "frac_exact": 1.0,
+   "clip_inside": true,
+   "first_bad": null
+  },
+  {
+   "clip": "487wave_in_LA7.mat",
+   "long": "487_044_LA7.mat",
+   "coarse_start": 54385760,
+   "coarse_r": 0.5384027303318737
+  },
+  {
+   "clip": "487wave_in_LA8.mat",
+   "long": "487_038_LA8.mat",
+   "coarse_start": 44945080,
+   "coarse_r": 0.9894419461772047,
+   "start": 44945066,
+   "max_abs_diff_uV": 2.2737367544323206e-13,
+   "frac_exact": 1.0,
+   "clip_inside": true,
+   "first_bad": null
+  },
+  {
+   "clip": "487wave_in_LA8.mat",
+   "long": "487_044_LA8.mat",
+   "coarse_start": 54386440,
+   "coarse_r": 0.6160375221625214
+  },
+  {
+   "clip": "487wave_in_LAH1.mat",
+   "long": "487_038_LAH1.mat",
+   "coarse_start": 44945080,
+   "coarse_r": 0.9971378324340044,
+   "start": 44945066,
+   "max_abs_diff_uV": 1622.467041015625,
+   "frac_exact": 0.003111807036247335,
+   "clip_inside": true,
+   "first_bad": 0
+  },
+  {
+   "clip": "487wave_in_LAH1.mat",
+   "long": "487_044_LAH1.mat",
+   "coarse_start": 10345240,
+   "coarse_r": 0.18342978624626216
+  },
+  {
+   "clip": "487wave_in_LAH2.mat",
+   "long": "487_038_LAH2.mat",
+   "coarse_start": 44945080,
+   "coarse_r": 0.9985043416985433,
+   "start": 44945066,
+   "max_abs_diff_uV": 4.547473508864641e-13,
+   "frac_exact": 1.0,
+   "clip_inside": true,
+   "first_bad": null
+  },
+  {
+   "clip": "487wave_in_LAH2.mat",
+   "long": "487_044_LAH2.mat",
+   "coarse_start": 12686440,
+   "coarse_r": 0.19388686887803616
+  },
+  {
+   "clip": "487wave_in_LAH3.mat",
+   "long": "487_038_LAH3.mat",
+   "coarse_start": 44945080,
+   "coarse_r": 0.9978508150812005,
+   "start": 44945066,
+   "max_abs_diff_uV": 4.547473508864641e-13,
+   "frac_exact": 1.0,
+   "clip_inside": true,
+   "first_bad": null
+  },
+  {
+   "clip": "487wave_in_LAH3.mat",
+   "long": "487_044_LAH3.mat",
+   "coarse_start": 53575800,
+   "coarse_r": 0.21379398815271883
+  },
+  {
+   "clip": "487wave_in_LAH6.mat",
+   "long": "487_038_LAH6.mat",
+   "coarse_start": 44945080,
+   "coarse_r": 0.9962441837108282,
+   "start": 44945066,
+   "max_abs_diff_uV": 4.547473508864641e-13,
+   "frac_exact": 1.0,
+   "clip_inside": true,
+   "first_bad": null
+  },
+  {
+   "clip": "487wave_in_LEC2.mat",
+   "long": "487_044_LEC2.mat",
+   "coarse_start": 54413120,
+   "coarse_r": 0.6980069734207798
+  },
+  {
+   "clip": "487wave_in_LEC3.mat",
+   "long": "487_044_LEC3.mat",
+   "coarse_start": 54414440,
+   "coarse_r": 0.6475571212742652
+  },
+  {
+   "clip": "487wave_in_LEC4.mat",
+   "long": "487_044_LEC4.mat",
+   "coarse_start": 54416440,
+   "coarse_r": 0.630477048887813
+  },
+  {
+   "clip": "487wave_in_LEC5.mat",
+   "long": "487_044_LEC5.mat",
+   "coarse_start": 54350440,
+   "coarse_r": 0.573108323219771
+  },
+  {
+   "clip": "487wave_in_LEC6.mat",
+   "long": "487_044_LEC6.mat",
+   "coarse_start": 54405760,
+   "coarse_r": 0.6161256047098242
+  },
+  {
+   "clip": "487wave_in_LEC7.mat",
+   "long": "487_044_LEC7.mat",
+   "coarse_start": 54416440,
+   "coarse_r": 0.704210086203223
+  },
+  {
+   "clip": "487wave_in_LEC8.mat",
+   "long": "487_044_LEC8.mat",
+   "coarse_start": 2018200,
+   "coarse_r": 0.656739062332128
+  },
+  {
+   "clip": "488wave_in_RA1.mat",
+   "long": "488_010_RA1.mat",
+   "coarse_start": 17662480,
+   "coarse_r": 0.6523218090793393
+  },
+  {
+   "clip": "488wave_in_RA2.mat",
+   "long": "488_010_RA2.mat",
+   "coarse_start": 17662520,
+   "coarse_r": 0.39406382411759483
+  },
+  {
+   "clip": "488wave_in_RA4.mat",
+   "long": "488_010_RA4.mat",
+   "coarse_start": 17663680,
+   "coarse_r": 0.5083805151466667
+  },
+  {
+   "clip": "488wave_in_REC1.mat",
+   "long": "488_010_REC1.mat",
+   "coarse_start": 17663920,
+   "coarse_r": 0.39580692526343547
+  },
+  {
+   "clip": "488wave_in_REC2.mat",
+   "long": "488_010_REC2.mat",
+   "coarse_start": 17662400,
+   "coarse_r": 0.3999577377885192
+  },
+  {
+   "clip": "488wave_in_REC3.mat",
+   "long": "488_010_REC3.mat",
+   "coarse_start": 101777080,
+   "coarse_r": 0.2733882381744158
+  },
+  {
+   "clip": "488wave_in_REC5.mat",
+   "long": "488_010_REC5.mat",
+   "coarse_start": 17662400,
+   "coarse_r": 0.4156243458911855
+  },
+  {
+   "clip": "488wave_in_REC6.mat",
+   "long": "488_010_REC6.mat",
+   "coarse_start": 17662440,
+   "coarse_r": 0.39258394972995686
+  },
+  {
+   "clip": "489_2wave_in_LA2.mat",
+   "long": "489_000_LA2.mat",
+   "coarse_start": 54000200,
+   "coarse_r": 0.9993115951582537,
+   "start": 54000191,
+   "max_abs_diff_uV": 4.547473508864641e-13,
+   "frac_exact": 1.0,
+   "clip_inside": true,
+   "first_bad": null
+  },
+  {
+   "clip": "489_2wave_in_LA2.mat",
+   "long": "489_030_LA2.mat",
+   "coarse_start": 98255160,
+   "coarse_r": 0.347067136060315
+  },
+  {
+   "clip": "489_2wave_in_LA3.mat",
+   "long": "489_000_LA3.mat",
+   "coarse_start": 54000200,
+   "coarse_r": 0.9991673509436622,
+   "start": 54000191,
+   "max_abs_diff_uV": 4.547473508864641e-13,
+   "frac_exact": 1.0,
+   "clip_inside": true,
+   "first_bad": null
+  },
+  {
+   "clip": "489_2wave_in_LA4.mat",
+   "long": "489_000_LA4.mat",
+   "coarse_start": 54000200,
+   "coarse_r": 0.9992608319918854,
+   "start": 54000191,
+   "max_abs_diff_uV": 4.547473508864641e-13,
+   "frac_exact": 1.0,
+   "clip_inside": true,
+   "first_bad": null
+  },
+  {
+   "clip": "489_2wave_in_LA5.mat",
+   "long": "489_000_LA5.mat",
+   "coarse_start": 54000200,
+   "coarse_r": 0.9922156375921696,
+   "start": 54000191,
+   "max_abs_diff_uV": 4.547473508864641e-13,
+   "frac_exact": 1.0,
+   "clip_inside": true,
+   "first_bad": null
+  },
+  {
+   "clip": "489_2wave_in_LA6.mat",
+   "long": "489_000_LA6.mat",
+   "coarse_start": 54000200,
+   "coarse_r": 0.998989804435307,
+   "start": 54000191,
+   "max_abs_diff_uV": 4.547473508864641e-13,
+   "frac_exact": 1.0,
+   "clip_inside": true,
+   "first_bad": null
+  },
+  {
+   "clip": "489_2wave_in_LEC1.mat",
+   "long": "489_000_LEC1.mat",
+   "coarse_start": 54000200,
+   "coarse_r": 0.9999109103644862,
+   "start": 54000191,
+   "max_abs_diff_uV": 1.1368683772161603e-13,
+   "frac_exact": 1.0,
+   "clip_inside": true,
+   "first_bad": null
+  },
+  {
+   "clip": "489_2wave_in_LEC1.mat",
+   "long": "489_030_LEC1.mat",
+   "coarse_start": 44075240,
+   "coarse_r": 0.5179048011109805
+  },
+  {
+   "clip": "489_2wave_in_LEC2.mat",
+   "long": "489_030_LEC2.mat",
+   "coarse_start": 67898200,
+   "coarse_r": 0.3342676117427635
+  },
+  {
+   "clip": "489_2wave_in_LEC3.mat",
+   "long": "489_000_LEC3.mat",
+   "coarse_start": 54000200,
+   "coarse_r": 0.9994078473404495,
+   "start": 54000191,
+   "max_abs_diff_uV": 4.547473508864641e-13,
+   "frac_exact": 1.0,
+   "clip_inside": true,
+   "first_bad": null
+  },
+  {
+   "clip": "489_2wave_in_LEC3.mat",
+   "long": "489_030_LEC3.mat",
+   "coarse_start": 72861920,
+   "coarse_r": 0.24869624189878956
+  },
+  {
+   "clip": "489_2wave_in_LEC4.mat",
+   "long": "489_030_LEC4.mat",
+   "coarse_start": 24792680,
+   "coarse_r": 0.20486473201940228
+  },
+  {
+   "clip": "489wave_in_LA1.mat",
+   "long": "489_030_LA1.mat",
+   "coarse_start": 0,
+   "coarse_r": 1.0000000000000264,
+   "start": 0,
+   "max_abs_diff_uV": 1364.593505859375,
+   "frac_exact": 0.0927701923076923,
+   "clip_inside": true,
+   "first_bad": 3355487
+  },
+  {
+   "clip": "489wave_in_LA2.mat",
+   "long": "489_000_LA2.mat",
+   "coarse_start": 61818120,
+   "coarse_r": 0.22313340809597368
+  },
+  {
+   "clip": "489wave_in_LA2.mat",
+   "long": "489_030_LA2.mat",
+   "coarse_start": 0,
+   "coarse_r": 1.0000000000000384,
+   "start": 0,
+   "max_abs_diff_uV": 1358.642578125,
+   "frac_exact": 0.09272568681318681,
+   "clip_inside": true,
+   "first_bad": 3355487
+  },
+  {
+   "clip": "489wave_in_LA3.mat",
+   "long": "489_000_LA3.mat",
+   "coarse_start": 3183680,
+   "coarse_r": 0.25097170649126826
+  },
+  {
+   "clip": "489wave_in_LA4.mat",
+   "long": "489_000_LA4.mat",
+   "coarse_start": 68778680,
+   "coarse_r": 0.21702466288143688
+  },
+  {
+   "clip": "489wave_in_LA5.mat",
+   "long": "489_000_LA5.mat",
+   "coarse_start": 129880720,
+   "coarse_r": 0.23545063824499451
+  },
+  {
+   "clip": "489wave_in_LA6.mat",
+   "long": "489_000_LA6.mat",
+   "coarse_start": 87145240,
+   "coarse_r": 0.20986549449897773
+  },
+  {
+   "clip": "489wave_in_LEC1.mat",
+   "long": "489_000_LEC1.mat",
+   "coarse_start": 20903360,
+   "coarse_r": 0.3298783232170526
+  },
+  {
+   "clip": "489wave_in_LEC1.mat",
+   "long": "489_030_LEC1.mat",
+   "coarse_start": 0,
+   "coarse_r": 1.000000000000316,
+   "start": 0,
+   "max_abs_diff_uV": 293.609619140625,
+   "frac_exact": 0.09431438089950028,
+   "clip_inside": true,
+   "first_bad": 3355487
+  },
+  {
+   "clip": "489wave_in_LEC2.mat",
+   "long": "489_030_LEC2.mat",
+   "coarse_start": 0,
+   "coarse_r": 1.0000000000000584,
+   "start": 0,
+   "max_abs_diff_uV": 1550.994873046875,
+   "frac_exact": 0.093709628190899,
+   "clip_inside": true,
+   "first_bad": 3355487
+  },
+  {
+   "clip": "489wave_in_LEC3.mat",
+   "long": "489_000_LEC3.mat",
+   "coarse_start": 14541280,
+   "coarse_r": 0.24623683292524817
+  },
+  {
+   "clip": "489wave_in_LEC3.mat",
+   "long": "489_030_LEC3.mat",
+   "coarse_start": 0,
+   "coarse_r": 1.0000000000000466,
+   "start": 0,
+   "max_abs_diff_uV": 2346.771240234375,
+   "frac_exact": 0.09375332963374029,
+   "clip_inside": true,
+   "first_bad": 3355487
+  },
+  {
+   "clip": "489wave_in_LEC4.mat",
+   "long": "489_030_LEC4.mat",
+   "coarse_start": 0,
+   "coarse_r": 1.0000000000000528,
+   "start": 0,
+   "max_abs_diff_uV": 2224.365234375,
+   "frac_exact": 0.09375394006659267,
+   "clip_inside": true,
+   "first_bad": 3355487
+  },
+  {
+   "clip": "489wave_in_LEC6.mat",
+   "long": "489_030_LEC6.mat",
+   "coarse_start": 0,
+   "coarse_r": 1.00000000000005,
+   "start": 0,
+   "max_abs_diff_uV": 1206.298828125,
+   "frac_exact": 0.09366251387347392,
+   "clip_inside": true,
+   "first_bad": 3355487
+  },
+  {
+   "clip": "489wave_in_LEC7.mat",
+   "long": "489_030_LEC7.mat",
+   "coarse_start": 0,
+   "coarse_r": 1.0000000000000726,
+   "start": 0,
+   "max_abs_diff_uV": 1497.0703125,
+   "frac_exact": 0.09380607658157603,
+   "clip_inside": true,
+   "first_bad": 3355487
+  },
+  {
+   "clip": "489wave_in_LEC8.mat",
+   "long": "489_030_LEC8.mat",
+   "coarse_start": 0,
+   "coarse_r": 1.000000000000073,
+   "start": 0,
+   "max_abs_diff_uV": 1029.052734375,
+   "frac_exact": 0.09377605438401776,
+   "clip_inside": true,
+   "first_bad": 3355487
+  },
+  {
+   "clip": "489wave_in_LMH2.mat",
+   "long": "489_030_LMH2.mat",
+   "coarse_start": 0,
+   "coarse_r": 1.0000000000002172,
+   "start": 0,
+   "max_abs_diff_uV": 729.67529296875,
+   "frac_exact": 0.09369723145071983,
+   "clip_inside": true,
+   "first_bad": 3355487
+  },
+  {
+   "clip": "489wave_in_LMH3.mat",
+   "long": "489_030_LMH3.mat",
+   "coarse_start": 0,
+   "coarse_r": 1.0000000000000822,
+   "start": 0,
+   "max_abs_diff_uV": 1366.14990234375,
+   "frac_exact": 0.09340630530973451,
+   "clip_inside": true,
+   "first_bad": 3355487
+  },
+  {
+   "clip": "489wave_in_LMH4.mat",
+   "long": "489_030_LMH4.mat",
+   "coarse_start": 0,
+   "coarse_r": 1.000000000000111,
+   "start": 0,
+   "max_abs_diff_uV": 1782.3486328125,
+   "frac_exact": 0.09352458517699115,
+   "clip_inside": true,
+   "first_bad": 3355487
+  },
+  {
+   "clip": "489wave_in_LMH7.mat",
+   "long": "489_030_LMH7.mat",
+   "coarse_start": 0,
+   "coarse_r": 1.000000000000062,
+   "start": 0,
+   "max_abs_diff_uV": 852.081298828125,
+   "frac_exact": 0.09345326688815062,
+   "clip_inside": true,
+   "first_bad": 3355487
+  },
+  {
+   "clip": "489wave_in_LMH8.mat",
+   "long": "489_030_LMH8.mat",
+   "coarse_start": 0,
+   "coarse_r": 1.0000000000000626,
+   "start": 0,
+   "max_abs_diff_uV": 1703.338623046875,
+   "frac_exact": 0.09335074668141594,
+   "clip_inside": true,
+   "first_bad": 3355487
+  }
+ ],
+ "long": {
+  "487_038": [
+   "LA1",
+   "LA2",
+   "LA3",
+   "LA4",
+   "LA5",
+   "LA6",
+   "LA7",
+   "LA8",
+   "LAH1",
+   "LAH2",
+   "LAH3",
+   "LAH4",
+   "LAH5",
+   "LAH6"
+  ],
+  "487_044": [
+   "LA1",
+   "LA2",
+   "LA3",
+   "LA4",
+   "LA5",
+   "LA6",
+   "LA7",
+   "LA8",
+   "LAH1",
+   "LAH2",
+   "LAH3",
+   "LAH4",
+   "LAH5",
+   "LAH7",
+   "LAH8",
+   "LEC1",
+   "LEC2",
+   "LEC3",
+   "LEC4",
+   "LEC5",
+   "LEC6",
+   "LEC7",
+   "LEC8"
+  ],
+  "488_010": [
+   "RA1",
+   "RA2",
+   "RA4",
+   "REC1",
+   "REC2",
+   "REC3",
+   "REC5",
+   "REC6",
+   "REC7",
+   "REC8"
+  ],
+  "489_000": [
+   "LA2",
+   "LA3",
+   "LA4",
+   "LA5",
+   "LA6",
+   "LEC1",
+   "LEC2",
+   "LEC3"
+  ],
+  "489_030": [
+   "LA1",
+   "LA2",
+   "LEC1",
+   "LEC2",
+   "LEC3",
+   "LEC4",
+   "LEC6",
+   "LEC7",
+   "LEC8",
+   "LMH2",
+   "LMH3",
+   "LMH4",
+   "LMH7",
+   "LMH8"
+  ]
+ },
+ "unmatched": [],
+ "db_DBfinal": [
+  {
+   "patient": [
+    1.0
+   ],
+   "chan_num": [
+    2.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    5.0
+   ],
+   "T_LVF": [
+    338.0,
+    347.0,
+    339.0,
+    339.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    1.0
+   ],
+   "chan_num": [
+    4.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    5.0
+   ],
+   "T_LVF": [
+    338.0,
+    346.5
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    1.0
+   ],
+   "chan_num": [
+    7.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    5.0
+   ],
+   "T_LVF": [
+    338.0,
+    346.5
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    1.0
+   ],
+   "chan_num": [
+    8.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    5.0
+   ],
+   "T_LVF": [
+    338.0,
+    345.3
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    1.0
+   ],
+   "chan_num": [
+    35.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    306.6,
+    318.2
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    1.0
+   ],
+   "chan_num": [
+    35.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    306.6,
+    318.2
+   ],
+   "long_unit": [
+    1.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    1.0
+   ],
+   "chan_num": [
+    35.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    306.6,
+    318.2
+   ],
+   "long_unit": [
+    1.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    1.0
+   ],
+   "chan_num": [
+    37.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    305.8,
+    318.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    1.0
+   ],
+   "chan_num": [
+    37.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    305.8,
+    318.0
+   ],
+   "long_unit": [
+    1.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    1.0
+   ],
+   "chan_num": [
+    41.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    302.0,
+    318.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    1.0
+   ],
+   "chan_num": [
+    43.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    301.5,
+    318.2
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    1.0
+   ],
+   "chan_num": [
+    45.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    301.1,
+    319.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    1.0
+   ],
+   "chan_num": [
+    46.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    290.0,
+    317.3
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    1.0
+   ],
+   "chan_num": [
+    48.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    305.3,
+    317.3
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    1.0
+   ],
+   "chan_num": [
+    48.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    305.3,
+    317.3
+   ],
+   "long_unit": [
+    1.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    1.0
+   ],
+   "chan_num": [
+    48.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    305.3,
+    317.3
+   ],
+   "long_unit": [
+    1.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    3.0
+   ],
+   "chan_num": [
+    3.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    5.0
+   ],
+   "T_LVF": [
+    261.4,
+    300.1
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    3.0
+   ],
+   "chan_num": [
+    6.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    5.0
+   ],
+   "T_LVF": [
+    258.0,
+    298.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    3.0
+   ],
+   "chan_num": [
+    7.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    5.0
+   ],
+   "T_LVF": [
+    259.0,
+    300.9
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    3.0
+   ],
+   "chan_num": [
+    13.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    1.0
+   ],
+   "T_LVF": [
+    261.2,
+    274.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    3.0
+   ],
+   "chan_num": [
+    14.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    1.0
+   ],
+   "T_LVF": [
+    256.2,
+    274.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    3.0
+   ],
+   "chan_num": [
+    15.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    1.0
+   ],
+   "T_LVF": [
+    260.1,
+    274.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    3.0
+   ],
+   "chan_num": [
+    16.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    1.0
+   ],
+   "T_LVF": [
+    261.1,
+    291.2
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    5.0
+   ],
+   "chan_num": [
+    36.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    312.8,
+    322.4
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    5.0
+   ],
+   "chan_num": [
+    38.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    312.5,
+    325.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    5.0
+   ],
+   "chan_num": [
+    39.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    312.8,
+    324.1
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    5.0
+   ],
+   "chan_num": [
+    40.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    312.3,
+    325.2
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    5.0
+   ],
+   "chan_num": [
+    41.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    16.0
+   ],
+   "T_LVF": [
+    317.1,
+    327.1
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    5.0
+   ],
+   "chan_num": [
+    42.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    16.0
+   ],
+   "T_LVF": [
+    314.0,
+    327.5
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    5.0
+   ],
+   "chan_num": [
+    48.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    16.0
+   ],
+   "T_LVF": [
+    317.3,
+    325.4
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    5.0
+   ],
+   "chan_num": [
+    49.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    310.0,
+    318.3
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    5.0
+   ],
+   "chan_num": [
+    49.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    312.9,
+    318.3
+   ],
+   "long_unit": [
+    1.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    5.0
+   ],
+   "chan_num": [
+    50.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    312.8,
+    318.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    5.0
+   ],
+   "chan_num": [
+    50.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    312.8,
+    318.0
+   ],
+   "long_unit": [
+    1.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    5.0
+   ],
+   "chan_num": [
+    51.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    310.0,
+    319.1
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    5.0
+   ],
+   "chan_num": [
+    52.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    310.0,
+    319.5
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    5.0
+   ],
+   "chan_num": [
+    53.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    310.0,
+    318.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    5.0
+   ],
+   "chan_num": [
+    54.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    312.3,
+    317.5
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    5.0
+   ],
+   "chan_num": [
+    57.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    314.4,
+    317.1
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    15.0
+   ],
+   "T_LVF": [
+    457.0,
+    480.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    3.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    13.0
+   ],
+   "T_LVF": [
+    472.0,
+    488.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    4.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    13.0
+   ],
+   "T_LVF": [
+    472.0,
+    488.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    5.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    13.0
+   ],
+   "T_LVF": [
+    472.0,
+    488.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    10.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    16.0
+   ],
+   "T_LVF": [
+    447.2,
+    464.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    11.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    16.0
+   ],
+   "T_LVF": [
+    448.1,
+    454.3
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    11.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    16.0
+   ],
+   "T_LVF": [
+    448.1,
+    454.3
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    12.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    15.0
+   ],
+   "T_LVF": [
+    500.4,
+    512.1
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    13.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    16.0
+   ],
+   "T_LVF": [
+    449.0,
+    454.6
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    14.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    16.0
+   ],
+   "T_LVF": [
+    449.7,
+    475.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    16.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    16.0
+   ],
+   "T_LVF": [
+    448.2,
+    462.6
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    17.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    16.0
+   ],
+   "T_LVF": [
+    449.5,
+    462.7
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    19.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    14.0
+   ],
+   "T_LVF": [
+    449.0,
+    470.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    22.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    14.0
+   ],
+   "T_LVF": [
+    449.6,
+    462.3
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    24.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    14.0
+   ],
+   "T_LVF": [
+    450.1,
+    468.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    26.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    14.0
+   ],
+   "T_LVF": [
+    448.2,
+    475.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    26.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    14.0
+   ],
+   "T_LVF": [
+    448.2,
+    475.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    27.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    15.0
+   ],
+   "T_LVF": [
+    500.8,
+    515.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    28.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    15.0
+   ],
+   "T_LVF": [
+    498.9,
+    515.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    29.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    15.0
+   ],
+   "T_LVF": [
+    499.6,
+    512.5
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    30.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    15.0
+   ],
+   "T_LVF": [
+    490.5,
+    513.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    31.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    15.0
+   ],
+   "T_LVF": [
+    491.7,
+    512.5
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    17.0
+   ],
+   "chan_num": [
+    10.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    16.0
+   ],
+   "T_LVF": [
+    265.6,
+    274.3
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    17.0
+   ],
+   "chan_num": [
+    11.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    16.0
+   ],
+   "T_LVF": [
+    135.5,
+    143.2
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    17.0
+   ],
+   "chan_num": [
+    19.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    14.0
+   ],
+   "T_LVF": [
+    270.1,
+    282.3
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    17.0
+   ],
+   "chan_num": [
+    24.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    14.0
+   ],
+   "T_LVF": [
+    271.9,
+    279.5
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    17.0
+   ],
+   "chan_num": [
+    26.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    14.0
+   ],
+   "T_LVF": [
+    270.0,
+    282.3
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    4.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    1.0
+   ],
+   "T_LVF": [
+    498.0,
+    502.6
+   ],
+   "long_unit": [
+    1.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    4.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    1.0
+   ],
+   "T_LVF": [
+    498.0,
+    502.6
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    4.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    1.0
+   ],
+   "T_LVF": [
+    498.0,
+    502.6
+   ],
+   "long_unit": [
+    1.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    6.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    1.0
+   ],
+   "T_LVF": [
+    498.0,
+    502.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    8.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    1.0
+   ],
+   "T_LVF": [
+    498.0,
+    503.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    11.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    9.0
+   ],
+   "T_LVF": [
+    498.0,
+    503.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    12.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    9.0
+   ],
+   "T_LVF": [
+    498.0,
+    503.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    13.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    9.0
+   ],
+   "T_LVF": [
+    498.0,
+    503.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    14.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    9.0
+   ],
+   "T_LVF": [
+    498.2,
+    503.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    15.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    9.0
+   ],
+   "T_LVF": [
+    498.2,
+    503.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    22.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    5.0
+   ],
+   "T_LVF": [
+    498.0,
+    501.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    23.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    5.0
+   ],
+   "T_LVF": [
+    499.7,
+    505.7
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    24.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    5.0
+   ],
+   "T_LVF": [
+    499.6,
+    504.3
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    25.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    5.0
+   ],
+   "T_LVF": [
+    499.8,
+    504.3
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    26.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    5.0
+   ],
+   "T_LVF": [
+    499.8,
+    505.3
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    27.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    5.0
+   ],
+   "T_LVF": [
+    500.0,
+    505.2
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    33.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    511.0,
+    515.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    41.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    10.0
+   ],
+   "T_LVF": [
+    500.6,
+    504.4
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    42.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    10.0
+   ],
+   "T_LVF": [
+    500.6,
+    504.4
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    43.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    10.0
+   ],
+   "T_LVF": [
+    500.0,
+    504.5
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    44.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    10.0
+   ],
+   "T_LVF": [
+    500.6,
+    504.5
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    45.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    10.0
+   ],
+   "T_LVF": [
+    500.5,
+    504.4
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    46.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    10.0
+   ],
+   "T_LVF": [
+    500.0,
+    504.5
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    47.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    10.0
+   ],
+   "T_LVF": [
+    500.5,
+    504.5
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    48.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    10.0
+   ],
+   "T_LVF": [
+    500.5,
+    504.5
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    53.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    500.0,
+    503.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    80.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    5.0
+   ],
+   "T_LVF": [
+    50.01,
+    57.37
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    81.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    5.0
+   ],
+   "T_LVF": [
+    47.35,
+    56.42
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    82.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    5.0
+   ],
+   "T_LVF": [
+    49.39,
+    57.37
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    85.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    5.0
+   ],
+   "T_LVF": [
+    47.22,
+    57.37
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    88.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    5.0
+   ],
+   "T_LVF": [
+    48.05,
+    57.12
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    97.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    9.0
+   ],
+   "T_LVF": [
+    48.0,
+    57.15
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    98.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    9.0
+   ],
+   "T_LVF": [
+    47.19,
+    57.92
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    104.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    45.78,
+    57.01
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    105.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    46.37,
+    55.2
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    106.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    45.08,
+    56.63
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    107.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    45.0,
+    58.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    108.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    45.09,
+    57.99
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    109.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    44.92,
+    56.38
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    111.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    43.72,
+    57.82
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    113.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    43.52,
+    59.99
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    114.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    43.71,
+    58.71
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    115.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    43.69,
+    59.63
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    116.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    43.84,
+    58.27
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    117.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    43.52,
+    58.82
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    118.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    10.0
+   ],
+   "T_LVF": [
+    43.8,
+    59.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    119.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    10.0
+   ],
+   "T_LVF": [
+    43.8,
+    59.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  }
+ ],
+ "db_db": [
+  {
+   "patient": [
+    1.0
+   ],
+   "chan_num": [
+    2.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    5.0
+   ],
+   "T_LVF": [
+    338.0,
+    347.0,
+    339.0,
+    339.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    1.0
+   ],
+   "chan_num": [
+    4.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    5.0
+   ],
+   "T_LVF": [
+    338.0,
+    346.5
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    1.0
+   ],
+   "chan_num": [
+    7.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    5.0
+   ],
+   "T_LVF": [
+    338.0,
+    346.5
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    1.0
+   ],
+   "chan_num": [
+    8.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    5.0
+   ],
+   "T_LVF": [
+    338.0,
+    345.3
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    1.0
+   ],
+   "chan_num": [
+    35.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    306.6,
+    318.2
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    1.0
+   ],
+   "chan_num": [
+    35.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    306.6,
+    318.2
+   ],
+   "long_unit": [
+    1.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    1.0
+   ],
+   "chan_num": [
+    35.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    306.6,
+    318.2
+   ],
+   "long_unit": [
+    1.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    1.0
+   ],
+   "chan_num": [
+    37.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    305.8,
+    318.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    1.0
+   ],
+   "chan_num": [
+    37.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    305.8,
+    318.0
+   ],
+   "long_unit": [
+    1.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    1.0
+   ],
+   "chan_num": [
+    41.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    302.0,
+    318.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    1.0
+   ],
+   "chan_num": [
+    43.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    301.5,
+    318.2
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    1.0
+   ],
+   "chan_num": [
+    45.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    301.1,
+    319.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    1.0
+   ],
+   "chan_num": [
+    46.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    290.0,
+    317.3
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    1.0
+   ],
+   "chan_num": [
+    48.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    305.3,
+    317.3
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    1.0
+   ],
+   "chan_num": [
+    48.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    305.3,
+    317.3
+   ],
+   "long_unit": [
+    1.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    1.0
+   ],
+   "chan_num": [
+    48.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    305.3,
+    317.3
+   ],
+   "long_unit": [
+    1.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    3.0
+   ],
+   "chan_num": [
+    3.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    5.0
+   ],
+   "T_LVF": [
+    261.4,
+    300.1
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    3.0
+   ],
+   "chan_num": [
+    6.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    5.0
+   ],
+   "T_LVF": [
+    258.0,
+    298.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    3.0
+   ],
+   "chan_num": [
+    7.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    5.0
+   ],
+   "T_LVF": [
+    259.0,
+    300.9
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    3.0
+   ],
+   "chan_num": [
+    13.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    1.0
+   ],
+   "T_LVF": [
+    261.2,
+    274.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    3.0
+   ],
+   "chan_num": [
+    14.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    1.0
+   ],
+   "T_LVF": [
+    256.2,
+    274.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    3.0
+   ],
+   "chan_num": [
+    15.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    1.0
+   ],
+   "T_LVF": [
+    260.1,
+    274.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    3.0
+   ],
+   "chan_num": [
+    16.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    1.0
+   ],
+   "T_LVF": [
+    261.1,
+    291.2
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    5.0
+   ],
+   "chan_num": [
+    36.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    312.8,
+    322.4
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    5.0
+   ],
+   "chan_num": [
+    38.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    312.5,
+    325.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    5.0
+   ],
+   "chan_num": [
+    39.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    312.8,
+    324.1
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    5.0
+   ],
+   "chan_num": [
+    40.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    312.3,
+    325.2
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    5.0
+   ],
+   "chan_num": [
+    41.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    16.0
+   ],
+   "T_LVF": [
+    317.1,
+    327.1
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    5.0
+   ],
+   "chan_num": [
+    42.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    16.0
+   ],
+   "T_LVF": [
+    314.0,
+    327.5
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    5.0
+   ],
+   "chan_num": [
+    48.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    16.0
+   ],
+   "T_LVF": [
+    317.3,
+    325.4
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    5.0
+   ],
+   "chan_num": [
+    49.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    310.0,
+    318.3
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    5.0
+   ],
+   "chan_num": [
+    49.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    312.9,
+    318.3
+   ],
+   "long_unit": [
+    1.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    5.0
+   ],
+   "chan_num": [
+    50.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    312.8,
+    318.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    5.0
+   ],
+   "chan_num": [
+    50.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    312.8,
+    318.0
+   ],
+   "long_unit": [
+    1.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    5.0
+   ],
+   "chan_num": [
+    51.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    310.0,
+    319.1
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    5.0
+   ],
+   "chan_num": [
+    52.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    310.0,
+    319.5
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    5.0
+   ],
+   "chan_num": [
+    53.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    310.0,
+    318.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    5.0
+   ],
+   "chan_num": [
+    54.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    312.3,
+    317.5
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    5.0
+   ],
+   "chan_num": [
+    57.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    314.4,
+    317.1
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    15.0
+   ],
+   "T_LVF": [
+    457.0,
+    480.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    3.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    13.0
+   ],
+   "T_LVF": [
+    472.0,
+    488.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    4.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    13.0
+   ],
+   "T_LVF": [
+    472.0,
+    488.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    5.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    13.0
+   ],
+   "T_LVF": [
+    472.0,
+    488.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    10.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    16.0
+   ],
+   "T_LVF": [
+    447.2,
+    464.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    11.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    16.0
+   ],
+   "T_LVF": [
+    448.1,
+    454.3
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    11.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    16.0
+   ],
+   "T_LVF": [
+    448.1,
+    454.3
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    12.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    15.0
+   ],
+   "T_LVF": [
+    500.4,
+    512.1
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    13.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    16.0
+   ],
+   "T_LVF": [
+    449.0,
+    454.6
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    14.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    16.0
+   ],
+   "T_LVF": [
+    449.7,
+    475.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    16.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    16.0
+   ],
+   "T_LVF": [
+    448.2,
+    462.6
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    17.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    16.0
+   ],
+   "T_LVF": [
+    449.5,
+    462.7
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    19.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    14.0
+   ],
+   "T_LVF": [
+    449.0,
+    470.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    22.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    14.0
+   ],
+   "T_LVF": [
+    449.6,
+    462.3
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    24.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    14.0
+   ],
+   "T_LVF": [
+    450.1,
+    468.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    26.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    14.0
+   ],
+   "T_LVF": [
+    448.2,
+    475.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    26.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    14.0
+   ],
+   "T_LVF": [
+    448.2,
+    475.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    27.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    15.0
+   ],
+   "T_LVF": [
+    500.8,
+    515.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    28.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    15.0
+   ],
+   "T_LVF": [
+    498.9,
+    515.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    29.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    15.0
+   ],
+   "T_LVF": [
+    499.6,
+    512.5
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    30.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    15.0
+   ],
+   "T_LVF": [
+    490.5,
+    513.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    18.0
+   ],
+   "chan_num": [
+    31.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    15.0
+   ],
+   "T_LVF": [
+    491.7,
+    512.5
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    17.0
+   ],
+   "chan_num": [
+    10.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    16.0
+   ],
+   "T_LVF": [
+    265.6,
+    274.3
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    17.0
+   ],
+   "chan_num": [
+    11.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    16.0
+   ],
+   "T_LVF": [
+    135.5,
+    143.2
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    17.0
+   ],
+   "chan_num": [
+    19.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    14.0
+   ],
+   "T_LVF": [
+    270.1,
+    282.3
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    17.0
+   ],
+   "chan_num": [
+    24.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    14.0
+   ],
+   "T_LVF": [
+    271.9,
+    279.5
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    17.0
+   ],
+   "chan_num": [
+    26.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    14.0
+   ],
+   "T_LVF": [
+    270.0,
+    282.3
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    4.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    1.0
+   ],
+   "T_LVF": [
+    498.0,
+    502.6
+   ],
+   "long_unit": [
+    1.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    4.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    1.0
+   ],
+   "T_LVF": [
+    498.0,
+    502.6
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    4.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    1.0
+   ],
+   "T_LVF": [
+    498.0,
+    502.6
+   ],
+   "long_unit": [
+    1.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    6.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    1.0
+   ],
+   "T_LVF": [
+    498.0,
+    502.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    8.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    1.0
+   ],
+   "T_LVF": [
+    498.0,
+    503.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    11.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    9.0
+   ],
+   "T_LVF": [
+    498.0,
+    503.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    12.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    9.0
+   ],
+   "T_LVF": [
+    498.0,
+    503.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    13.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    9.0
+   ],
+   "T_LVF": [
+    498.0,
+    503.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    14.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    9.0
+   ],
+   "T_LVF": [
+    498.2,
+    503.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    15.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    9.0
+   ],
+   "T_LVF": [
+    498.2,
+    503.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    22.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    5.0
+   ],
+   "T_LVF": [
+    498.0,
+    501.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    23.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    5.0
+   ],
+   "T_LVF": [
+    499.7,
+    505.7
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    24.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    5.0
+   ],
+   "T_LVF": [
+    499.6,
+    504.3
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    25.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    5.0
+   ],
+   "T_LVF": [
+    499.8,
+    504.3
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    26.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    5.0
+   ],
+   "T_LVF": [
+    499.8,
+    505.3
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    27.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    5.0
+   ],
+   "T_LVF": [
+    500.0,
+    505.2
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    33.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    511.0,
+    515.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    41.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    10.0
+   ],
+   "T_LVF": [
+    500.6,
+    504.4
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    42.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    10.0
+   ],
+   "T_LVF": [
+    500.6,
+    504.4
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    43.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    10.0
+   ],
+   "T_LVF": [
+    500.0,
+    504.5
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    44.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    10.0
+   ],
+   "T_LVF": [
+    500.6,
+    504.5
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    45.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    10.0
+   ],
+   "T_LVF": [
+    500.5,
+    504.4
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    46.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    10.0
+   ],
+   "T_LVF": [
+    500.0,
+    504.5
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    47.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    10.0
+   ],
+   "T_LVF": [
+    500.5,
+    504.5
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    48.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    10.0
+   ],
+   "T_LVF": [
+    500.5,
+    504.5
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    6.0
+   ],
+   "chan_num": [
+    53.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    500.0,
+    503.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    80.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    5.0
+   ],
+   "T_LVF": [
+    50.01,
+    57.37
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    81.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    5.0
+   ],
+   "T_LVF": [
+    47.35,
+    56.42
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    82.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    5.0
+   ],
+   "T_LVF": [
+    49.39,
+    57.37
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    85.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    5.0
+   ],
+   "T_LVF": [
+    47.22,
+    57.37
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    88.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    5.0
+   ],
+   "T_LVF": [
+    48.05,
+    57.12
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    97.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    9.0
+   ],
+   "T_LVF": [
+    48.0,
+    57.15
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    98.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    9.0
+   ],
+   "T_LVF": [
+    47.19,
+    57.92
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    104.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    45.78,
+    57.01
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    105.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    46.37,
+    55.2
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    106.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    45.08,
+    56.63
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    107.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    45.0,
+    58.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    108.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    45.09,
+    57.99
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    109.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    44.92,
+    56.38
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    111.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    43.72,
+    57.82
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    113.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    43.52,
+    59.99
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    114.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    43.71,
+    58.71
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    115.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    43.69,
+    59.63
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    116.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    43.84,
+    58.27
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    117.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    43.52,
+    58.82
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    118.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    10.0
+   ],
+   "T_LVF": [
+    43.8,
+    59.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    7.0
+   ],
+   "chan_num": [
+    119.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    10.0
+   ],
+   "T_LVF": [
+    43.8,
+    59.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    8.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    904.0,
+    930.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    8.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    904.0,
+    915.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    8.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    904.0,
+    925.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    8.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    904.0,
+    918.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    8.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    904.0,
+    917.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    8.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    904.0,
+    915.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    8.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    904.0,
+    917.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    8.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    904.0,
+    930.0
+   ],
+   "long_unit": [
+    1.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    8.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    16.0
+   ],
+   "T_LVF": [
+    904.0,
+    938.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    8.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    16.0
+   ],
+   "T_LVF": [
+    904.0,
+    915.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    8.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    16.0
+   ],
+   "T_LVF": [
+    904.0,
+    938.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    8.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    16.0
+   ],
+   "T_LVF": [
+    904.0,
+    910.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    9.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    900.0,
+    935.0
+   ],
+   "long_unit": [
+    1.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    9.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    900.0,
+    930.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    9.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    900.0,
+    938.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    9.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    900.0,
+    937.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    9.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    900.0,
+    937.5
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    9.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    900.0,
+    940.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    9.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    900.0,
+    925.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    9.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    900.0,
+    910.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    9.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    900.0,
+    940.0
+   ],
+   "long_unit": [
+    1.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    9.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    900.0,
+    925.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    9.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    900.0,
+    920.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    9.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    900.0,
+    920.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    9.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    900.0,
+    920.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    9.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    900.0,
+    924.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    9.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    16.0
+   ],
+   "T_LVF": [
+    900.0,
+    925.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    9.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    16.0
+   ],
+   "T_LVF": [
+    900.0,
+    925.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    9.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    16.0
+   ],
+   "T_LVF": [
+    900.0,
+    925.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    9.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    16.0
+   ],
+   "T_LVF": [
+    900.0,
+    925.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    9.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    16.0
+   ],
+   "T_LVF": [
+    900.0,
+    925.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    9.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    16.0
+   ],
+   "T_LVF": [
+    900.0,
+    925.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    9.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    16.0
+   ],
+   "T_LVF": [
+    900.0,
+    925.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    9.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    16.0
+   ],
+   "T_LVF": [
+    900.0,
+    925.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    10.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    8.0
+   ],
+   "T_LVF": [
+    1185.0,
+    1210.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    10.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    8.0
+   ],
+   "T_LVF": [
+    1183.0,
+    1210.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    10.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    8.0
+   ],
+   "T_LVF": [
+    1180.0,
+    1211.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    10.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    8.0
+   ],
+   "T_LVF": [
+    1180.0,
+    1210.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    10.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    8.0
+   ],
+   "T_LVF": [
+    1182.0,
+    1210.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    10.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    8.0
+   ],
+   "T_LVF": [
+    1182.0,
+    1210.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    10.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    21.0
+   ],
+   "T_LVF": [
+    1186.0,
+    1215.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    10.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    21.0
+   ],
+   "T_LVF": [
+    1184.0,
+    1215.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    10.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    21.0
+   ],
+   "T_LVF": [
+    1184.0,
+    1215.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    10.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    21.0
+   ],
+   "T_LVF": [
+    1185.0,
+    1210.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    10.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    21.0
+   ],
+   "T_LVF": [
+    1185.0,
+    1210.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    10.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    5.0
+   ],
+   "T_LVF": [
+    1180.0,
+    1215.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    10.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    5.0
+   ],
+   "T_LVF": [
+    1180.0,
+    1215.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    10.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    5.0
+   ],
+   "T_LVF": [
+    1180.0,
+    1214.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    10.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    1.0
+   ],
+   "T_LVF": [
+    1183.0,
+    1210.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    10.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    1.0
+   ],
+   "T_LVF": [
+    1180.0,
+    1210.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    10.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    1.0
+   ],
+   "T_LVF": [
+    1183.0,
+    1208.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    10.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    1.0
+   ],
+   "T_LVF": [
+    1180.0,
+    1210.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    10.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    1.0
+   ],
+   "T_LVF": [
+    1180.0,
+    1210.2
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    10.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    1.0
+   ],
+   "T_LVF": [
+    1180.0,
+    1210.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    11.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    893.0,
+    910.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    11.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    892.0,
+    910.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    11.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    888.0,
+    908.5
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    11.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    888.0,
+    907.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    11.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    888.0,
+    907.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    11.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    888.0,
+    907.1
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    11.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    888.0,
+    907.9
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    11.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    889.5,
+    900.5
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    11.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    889.0,
+    901.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    11.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    888.0,
+    901.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    11.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    888.0,
+    902.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    11.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    889.8,
+    901.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    11.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    889.8,
+    902.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    11.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    889.6,
+    902.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    11.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    10.0
+   ],
+   "T_LVF": [
+    889.7,
+    903.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    11.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    10.0
+   ],
+   "T_LVF": [
+    889.6,
+    904.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    11.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    10.0
+   ],
+   "T_LVF": [
+    889.8,
+    903.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    11.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    10.0
+   ],
+   "T_LVF": [
+    889.8,
+    903.5
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    11.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    10.0
+   ],
+   "T_LVF": [
+    889.8,
+    904.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    11.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    15.0
+   ],
+   "T_LVF": [
+    928.4,
+    935.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    11.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    15.0
+   ],
+   "T_LVF": [
+    928.1,
+    935.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    11.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    15.0
+   ],
+   "T_LVF": [
+    926.0,
+    935.5
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    11.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    15.0
+   ],
+   "T_LVF": [
+    928.0,
+    936.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    11.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    15.0
+   ],
+   "T_LVF": [
+    926.7,
+    936.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    11.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    15.0
+   ],
+   "T_LVF": [
+    926.9,
+    936.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    11.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    15.0
+   ],
+   "T_LVF": [
+    926.8,
+    936.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    12.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    1155.0,
+    1172.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    12.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    1154.0,
+    1170.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    12.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    1154.0,
+    1168.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    12.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    1154.0,
+    1168.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    12.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    6.0
+   ],
+   "T_LVF": [
+    1154.0,
+    1167.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    12.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    1154.0,
+    1172.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    12.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    1158.0,
+    1169.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    12.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    1155.0,
+    1171.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    12.0
+   ],
+   "chan_num": [
+    1.0
+   ],
+   "SOZ_code": [
+    1.0
+   ],
+   "loc_code": [
+    2.0
+   ],
+   "T_LVF": [
+    1154.0,
+    1169.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    13.0
+   ],
+   "chan_num": [
+    16.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    15.0
+   ],
+   "T_LVF": [
+    90.0,
+    113.5
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    13.0
+   ],
+   "chan_num": [
+    11.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    19.0
+   ],
+   "T_LVF": [
+    90.0,
+    112.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    13.0
+   ],
+   "chan_num": [
+    12.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    19.0
+   ],
+   "T_LVF": [
+    90.0,
+    114.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    13.0
+   ],
+   "chan_num": [
+    13.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    19.0
+   ],
+   "T_LVF": [
+    90.0,
+    114.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  },
+  {
+   "patient": [
+    13.0
+   ],
+   "chan_num": [
+    15.0
+   ],
+   "SOZ_code": [
+    0.0
+   ],
+   "loc_code": [
+    19.0
+   ],
+   "T_LVF": [
+    90.0,
+    113.0
+   ],
+   "long_unit": [
+    0.0
+   ],
+   "FP": [
+    0.0
+   ]
+  }
+ ],
+ "db_db_inhib": [
+  18.0,
+  20.0,
+  23.0,
+  24.0,
+  25.0,
+  31.0,
+  33.0,
+  37.0,
+  38.0,
+  39.0,
+  41.0,
+  42.0,
+  43.0,
+  44.0,
+  47.0,
+  58.0,
+  60.0,
+  61.0,
+  62.0,
+  63.0,
+  77.0,
+  79.0,
+  82.0,
+  88.0,
+  92.0,
+  95.0,
+  100.0,
+  102.0,
+  103.0,
+  104.0,
+  105.0,
+  108.0,
+  113.0,
+  115.0,
+  123.0,
+  127.0,
+  128.0,
+  132.0,
+  133.0,
+  135.0,
+  137.0,
+  138.0,
+  158.0,
+  159.0,
+  160.0,
+  161.0,
+  168.0,
+  170.0,
+  172.0,
+  173.0,
+  187.0,
+  195.0,
+  197.0
+ ]
+}

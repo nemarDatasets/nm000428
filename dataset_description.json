@@ -1,0 +1,59 @@
+{
+  "Name": "Microelectrode LFP during spontaneous low-voltage fast onset seizures in mesial temporal lobe epilepsy (Elahian et al., 2018)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Elahian, Bahareh",
+    "Lado, Nathan",
+    "Misra, Amrit",
+    "Moxon, Karen",
+    "Fried, Itzhak",
+    "Sharan, Ashwini",
+    "Yeasin, Mohammed",
+    "Staba, Richard",
+    "Bragin, Anatol",
+    "Avoli, Massimo",
+    "Sperling, Michael",
+    "Weiss, Shennan"
+  ],
+  "Funding": [
+    "NIH R01 NS033310 (J. Engel)",
+    "Commonwealth Universal Research Enhancement program grant 4100077067",
+    "NIH K23 NS094633 (5K23NS094633-02, S.A. Weiss)",
+    "NIH R01 NS084017 (5R01NS084017-05, I. Fried)",
+    "NIH NS033221 (I. Fried)"
+  ],
+  "EthicsApprovals": [
+    "Institutional review boards of UCLA and Thomas Jefferson University; all patients gave informed consent (article)"
+  ],
+  "HowToAcknowledge": "Cite Elahian B, Lado NE, Mankin E, et al. Low-voltage fast seizures in humans begin with increased interneuron firing. Ann Neurol 2018;84:588-600, doi:10.1002/ana.25325; and the Zenodo dataset doi:10.5281/zenodo.1245217.",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1002/ana.25325",
+    "https://doi.org/10.5281/zenodo.1245217",
+    "https://github.com/shennanw/lvf_code"
+  ],
+  "Keywords": [
+    "epilepsy",
+    "low-voltage fast seizure onset",
+    "mesial temporal lobe epilepsy",
+    "microelectrode",
+    "local field potential",
+    "single units",
+    "interneurons",
+    "Behnke-Fried"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.5281/zenodo.1245217",
+      "URL": "https://zenodo.org/records/1245217",
+      "Version": "Zenodo record 1245217 (published 2017-07-29)"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "b3w10_convert_lvf.py",
+      "Description": "Lossless repackaging of the per-channel MATLAB vectors into BrainVision (integer counts with the stated resolution). Code in code/."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+LA1	SEEG	µV	n/a	n/a	40000.0	n/a	LA	good	n/a	microelectrode LFP; left amygdala
+LA2	SEEG	µV	n/a	n/a	40000.0	n/a	LA	good	n/a	microelectrode LFP; left amygdala
+LA3	SEEG	µV	n/a	n/a	40000.0	n/a	LA	good	n/a	microelectrode LFP; left amygdala
+LA4	SEEG	µV	n/a	n/a	40000.0	n/a	LA	good	n/a	microelectrode LFP; left amygdala
+LA5	SEEG	µV	n/a	n/a	40000.0	n/a	LA	good	n/a	microelectrode LFP; left amygdala
+LA6	SEEG	µV	n/a	n/a	40000.0	n/a	LA	good	n/a	microelectrode LFP; left amygdala
+LA7	SEEG	µV	n/a	n/a	40000.0	n/a	LA	good	n/a	microelectrode LFP; left amygdala
+LA8	SEEG	µV	n/a	n/a	40000.0	n/a	LA	good	n/a	microelectrode LFP; left amygdala
+LAH1	SEEG	µV	n/a	n/a	40000.0	n/a	LAH	good	n/a	microelectrode LFP; left anterior hippocampus
+LAH2	SEEG	µV	n/a	n/a	40000.0	n/a	LAH	good	n/a	microelectrode LFP; left anterior hippocampus
+LAH3	SEEG	µV	n/a	n/a	40000.0	n/a	LAH	good	n/a	microelectrode LFP; left anterior hippocampus
+LAH4	SEEG	µV	n/a	n/a	40000.0	n/a	LAH	good	n/a	microelectrode LFP; left anterior hippocampus
+LAH5	SEEG	µV	n/a	n/a	40000.0	n/a	LAH	good	n/a	microelectrode LFP; left anterior hippocampus
+LAH6	SEEG	µV	n/a	n/a	40000.0	n/a	LAH	good	n/a	microelectrode LFP; left anterior hippocampus

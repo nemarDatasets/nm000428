@@ -1,0 +1,8 @@
+{
+  "anatomical_label": {
+    "Description": "Region of the depth electrode carrying the microwire, from the abbreviations defined in the figure legends of Elahian et al. 2018 (LA = left amygdala, LAH = left anterior hippocampus, LEC = left entorhinal cortex, LMH = left middle hippocampus, LPH = left posterior hippocampus, RA = right amygdala, RAH = right anterior hippocampus, REC = right entorhinal cortex, RMH = right middle hippocampus, RPH = right posterior hippocampus, LPHG = left parahippocampal gyrus). n/a = not defined in the article."
+  },
+  "group": {
+    "Description": "Depth electrode (channel-name prefix); n/a for numbered channels (CSC<n>)"
+  }
+}

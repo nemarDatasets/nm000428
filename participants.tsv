@@ -1,0 +1,9 @@
+participant_id	source_id	site	age	sex	ieeg_soz	surgery	pathology	outcome
+sub-428	428	UCLA	44	M	Left mesial temporal	Left ATL	Gliosis	Engel Ib at 4 yr
+sub-439	439	UCLA	48	F	Right mesial temporal	Right ATL	FCD 1c	Engel Ia at 4 yr
+sub-461	461	UCLA	21	M	Left mesial temporal	Left ATL	Cortical and hippocampal tubers	Lost to follow-up
+sub-462	462	UCLA	27	M	Left mesial neocortical temporal	Left temporal, hippocampal sparing	Gliosis	Engel III at 1 yr
+sub-487	487	UCLA	33	F	Left mesial temporal	RNS	n/a	n/a
+sub-488	488	UCLA	38	M	Right mesial temporal frontal	Right ATL	Hippocampal sclerosis	Engel I at 3 mo
+sub-489	489	UCLA	46	F	Left and right mesial temporal	RNS	n/a	n/a
+sub-TJ049	TJ049	TJU	39	F	Left mesial temporal	Left ATL	Gliosis	Engel Ia at 5 yr

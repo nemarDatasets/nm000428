@@ -1,0 +1,11 @@
+filename	acq_time	source_group	segment	source_files
+ieeg/sub-487_task-seizure_acq-periictal_run-1_ieeg.vhdr	n/a	487_038	periictal (long recording)	n/a
+ieeg/sub-487_task-seizure_acq-periictal_run-2_ieeg.vhdr	n/a	487_044	periictal (long recording)	n/a
+ieeg/sub-487_task-seizure_acq-clip_run-1_ieeg.vhdr	n/a	487wave_in	clip (wclip1)	487wave_in_LAH1.mat
+ieeg/sub-487_task-seizure_acq-clip_run-2_ieeg.vhdr	n/a	487wave_in	clip (wclip1)	487wave_in_LEC2.mat
+ieeg/sub-487_task-seizure_acq-clip_run-3_ieeg.vhdr	n/a	487wave_in	clip (wclip1)	487wave_in_LEC3.mat
+ieeg/sub-487_task-seizure_acq-clip_run-4_ieeg.vhdr	n/a	487wave_in	clip (wclip1)	487wave_in_LEC4.mat
+ieeg/sub-487_task-seizure_acq-clip_run-5_ieeg.vhdr	n/a	487wave_in	clip (wclip1)	487wave_in_LEC5.mat
+ieeg/sub-487_task-seizure_acq-clip_run-6_ieeg.vhdr	n/a	487wave_in	clip (wclip1)	487wave_in_LEC6.mat
+ieeg/sub-487_task-seizure_acq-clip_run-7_ieeg.vhdr	n/a	487wave_in	clip (wclip1)	487wave_in_LEC7.mat
+ieeg/sub-487_task-seizure_acq-clip_run-8_ieeg.vhdr	n/a	487wave_in	clip (wclip1)	487wave_in_LEC8.mat

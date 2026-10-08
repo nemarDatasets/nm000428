@@ -1,0 +1,31 @@
+{
+  "source_id": {
+    "Description": "Patient identifier used in the release file names and in the article (UCLA patient number, or TJU patient TJ049)"
+  },
+  "site": {
+    "Description": "Recording centre (article): UCLA = University of California, Los Angeles; TJU = Thomas Jefferson University"
+  },
+  "age": {
+    "Description": "Age in years, from Table 1 of the article",
+    "Units": "year"
+  },
+  "sex": {
+    "Description": "Gender as given in Table 1 of the article",
+    "Levels": {
+      "M": "male",
+      "F": "female"
+    }
+  },
+  "ieeg_soz": {
+    "Description": "Seizure onset zone on intracranial EEG (Table 1 of the article)"
+  },
+  "surgery": {
+    "Description": "Surgery (Table 1): ATL = anterior temporal lobectomy; RNS = responsive neurostimulator"
+  },
+  "pathology": {
+    "Description": "Pathology (Table 1); FCD = focal cortical dysplasia"
+  },
+  "outcome": {
+    "Description": "Postoperative outcome (Table 1)"
+  }
+}

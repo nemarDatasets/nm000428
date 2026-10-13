@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Microelectrode LFP during spontaneous low-voltage fast onset seizures in mesial temporal lobe epilepsy (Elahian et al., 2018)",
+  "description": "Microelectrode local field potential recordings from Behnke-Fried combined macro-/micro-depth electrodes in patients with medically refractory mesial temporal lobe epilepsy, captured during spontaneous seizures with low-voltage fast onset. Data were collected at UCLA and Thomas Jefferson University and accompany a study showing that such seizures begin with increased interneuron firing. This BIDS dataset repackages the raw microelectrode signals from the Zenodo release as long peri-ictal recordings and shorter clips used for spike sorting.",
+  "methods_description": "Wide-bandwidth (0.001-8 kHz) LFPs were recorded from microelectrode contacts at about 40 kS/s using an Atlas system (Neuralynx), with some recordings made on Cheetah (Neuralynx) or NeuroPort (Blackrock) systems at 28-30 kS/s. Units were sorted with Wave_clus after 300-3000 Hz filtering. The original data were converted losslessly from MATLAB vectors to BrainVision format.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Elahian, Bahareh": {},
     "Lado, Nathan": {},
@@ -15,6 +20,35 @@
     "Sperling, Michael": {},
     "Weiss, Shennan": {}
   },
+  "keywords": [
+    {
+      "term": "Epilepsy, Temporal Lobe",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004833"
+    },
+    {
+      "term": "Local field potential"
+    },
+    {
+      "term": "Microelectrode"
+    },
+    {
+      "term": "Low-voltage fast seizure onset"
+    },
+    {
+      "term": "Interneurons",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007395"
+    },
+    {
+      "term": "Seizures",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012640"
+    },
+    {
+      "term": "Intracranial EEG"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.1245217",
@@ -59,16 +93,13 @@
       "award_number": "NS033221"
     }
   ],
-  "title": "Microelectrode LFP during spontaneous low-voltage fast onset seizures in mesial temporal lobe epilepsy (Elahian et al., 2018)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
-    "38.96 GB (543 files)"
+    "77.17 GB (847 files)"
   ],
   "formats": [
     ".csv",
@@ -76,37 +107,15 @@
     ".json",
     ".m",
     ".mat",
+    ".md",
     ".png",
     ".py",
     ".rtf",
     ".tsv",
     ".vhdr",
     ".vmrk",
-    ".xlsx"
-  ],
-  "description": "Microelectrode local field potential recordings from Behnke-Fried combined macro-/micro-depth electrodes in patients with medically refractory mesial temporal lobe epilepsy, captured during spontaneous seizures with low-voltage fast onset. Data were collected at UCLA and Thomas Jefferson University and accompany a study showing that such seizures begin with increased interneuron firing. This BIDS dataset repackages the raw microelectrode signals from the Zenodo release as long peri-ictal recordings and shorter spike-sorting clips.",
-  "methods_description": "Wide-bandwidth (0.001-8 kHz) LFPs were recorded from microelectrode contacts at 40 kS/s with an Atlas system (Neuralynx). Some recordings used Cheetah (Neuralynx) or NeuroPort (Blackrock) systems at roughly 28-30 kS/s. Units were sorted with Wave_clus after 300-3000 Hz filtering. The original MATLAB vectors were converted losslessly to BrainVision format.",
-  "keywords": [
-    {
-      "term": "local field potential"
-    },
-    {
-      "term": "microelectrode"
-    },
-    {
-      "term": "low-voltage fast seizure onset"
-    },
-    {
-      "term": "interneurons"
-    },
-    {
-      "term": "Epilepsy, Temporal Lobe",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004833"
-    },
-    {
-      "term": "intracranial EEG"
-    }
+    ".xlsx",
+    ".yml"
   ],
   "source_hash": "870b3acd8dc1613438110fae1ccecfc31023c596bdf520c590c3636b6cf4d9cc"
 }

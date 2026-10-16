@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Microelectrode LFP during spontaneous low-voltage fast onset seizures in mesial temporal lobe epilepsy (Elahian et al., 2018)",
-  "description": "Microelectrode local field potential recordings from Behnke-Fried combined macro-/micro-depth electrodes in patients with medically refractory mesial temporal lobe epilepsy, captured during spontaneous seizures with low-voltage fast onset. Data were collected at UCLA and Thomas Jefferson University and accompany a study showing that such seizures begin with increased interneuron firing. This BIDS dataset repackages the raw microelectrode signals from the Zenodo release as long peri-ictal recordings and shorter clips used for spike sorting.",
-  "methods_description": "Wide-bandwidth (0.001-8 kHz) LFPs were recorded from microelectrode contacts at about 40 kS/s using an Atlas system (Neuralynx), with some recordings made on Cheetah (Neuralynx) or NeuroPort (Blackrock) systems at 28-30 kS/s. Units were sorted with Wave_clus after 300-3000 Hz filtering. The original data were converted losslessly from MATLAB vectors to BrainVision format.",
+  "title": "Elahian-2018-lowvoltage-10.1002/ana.25325",
+  "description": "Microelectrode local field potential recordings from Behnke-Fried combined macro-/micro-depth electrodes in patients with medically refractory mesial temporal lobe epilepsy. The recordings capture spontaneous low-voltage fast (LVF) onset seizures at UCLA and Thomas Jefferson University. The dataset repackages the raw microelectrode signals from the Zenodo release accompanying Elahian et al. (2018), which reported that LVF seizures begin with increased interneuron firing. It includes long peri-ictal recordings and shorter clips used for spike sorting.",
+  "methods_description": "Wide-bandwidth iEEG and LFPs were recorded from microelectrode contacts at about 40 kS/s with Atlas (Neuralynx) systems, and in some experiments with Cheetah (Neuralynx) or NeuroPort (Blackrock) systems. Units were sorted with Wave_clus after 300-3000 Hz filtering. The per-channel MATLAB vectors from the Zenodo release were repackaged losslessly into BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,13 +27,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004833"
     },
     {
-      "term": "Local field potential"
-    },
-    {
-      "term": "Microelectrode"
-    },
-    {
-      "term": "Low-voltage fast seizure onset"
+      "term": "Seizures",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012640"
     },
     {
       "term": "Interneurons",
@@ -41,12 +37,16 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D007395"
     },
     {
-      "term": "Seizures",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012640"
+      "term": "intracranial EEG"
     },
     {
-      "term": "Intracranial EEG"
+      "term": "microelectrode"
+    },
+    {
+      "term": "local field potential"
+    },
+    {
+      "term": "low-voltage fast seizure onset"
     }
   ],
   "related_identifiers": [
@@ -117,5 +117,5 @@
     ".xlsx",
     ".yml"
   ],
-  "source_hash": "870b3acd8dc1613438110fae1ccecfc31023c596bdf520c590c3636b6cf4d9cc"
+  "source_hash": "057be592da2b3d7e158487f312f9ff39dbb7ae3332fbe1e9f3cc0d2e14bf5585"
 }

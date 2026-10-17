@@ -254,3 +254,7 @@ seizure, without dates. No names, birth dates, recording dates or hospital recor
 every .mat in sourcedata: 62 flagged strings, all MAT export headers). The only e-mail
 addresses are in code comments: the first author's address in one analysis script and the authors of two bundled
 third-party MATLAB functions (brewermap.m, swtest.m); they are left as released.
+
+## Reading channels with units n/a in MNE-Python (added 17 Oct 2026)
+
+Channels whose unit is `n/a` (in channels.tsv and in the BrainVision headers) hold the source values unchanged; their physical unit is not stated by the source (see above). `mne_bids.read_raw_bids` / `mne.io.read_raw_brainvision` read them with scale 1, so MNE reports the stored numbers as volts (a value of 20 appears as 20 V, i.e. 2e7 µV). Treat these numbers as source units, not volts. Integer clips are A/D counts (see above); the runs with a stated 1000/32768 µV grid are in µV and read correctly.

@@ -1,2 +1,5 @@
+1.0.1 2026-10-18
+  - Units: SEEG channels of 48 recordings declared µV in channels.tsv and the .vhdr headers (resolution 0.091552734375 µV/count) (were n/a); data unchanged (fix-20261018).
+
 1.0.0 2026-10-08
   - BIDS conversion of Zenodo doi:10.5281/zenodo.1245217 for NEMAR.

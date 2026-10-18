@@ -258,3 +258,7 @@ third-party MATLAB functions (brewermap.m, swtest.m); they are left as released.
 ## Reading channels with units n/a in MNE-Python (added 17 Oct 2026)
 
 Channels whose unit is `n/a` (in channels.tsv and in the BrainVision headers) hold the source values unchanged; their physical unit is not stated by the source (see above). `mne_bids.read_raw_bids` / `mne.io.read_raw_brainvision` read them with scale 1, so MNE reports the stored numbers as volts (a value of 20 appears as 20 V, i.e. 2e7 µV). Treat these numbers as source units, not volts. Integer clips are A/D counts (see above); the runs with a stated 1000/32768 µV grid are in µV and read correctly.
+
+## Units (updated 18 Oct 2026)
+
+SEEG channels of 48 recordings now say µV in channels.tsv and in the BrainVision headers, and the header resolution is 0.091552734375 µV per stored count. Before, the unit was `n/a`, which MNE reads as volts (values 10^6 too large). Evidence: the release's long Neuralynx recordings of the same patients (in µV) equal the integer clips x 3000/32768 sample by sample (sub-487: 11 of 12 clips checked, sub-489: 7 of 7). The clip headers now carry resolution 3000/32768 = 0.091552734375 µV per count (as the periictal runs already carry 1000/32768); robust SD 9-57 µV. Clips of sub-488 (no overlapping long recording) and of sub-428/439/461/462 (scale not stated anywhere) are unchanged (units n/a). Confidence: high. Sample values (.eeg) are unchanged.

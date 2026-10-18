@@ -1,3 +1,6 @@
+1.0.2 2026-10-19
+  - Units: the 19 sub-488 clip recordings declared µV with header resolution 3000/32768 µV/count (inferred from the noise floor of the same channels in the patient's long µV recording, not stated in the release); the clips of 428/439/461/462 stay n/a (README explains why); data unchanged (fix-20261019).
+
 1.0.1 2026-10-18
   - Units: SEEG channels of 48 recordings declared µV in channels.tsv and the .vhdr headers (resolution 0.091552734375 µV/count) (were n/a); data unchanged (fix-20261018).
 

@@ -262,3 +262,26 @@ Channels whose unit is `n/a` (in channels.tsv and in the BrainVision headers) ho
 ## Units (updated 18 Oct 2026)
 
 SEEG channels of 48 recordings now say µV in channels.tsv and in the BrainVision headers, and the header resolution is 0.091552734375 µV per stored count. Before, the unit was `n/a`, which MNE reads as volts (values 10^6 too large). Evidence: the release's long Neuralynx recordings of the same patients (in µV) equal the integer clips x 3000/32768 sample by sample (sub-487: 11 of 12 clips checked, sub-489: 7 of 7). The clip headers now carry resolution 3000/32768 = 0.091552734375 µV per count (as the periictal runs already carry 1000/32768); robust SD 9-57 µV. Clips of sub-488 (no overlapping long recording) and of sub-428/439/461/462 (scale not stated anywhere) are unchanged (units n/a). Confidence: high. Sample values (.eeg) are unchanged.
+
+## Units of the sub-488 clips and of the remaining clips (updated 19 Oct 2026)
+
+**sub-488 clips (19 recordings, 19 channels): now µV with header resolution 3000/32768 = 0.091552734375 µV per stored
+count** (as the sub-487/489 clips since 18 Oct). No 488 clip overlaps the patient's long recording, so the sample-by-sample
+proof used for 487/489 is not possible. **Scale inferred from the amplifier noise floor, not stated in the release:** for every
+clip channel that also exists in the long recording 488_010 (RA1, RA2, RA4, REC1-3, REC5, REC6; stored in µV), the square root of
+the ratio of the 5-10 kHz power spectral densities (long recording in µV²/Hz over clip in counts²/Hz) gives 0.0905 / 0.0912 /
+0.0924 µV per count (p10 / median / p90, 8 channels; 300-3000 Hz band: 0.090), against the Neuralynx 3000/32768 = 0.0916. The
+same measurement on the patients where the factor is proven gives 0.0875 (sub-487) and 0.0924 (sub-489), so the method recovers
+the true factor within a few percent. The 488 clips are int16 values that saturate at ±32767 like the 487/489 clips (UCLA
+Neuralynx system, ±3000 µV input range). Robust SD of the 488 clips is then about 16 µV (median 175 counts), close to the
+17 µV of the long recording. Confidence: high (measured, but indirect).
+
+**Clips of sub-428, sub-439, sub-461 and sub-462 (89 recordings) stay `n/a`.** They come from `eeg.eeg_data` structures without
+a scale (the release script SOZ_verify_428.m loads them from `CSC<n>.mat` files). Checked on 19 Oct 2026: integer
+values (grid step 1), no saturation in the 30 kHz clips (max |value| 4164-19505; only some 40 kHz clips of 462 saturate at
+±32767/-32768), a steep low-pass between 5-10 kHz and 10-14 kHz (power ratio about 7) consistent with the 7.5 kHz front-end
+filter of a Blackrock NeuroPort, and a 5-10 kHz noise floor of 0.021-0.046 counts²/Hz. With the NeuroPort 0.25 µV/count that
+floor would be 36-54 nV/√Hz, with the Neuralynx 3000/32768 µV/count 13-20 nV/√Hz; both lie within the range of the release's
+µV recordings (UCLA long recordings 23-43, TJ049 clips 13 nV/√Hz), so the noise floor cannot choose between them and no recording
+overlaps these clips. If they are NeuroPort counts, µV = count x 0.25 (robust SD 17-233 µV); this is not stated anywhere and is
+not declared. MNE (`mne_bids.read_raw_bids`, `mne.io.read_raw_brainvision`) reads channels whose unit is `n/a` with scale 1 and labels them volts: `raw.get_data()` returns the stored numbers unchanged, but plots, scalings and any µV conversion treat them as volts (a stored 20 is shown as 20 V = 2e7 µV). Factor: stored number = MNE value x 1 (not x 1e6).

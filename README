@@ -285,3 +285,26 @@ floor would be 36-54 nV/√Hz, with the Neuralynx 3000/32768 µV/count 13-20 nV/
 µV recordings (UCLA long recordings 23-43, TJ049 clips 13 nV/√Hz), so the noise floor cannot choose between them and no recording
 overlaps these clips. If they are NeuroPort counts, µV = count x 0.25 (robust SD 17-233 µV); this is not stated anywhere and is
 not declared. MNE (`mne_bids.read_raw_bids`, `mne.io.read_raw_brainvision`) reads channels whose unit is `n/a` with scale 1 and labels them volts: `raw.get_data()` returns the stored numbers unchanged, but plots, scalings and any µV conversion treat them as volts (a stored 20 is shown as 20 V = 2e7 µV). Factor: stored number = MNE value x 1 (not x 1e6).
+
+## LVF onset events of the peri-ictal recordings (Oct 2026)
+
+`events.tsv` added for the four peri-ictal runs the release scripts analyse: sub-487 run-1 (487_038) and run-2
+(487_044), sub-488 run-1 (488_010), sub-489 run-1 (489_000). One row per sorted unit: `onset` = start and `duration` =
+length of the low-voltage fast (LVF) window the authors marked for that unit, from the release's unit database `db2.mat`
+(`db.T_LVF`, seconds from the first sample of the long recording; release script `addLVFDB2.m`). The rows of `db2.mat`
+that belong to each recording are those the release scripts `clipProcess_<recording>.m` load with that recording
+(`loc` = rows 114-125, 126-147, 148-167, 168-193). The peri-ictal runs hold each long recording from its first sample, so
+the times apply unchanged. LVF starts: 487_038 904 s, 487_044 900 s, 488_010 1180-1186 s, 489_000 888-893 s (with a
+second group of units at 926-928 s). `db_chan_num`, `db_loc_code` and `db_soz_code` are copied as released; the
+mapping of `db_chan_num` to the microwire labels of the run is not stated in the release. Script:
+`code/s1_lvf_events.py` (reads `db2.mat` from Zenodo 1245217; that 5.3 GB database is not redistributed here). The
+second 489 recording (489_030) and the Wave_clus clips (`acq-clip`) have no onset in the release outside the clip file
+names and scripts (e.g. clock strings such as `TJ049_sz2_14:14:4` without a time origin for the clip), so they get no
+events.
+
+## Overlap with nm000571 (IEEG Portal micro cohort, private copy)
+
+The `acq-clip` recordings of sub-428 and sub-439 come from the same seizures as the IEEG Portal datasets
+`09_14_limbic_seizure_428` and `09_14_limbic_seizure_439` (nm000571 sub-N428 and sub-N439): an external review (Oct 2026)
+found that the 1-4-wire clips hold the first 73-142 s of those portal recordings, sample for sample with opposite
+polarity. Count these two patients' seizure hours once.

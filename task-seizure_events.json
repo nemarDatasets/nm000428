@@ -1,0 +1,31 @@
+{
+  "onset": {
+    "Description": "LVF start of one sorted unit's LVF window: db2.mat db.T_LVF(1), seconds from the first sample of the run",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "db.T_LVF(2) - db.T_LVF(1) (end of the LVF window marked for that unit)",
+    "Units": "s"
+  },
+  "sample": {
+    "Description": "round(onset x 40000), 0-based"
+  },
+  "trial_type": {
+    "Description": "Event type",
+    "Levels": {
+      "LVF": "low-voltage fast activity window of a spontaneous LVF-onset seizure, as marked by the authors per unit (db2.mat T_LVF)"
+    }
+  },
+  "db_row": {
+    "Description": "row (1-based) of the unit in db2.mat `db`; rows per recording from the release scripts clipProcess_<recording>.m (loc)"
+  },
+  "db_chan_num": {
+    "Description": "db.chan_num of the unit as released (the release's channel number; its mapping to the microwire labels of this run is not stated in the release)"
+  },
+  "db_loc_code": {
+    "Description": "db.loc_code of the unit, as released"
+  },
+  "db_soz_code": {
+    "Description": "db.SOZ_code of the unit, as released (seizure-onset-zone code used by the release scripts)"
+  }
+}

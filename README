@@ -304,7 +304,9 @@ events.
 
 ## Overlap with nm000571 (IEEG Portal micro cohort, private copy)
 
-The `acq-clip` recordings of sub-428 and sub-439 come from the same seizures as the IEEG Portal datasets
-`09_14_limbic_seizure_428` and `09_14_limbic_seizure_439` (nm000571 sub-N428 and sub-N439): an external review (Oct 2026)
-found that the 1-4-wire clips hold the first 73-142 s of those portal recordings, sample for sample with opposite
-polarity. Count these two patients' seizure hours once.
+The `acq-clip` recordings of sub-428 and sub-439 contain the IEEG Portal datasets `09_14_limbic_seizure_428` and
+`09_14_limbic_seizure_439` (nm000571 sub-N428 and sub-N439). Checked on every sample (Oct 2026): in all 19 clips (9 of
+sub-428, 10 of sub-439; 30 channels), the portal recording starts 200.0 s into the clip and the remaining 73-142 s of the
+clip equal the portal samples with opposite sign (portal channel `ch<n>` = clip channel `CSC<n>`, except sub-428 run-3
+`CSC46` = portal `ch1`). The first 200 s of each clip are not in the portal recordings. Count the overlapping seconds once
+(an external review reported the same overlap).

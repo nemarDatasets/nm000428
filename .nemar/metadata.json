@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Microelectrode LFP during spontaneous low-voltage fast (LVF) onset seizures in human mesial temporal lobe epilepsy",
-  "description": "This dataset contains raw microelectrode local field potential recordings from Behnke-Fried combined macro-/micro-depth electrodes in patients with medically refractory mesial temporal lobe epilepsy. The recordings capture spontaneous seizures with low-voltage fast (LVF) onset, acquired at UCLA and Thomas Jefferson University. They include long peri-ictal recordings and Wave_clus input clips, and support analysis of interneuron and excitatory firing at seizure onset. The data are a BIDS repackaging of the Zenodo release accompanying Elahian et al. (2018).",
-  "methods_description": "Wide-bandwidth (0.001-8 kHz) LFPs were recorded from microelectrode contacts of Behnke-Fried electrodes at 40 kHz using an Atlas system (Neuralynx). Some recordings used a Cheetah (Neuralynx) or NeuroPort (Blackrock) system at 28-30 kS/s. Units were sorted with Wave_clus after 300-3000 Hz filtering. The article reports 200 microelectrodes in 9 patients (7 UCLA, 2 TJU) and 13 spontaneous seizures.",
+  "description": "Microelectrode local field potential recordings from Behnke-Fried combined macro-/micro-depth electrodes in patients with medically refractory mesial temporal lobe epilepsy, captured during spontaneous seizures with low-voltage fast (LVF) onset at UCLA and Thomas Jefferson University. The dataset contains raw microelectrode signals from the Zenodo release accompanying Elahian et al. (2018), including long peri-ictal recordings and Wave_clus input clips used for spike sorting. It supports investigation of interneuron and excitatory firing dynamics at seizure onset.",
+  "methods_description": "Wide-bandwidth (0.001-8 kHz) LFPs were recorded from microelectrode contacts at 40 kS/s with an Atlas system (Neuralynx), and in some experiments with a Cheetah (Neuralynx) or NeuroPort (Blackrock) system at about 28-30 kS/s. Units were sorted with Wave_clus after 300-3000 Hz filtering. The original release was repackaged losslessly into BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,28 +22,25 @@
   },
   "keywords": [
     {
-      "term": "Epilepsy, Temporal Lobe",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004833"
+      "term": "epilepsy"
     },
     {
-      "term": "Seizures",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012640"
+      "term": "mesial temporal lobe epilepsy"
     },
     {
-      "term": "Interneurons",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007395"
-    },
-    {
-      "term": "local field potential"
+      "term": "low-voltage fast seizure onset"
     },
     {
       "term": "microelectrode"
     },
     {
-      "term": "low-voltage fast seizure onset"
+      "term": "local field potential"
+    },
+    {
+      "term": "single units"
+    },
+    {
+      "term": "interneurons"
     },
     {
       "term": "intracranial EEG"
@@ -99,7 +96,7 @@
     "ieeg"
   ],
   "sizes": [
-    "77.17 GB (847 files)"
+    "77.17 GB (914 files)"
   ],
   "formats": [
     ".csv",
@@ -117,5 +114,5 @@
     ".xlsx",
     ".yml"
   ],
-  "source_hash": "f614e30061cd74367b8b8e3393b8b645e448f4cc1c0bec00c0b39dc2a68ff7db"
+  "source_hash": "4f4e66851ab87f84b4f0fd6ae1d96ed691deab9d13aa3b37c546f95ff25ac505"
 }

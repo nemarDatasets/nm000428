@@ -1,5 +1,5 @@
 {
-  "Name": "Microelectrode LFP during spontaneous low-voltage fast (LVF) onset seizures in human mesial temporal lobe epilepsy (Elahian-2018-lowvoltage-10.1002/ana.25325)",
+  "Name": "Microelectrode LFP during spontaneous low-voltage fast (LVF) onset seizures in human mesial temporal lobe epilepsy",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -55,5 +55,6 @@
       "Name": "b3w10_convert_lvf.py",
       "Description": "Lossless repackaging of the per-channel MATLAB vectors into BrainVision (integer counts with the stated resolution). Code in code/."
     }
-  ]
+  ],
+  "Version": "1.0.3"
 }

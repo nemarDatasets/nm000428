@@ -1,3 +1,7 @@
+1.0.3 2026-11-25
+  - Replaced citation-slug dataset_description.json Name with concise human-readable title 'Microelectrode LFP during spontaneous low-voltage fast (LVF) onset seizures in human mesial temporal lobe epilepsy'; kept DatasetDOI, SourceDatasets, and ReferencesAndLinks unchanged.
+  - Synchronized .nemar/metadata.json title and bumped dataset Version/CHANGES for BIDS validation.
+
 Unreleased (Oct 2026)
   - events.tsv (4 peri-ictal runs) + task-seizure_events.json: LVF windows per unit from db2.mat T_LVF (code/s1_lvf_events.py).
   - README: sections 'LVF onset events of the peri-ictal recordings' and 'Overlap with nm000571'.

@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Microelectrode LFP during spontaneous low-voltage fast (LVF) onset seizures in human mesial temporal lobe epilepsy (Elahian-2018-lowvoltage-10.1002/ana.25325)",
+  "title": "Microelectrode LFP during spontaneous low-voltage fast (LVF) onset seizures in human mesial temporal lobe epilepsy",
   "description": "This dataset contains raw microelectrode local field potential recordings from Behnke-Fried combined macro-/micro-depth electrodes in patients with medically refractory mesial temporal lobe epilepsy. The recordings capture spontaneous seizures with low-voltage fast (LVF) onset, acquired at UCLA and Thomas Jefferson University. They include long peri-ictal recordings and Wave_clus input clips, and support analysis of interneuron and excitatory firing at seizure onset. The data are a BIDS repackaging of the Zenodo release accompanying Elahian et al. (2018).",
   "methods_description": "Wide-bandwidth (0.001-8 kHz) LFPs were recorded from microelectrode contacts of Behnke-Fried electrodes at 40 kHz using an Atlas system (Neuralynx). Some recordings used a Cheetah (Neuralynx) or NeuroPort (Blackrock) system at 28-30 kS/s. Units were sorted with Wave_clus after 300-3000 Hz filtering. The article reports 200 microelectrodes in 9 patients (7 UCLA, 2 TJU) and 13 spontaneous seizures.",
   "license": "CC-BY-4.0",

@@ -1,3 +1,10 @@
+1.0.4 2026-12-02
+  - Enrichment: SourceDatasets DOI bare.
+  - Enrichment: README citation section.
+  - Enrichment: README licence/ethics status.
+  - Enrichment: README at-a-glance.
+  - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
+
 1.0.3 2026-11-25
   - Replaced citation-slug dataset_description.json Name with concise human-readable title 'Microelectrode LFP during spontaneous low-voltage fast (LVF) onset seizures in human mesial temporal lobe epilepsy'; kept DatasetDOI, SourceDatasets, and ReferencesAndLinks unchanged.
   - Synchronized .nemar/metadata.json title and bumped dataset Version/CHANGES for BIDS validation.

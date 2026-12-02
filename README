@@ -238,6 +238,11 @@ are per sorted unit, not per channel.
 ## Participants
 Age, gender, iEEG seizure onset zone, surgery, pathology and outcome are copied from Table 1 of the article.
 
+
+## Citation and contact
+
+Elahian, Bahareh, Lado, Nathan, Misra, Amrit, Moxon, Karen, Fried, Itzhak, Sharan, Ashwini, Yeasin, Mohammed, Staba, Richard, Bragin, Anatol, Avoli, Massimo, Sperling, Michael, Weiss, Shennan. "Microelectrode LFP during spontaneous low-voltage fast (LVF) onset seizures in human mesial temporal lobe epilepsy". https://zenodo.org/records/1245217. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Sourcedata (`sourcedata/zenodo-1245217/`)
 Every release file except: (a) the signal .mat files converted losslessly above, (b) the clips identical to a long
 recording, and (c) the two unit databases `db2.mat` (5.3 GB) and `DBfinal.mat` (4.7 GB). (c) are processed per-unit
@@ -310,3 +315,12 @@ sub-428, 10 of sub-439; 30 channels), the portal recording starts 200.0 s into t
 clip equal the portal samples with opposite sign (portal channel `ch<n>` = clip channel `CSC<n>`, except sub-428 run-3
 `CSC46` = portal `ch1`). The first 200 s of each clip are not in the portal recordings. Count the overlapping seconds once
 (an external review reported the same overlap).
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Institutional review boards of UCLA and Thomas Jefferson University; all patients gave informed consent (article).
+
+## At a glance
+
+- 8 participant(s); task(s): seizure (conversion is signal-identical; details in Conversion below).

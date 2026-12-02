@@ -45,7 +45,7 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.5281/zenodo.1245217",
+      "DOI": "10.5281/zenodo.1245217",
       "URL": "https://zenodo.org/records/1245217",
       "Version": "Zenodo record 1245217 (published 2017-07-29)"
     }
@@ -56,5 +56,5 @@
       "Description": "Lossless repackaging of the per-channel MATLAB vectors into BrainVision (integer counts with the stated resolution). Code in code/."
     }
   ],
-  "Version": "1.0.3"
+  "Version": "1.0.4"
 }

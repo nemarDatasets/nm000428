@@ -1,14 +1,14 @@
-# Microelectrode LFP during spontaneous low-voltage fast (LVF) onset seizures in human mesial temporal lobe epilepsy
+# Spontaneous Low-Voltage Fast Onset Seizures In Human Mesial Temporal Lobe Epilepsy Are Caused By Specific Inhibitory/Excitatory Imbalance
 
 ## What this dataset is
 
-BIDS (raw) iEEG dataset: Microelectrode LFP during spontaneous low-voltage fast (LVF) onset seizures in human mesial temporal lobe epilepsy. This deposit contains 8 participant(s); 184 iEEG recording(s); task(s): seizure. Source record: https://zenodo.org/records/1245217.
+BIDS (raw) iEEG dataset: Spontaneous Low-Voltage Fast Onset Seizures In Human Mesial Temporal Lobe Epilepsy Are Caused By Specific Inhibitory/Excitatory Imbalance (microelectrode LFP during spontaneous LVF-onset seizures). This deposit contains 8 participant(s); 184 iEEG recording(s); task(s): seizure. Source record: https://zenodo.org/records/1245217.
 Local field potentials recorded from microelectrodes (Behnke-Fried combined macro-/micro-depth electrodes) in patients
 with medically refractory temporal lobe epilepsy during spontaneous seizures with low-voltage fast (LVF) onset, at the
 University of California, Los Angeles (UCLA) and Thomas Jefferson University (TJU). Data of Elahian et al. (2018),
 "Low-voltage fast seizures in humans begin with increased interneuron firing", Ann Neurol 84:588-600
-(doi:10.1002/ana.25325), released on Zenodo as "Spontaneous Low-Voltage Fast Onset Seizures in Human Mesial Temporal
-Lobe Epilepsy Are Caused by Specific Inhibitory/Excitatory Imbalance" (doi:10.5281/zenodo.1245217, CC-BY-4.0).
+(doi:10.1002/ana.25325), released on Zenodo as "Spontaneous Low-Voltage Fast Onset Seizures In Human Mesial Temporal
+Lobe Epilepsy Are Caused By Specific Inhibitory/Excitatory Imbalance" (doi:10.5281/zenodo.1245217, CC-BY-4.0).
 
 Article (methods): 200 microelectrodes in 9 patients (7 UCLA, 2 TJU), 13 spontaneous seizures. Wide-bandwidth
 (0.001-8 kHz) iEEG and LFPs from macro- and microelectrode contacts, 40k samples/s, gain x10,000, Atlas system
@@ -250,7 +250,7 @@ Elahian, Bahareh, Lado, Nathan, Misra, Amrit, Moxon, Karen, Fried, Itzhak, Shara
 Every release file except: (a) the signal .mat files converted losslessly above, (b) the clips identical to a long
 recording, and (c) the two unit databases `db2.mat` (5.3 GB) and `DBfinal.mat` (4.7 GB). (c) are processed per-unit
 databases (spike rasters at 10 kHz, LVF times, SOZ codes, ripple detections, Gaussian-smoothed rates); they stay on
-Zenodo (doi:10.5281/zenodo.1245217). Kept: the analysis code (.m, `Read me.rtf` renamed `Read_me.rtf`), the Wave_clus
+Zenodo (doi:10.5281/zenodo.1245217). Omitted from this public deposit: `Read me.rtf`, `Read_me.rtf`, `.xlsx`, and `.png` files. Kept: the MATLAB analysis code (`.m`), the Wave_clus
 outputs (`*wave_out*`, `WC_out*`, `WC-out*`: spike times, waveforms and clustering parameters), phase-analysis results
 (`*_PA*.mat`), spectrogram files (`stft*`), unit statistics (soz/nsoz CSV, xlsx) and a figure. These are processed
 analysis outputs of the release, kept unchanged; they are not raw signals.
@@ -319,14 +319,14 @@ clip equal the portal samples with opposite sign (portal channel `ch<n>` = clip 
 `CSC46` = portal `ch1`). The first 200 s of each clip are not in the portal recordings. Count the overlapping seconds once
 (an external review reported the same overlap).
 
-## Licence and ethics status (2026-12-02)
+## Licence and ethics status (2026-12-04)
 
 - Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
 - Ethics approvals recorded in dataset_description.json: Institutional review boards of UCLA and Thomas Jefferson University; all patients gave informed consent (article).
 
 ## Current-Revision Sourcedata Privacy Check (2026-12-04)
 
-The `.xlsx` and `.png` files previously under `sourcedata/zenodo-1245217/` have been omitted from this public deposit. All 638 retained files in `sourcedata/zenodo-1245217/` (`.mat` files, MATLAB `.m` scripts, and `.csv` tables) are inventoried by SHA-256 in `code/privacy_screen_sourcedata_20261204.tsv` with zero participant identifiers.
+The `.xlsx`, `.png`, and `.rtf` files previously under `sourcedata/zenodo-1245217/` have been omitted from this public deposit. All 636 retained files in `sourcedata/zenodo-1245217/` (`.mat` files, MATLAB `.m` scripts, and `.csv` tables) are inventoried by SHA-256 in `code/privacy_screen_sourcedata_20261204.tsv` with zero participant identifiers.
 
 ## At a glance
 

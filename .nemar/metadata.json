@@ -1,8 +1,8 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Microelectrode LFP during spontaneous low-voltage fast (LVF) onset seizures in human mesial temporal lobe epilepsy",
-  "description": "Microelectrode local field potential recordings from Behnke-Fried combined macro-/micro-depth electrodes in patients with medically refractory mesial temporal lobe epilepsy during spontaneous low-voltage fast (LVF) onset seizures. Data were collected at UCLA and Thomas Jefferson University and support analysis of interneuron and principal cell firing at seizure onset. This BIDS dataset repackages the raw microelectrode signals of the Zenodo release, including long peri-ictal recordings and Wave_clus input clips.",
+  "title": "Spontaneous Low-Voltage Fast Onset Seizures In Human Mesial Temporal Lobe Epilepsy Are Caused By Specific Inhibitory/Excitatory Imbalance",
+  "description": "Microelectrode local field potential recordings from Behnke-Fried combined macro-/micro-depth electrodes in patients with medically refractory mesial temporal lobe epilepsy, captured during spontaneous seizures with low-voltage fast (LVF) onset at UCLA and Thomas Jefferson University. The dataset contains raw microelectrode signals from the Zenodo release accompanying Elahian et al. (2018), including long peri-ictal recordings and Wave_clus input clips used for spike sorting. It supports investigation of interneuron and excitatory firing dynamics at seizure onset.",
   "methods_description": "Wide-bandwidth LFPs were recorded from microelectrode contacts of Behnke-Fried electrodes at 40 kHz using an Atlas system (Neuralynx), with some recordings made on Cheetah (Neuralynx) or NeuroPort (Blackrock; 28-30 kS/s) systems. Units were sorted with Wave_clus after 300-3000 Hz filtering. Raw signals were losslessly repackaged into BrainVision format as integer counts with a stated resolution.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
@@ -31,10 +31,10 @@
       "term": "low-voltage fast seizure onset"
     },
     {
-      "term": "local field potential"
+      "term": "microelectrode"
     },
     {
-      "term": "microelectrode"
+      "term": "local field potential"
     },
     {
       "term": "single units"

@@ -1,5 +1,5 @@
 {
-  "Name": "Microelectrode LFP during spontaneous low-voltage fast (LVF) onset seizures in human mesial temporal lobe epilepsy",
+  "Name": "Spontaneous Low-Voltage Fast Onset Seizures In Human Mesial Temporal Lobe Epilepsy Are Caused By Specific Inhibitory/Excitatory Imbalance",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -56,5 +56,5 @@
       "Description": "Lossless repackaging of the per-channel MATLAB vectors into BrainVision (integer counts with the stated resolution). Code in code/."
     }
   ],
-  "Version": "1.0.5"
+  "Version": "1.0.6"
 }

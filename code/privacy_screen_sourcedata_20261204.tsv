@@ -263,8 +263,6 @@ sourcedata/zenodo-1245217/489wave_out_RAH8.mat	4bb88eef76c3	mat	101	MAT 128-byte
 sourcedata/zenodo-1245217/DBfinal.mat	f35dfd6278f7	mat	105	MAT 128-byte header checked (export timestamps only, no EDF/patient fields)	export_timestamp_only	PASS
 sourcedata/zenodo-1245217/Gaussian_Kernel_Rev.m	fbb15a691158	m	313	full text scanned	email=0;id=0;path=0	PASS
 sourcedata/zenodo-1245217/LVF_num_spike.m	95fe22f2744c	m	609	full text scanned	email=0;id=0;path=0	PASS
-sourcedata/zenodo-1245217/Read me.rtf	16f607618df5	rtf	2425	full text scanned	email=0;id=0;path=0	PASS
-sourcedata/zenodo-1245217/Read_me.rtf	16f607618df5	rtf	2425	full text scanned	email=0;id=0;path=0	PASS
 sourcedata/zenodo-1245217/SOURCEDATA_ADDED_202610.md	fa8408f0bf4d	md	679	full text scanned	email=0;id=0;path=0	PASS
 sourcedata/zenodo-1245217/SOZ_verify_428.m	94a4ec5ec79f	m	825	full text scanned	email=0;id=0;path=0	PASS
 sourcedata/zenodo-1245217/Stf_428.m	034080ed6c23	m	1832	full text scanned	email=0;id=0;path=0	PASS

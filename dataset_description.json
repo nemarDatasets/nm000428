@@ -56,5 +56,5 @@
       "Description": "Lossless repackaging of the per-channel MATLAB vectors into BrainVision (integer counts with the stated resolution). Code in code/."
     }
   ],
-  "Version": "1.0.4"
+  "Version": "1.0.5"
 }

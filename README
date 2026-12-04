@@ -1,5 +1,8 @@
 # Microelectrode LFP during spontaneous low-voltage fast (LVF) onset seizures in human mesial temporal lobe epilepsy
 
+## What this dataset is
+
+BIDS (raw) iEEG dataset: Microelectrode LFP during spontaneous low-voltage fast (LVF) onset seizures in human mesial temporal lobe epilepsy. This deposit contains 8 participant(s); 184 iEEG recording(s); task(s): seizure. Source record: https://zenodo.org/records/1245217.
 Local field potentials recorded from microelectrodes (Behnke-Fried combined macro-/micro-depth electrodes) in patients
 with medically refractory temporal lobe epilepsy during spontaneous seizures with low-voltage fast (LVF) onset, at the
 University of California, Los Angeles (UCLA) and Thomas Jefferson University (TJU). Data of Elahian et al. (2018),
@@ -289,7 +292,7 @@ filter of a Blackrock NeuroPort, and a 5-10 kHz noise floor of 0.021-0.046 count
 floor would be 36-54 nV/√Hz, with the Neuralynx 3000/32768 µV/count 13-20 nV/√Hz; both lie within the range of the release's
 µV recordings (UCLA long recordings 23-43, TJ049 clips 13 nV/√Hz), so the noise floor cannot choose between them and no recording
 overlaps these clips. If they are NeuroPort counts, µV = count x 0.25 (robust SD 17-233 µV); this is not stated anywhere and is
-not declared. MNE (`mne_bids.read_raw_bids`, `mne.io.read_raw_brainvision`) reads channels whose unit is `n/a` with scale 1 and labels them volts: `raw.get_data()` returns the stored numbers unchanged, but plots, scalings and any µV conversion treat them as volts (a stored 20 is shown as 20 V = 2e7 µV). Factor: stored number = MNE value x 1 (not x 1e6).
+not declared. MNE (`mne_bids.read_raw_bids`, `mne.io.read_raw_brainvision`) reads channels whose unit is `n/a` with scale 1 and labels them volts: `raw.get_data` returns the stored numbers unchanged, but plots, scalings and any µV conversion treat them as volts (a stored 20 is shown as 20 V = 2e7 µV). Factor: stored number = MNE value x 1 (not x 1e6).
 
 ## LVF onset events of the peri-ictal recordings (Oct 2026)
 
@@ -307,7 +310,7 @@ second 489 recording (489_030) and the Wave_clus clips (`acq-clip`) have no onse
 names and scripts (e.g. clock strings such as `TJ049_sz2_14:14:4` without a time origin for the clip), so they get no
 events.
 
-## Overlap with nm000571 (IEEG Portal micro cohort, private copy)
+## Overlap with nm000571 (IEEG Portal micro cohort, NEMAR deposit)
 
 The `acq-clip` recordings of sub-428 and sub-439 contain the IEEG Portal datasets `09_14_limbic_seizure_428` and
 `09_14_limbic_seizure_439` (nm000571 sub-N428 and sub-N439). Checked on every sample (Oct 2026): in all 19 clips (9 of
@@ -318,9 +321,17 @@ clip equal the portal samples with opposite sign (portal channel `ch<n>` = clip 
 
 ## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
 - Ethics approvals recorded in dataset_description.json: Institutional review boards of UCLA and Thomas Jefferson University; all patients gave informed consent (article).
+
+## Current-Revision Sourcedata Privacy Check (2026-12-04)
+
+The `.xlsx` and `.png` files previously under `sourcedata/zenodo-1245217/` have been omitted from this public deposit. All 638 retained files in `sourcedata/zenodo-1245217/` (`.mat` files, MATLAB `.m` scripts, and `.csv` tables) are inventoried by SHA-256 in `code/privacy_screen_sourcedata_20261204.tsv` with zero participant identifiers.
 
 ## At a glance
 
 - 8 participant(s); task(s): seizure (conversion is signal-identical; details in Conversion below).
+
+## Conversion
+
+Converted to BIDS iEEG (`DatasetType`: `raw`) using b3w10_convert_lvf.py without altering the underlying signal values. Sidecar sampling frequency: 30000.0 Hz.

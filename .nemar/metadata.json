@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Spontaneous Low-Voltage Fast Onset Seizures In Human Mesial Temporal Lobe Epilepsy Are Caused By Specific Inhibitory/Excitatory Imbalance",
-  "description": "This dataset contains microelectrode local field potential recordings (Behnke-Fried combined macro-/micro-depth electrodes) from patients with medically refractory mesial temporal lobe epilepsy. The recordings capture spontaneous seizures with low-voltage fast onset and were acquired at UCLA and Thomas Jefferson University. It repackages the raw microelectrode signals of a Zenodo release in BIDS iEEG format, comprising 8 participants and 184 recordings. The data support investigation of interneuron firing and inhibitory/excitatory imbalance at seizure onset.",
-  "methods_description": "Wide-bandwidth (0.001-8 kHz) local field potentials were recorded from microelectrode contacts of Behnke-Fried depth electrodes at 40 kHz with an Atlas system (Neuralynx). Some experiments used a Cheetah (Neuralynx) or NeuroPort (Blackrock) system at 28-30 kS/s. Units were sorted with Wave_clus after 300-3000 Hz filtering. Data include long peri-ictal recordings and Wave_clus input clips.",
+  "description": "Microelectrode local field potential recordings from Behnke-Fried depth electrodes in patients with medically refractory mesial temporal lobe epilepsy, captured during spontaneous seizures with low-voltage fast (LVF) onset. Data were collected at UCLA and Thomas Jefferson University and include long peri-ictal recordings and spike-sorting input clips from 8 participants. The dataset supports study of inhibitory/excitatory imbalance and interneuron firing at seizure onset.",
+  "methods_description": "Wide-bandwidth (0.001-8 kHz) LFPs were recorded from microwire contacts of Behnke-Fried combined macro-/micro-depth electrodes at 40 kHz using an Atlas system (Neuralynx), with some recordings made on Cheetah (Neuralynx) or NeuroPort (Blackrock) systems at 28-30 kS/s. Units were sorted with Wave_clus after 300-3000 Hz filtering. The original MATLAB data were repackaged losslessly into BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,12 +22,13 @@
   },
   "keywords": [
     {
-      "term": "iEEG"
+      "term": "intracranial EEG"
     },
     {
-      "term": "Epilepsy, Temporal Lobe",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004833"
+      "term": "epilepsy"
+    },
+    {
+      "term": "temporal lobe epilepsy"
     },
     {
       "term": "low-voltage fast seizure onset"
@@ -39,10 +40,10 @@
       "term": "local field potential"
     },
     {
-      "term": "single units"
+      "term": "interneurons"
     },
     {
-      "term": "interneurons"
+      "term": "single units"
     }
   ],
   "related_identifiers": [

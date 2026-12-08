@@ -6,6 +6,28 @@
   "methods_description": "Wide-bandwidth (0.001-8 kHz) LFPs were recorded from microwire contacts of Behnke-Fried combined macro-/micro-depth electrodes at 40 kHz using an Atlas system (Neuralynx), with some recordings made on Cheetah (Neuralynx) or NeuroPort (Blackrock) systems at 28-30 kS/s. Units were sorted with Wave_clus after 300-3000 Hz filtering. The original MATLAB data were repackaged losslessly into BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "sizes": [
+    "77.2 GB (914 files)"
+  ],
+  "formats": [
+    ".csv",
+    ".eeg",
+    ".json",
+    ".m",
+    ".mat",
+    ".md",
+    ".py",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "source_hash": "8677609158f2226fd0525fee35f3c196aba203704e412740c3fce07cfc56ce19",
   "authors": {
     "Elahian, Bahareh": {},
     "Lado, Nathan": {},
@@ -89,27 +111,5 @@
       "funder_name": "NIH",
       "award_number": "NS033221"
     }
-  ],
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "iEEG Dataset",
-  "modalities": [
-    "ieeg"
-  ],
-  "sizes": [
-    "77.17 GB (914 files)"
-  ],
-  "formats": [
-    ".csv",
-    ".eeg",
-    ".json",
-    ".m",
-    ".mat",
-    ".md",
-    ".py",
-    ".tsv",
-    ".vhdr",
-    ".vmrk",
-    ".yml"
-  ],
-  "source_hash": "8677609158f2226fd0525fee35f3c196aba203704e412740c3fce07cfc56ce19"
+  ]
 }

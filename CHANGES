@@ -1,3 +1,6 @@
+1.0.7 2026-12-13
+  - Update metadata date.
+
 1.0.6 2026-12-04
   - Restored exact Zenodo 1245217 title in dataset_description.json Name, README H1/overview, and .nemar/metadata.json title.
   - Updated README and code/privacy_screen_sourcedata_20261204.tsv after omitting 2 .rtf files from sourcedata/zenodo-1245217/ (636 files retained).

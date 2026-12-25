@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Spontaneous Low-Voltage Fast Onset Seizures In Human Mesial Temporal Lobe Epilepsy Are Caused By Specific Inhibitory/Excitatory Imbalance",
-  "description": "Microelectrode local field potential recordings from Behnke-Fried combined macro-/micro-depth electrodes in patients with medically refractory mesial temporal lobe epilepsy. The recordings cover spontaneous seizures with low-voltage fast onset, collected at UCLA and Thomas Jefferson University. They support analysis of interneuron and principal cell firing at seizure onset and the inhibitory/excitatory imbalance underlying these seizures. This BIDS iEEG release repackages the raw microelectrode signals from the original Zenodo deposit and includes 8 participants and 184 recordings.",
-  "methods_description": "Wide-bandwidth (0.001-8 kHz) local field potentials were recorded from microelectrode contacts of Behnke-Fried electrodes at 40 kS/s using an Atlas system (Neuralynx). Some recordings used a Cheetah (Neuralynx) or NeuroPort (Blackrock) system at about 28-30 kS/s. Units were sorted with Wave_clus after 300-3000 Hz filtering. The dataset holds long peri-ictal recordings and Wave_clus input clips, converted losslessly to BrainVision format.",
+  "description": "Microelectrode local field potential recordings from Behnke-Fried combined macro-/micro-depth electrodes in patients with medically refractory mesial temporal lobe epilepsy. The recordings capture spontaneous seizures with low-voltage fast (LVF) onset at UCLA and Thomas Jefferson University. The data support the finding that LVF seizure onset begins with increased interneuron firing, reflecting a specific inhibitory/excitatory imbalance. This BIDS iEEG release holds raw microelectrode signals from 8 participants, including long peri-ictal recordings and Wave_clus input clips for spike sorting.",
+  "methods_description": "Wide-bandwidth local field potentials were recorded from microelectrode contacts of Behnke-Fried depth electrodes, mostly at 40 kHz with an Atlas system (Neuralynx). Some experiments used a Cheetah (Neuralynx) or NeuroPort (Blackrock, 28-30 kS/s) system. Units were sorted with Wave_clus after 300-3000 Hz filtering. The original MATLAB vectors were repackaged losslessly into BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,22 +22,22 @@
   },
   "keywords": [
     {
-      "term": "intracranial EEG"
+      "term": "iEEG"
     },
     {
       "term": "epilepsy"
     },
     {
-      "term": "mesial temporal lobe epilepsy"
-    },
-    {
       "term": "low-voltage fast seizure onset"
     },
     {
-      "term": "local field potential"
+      "term": "temporal lobe epilepsy"
     },
     {
       "term": "microelectrode"
+    },
+    {
+      "term": "local field potential"
     },
     {
       "term": "interneurons"
@@ -107,5 +107,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "057f93ba0eeb5605fd9133a19e5f6afcaadecdcdcbf10a93721feaf55995cc0d"
+  "source_hash": "388360200b344e749633478101628abbdbbab9cd5e50df130fa543e435ab2599"
 }

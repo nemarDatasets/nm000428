@@ -1,5 +1,7 @@
 # Spontaneous Low-Voltage Fast Onset Seizures In Human Mesial Temporal Lobe Epilepsy Are Caused By Specific Inhibitory/Excitatory Imbalance
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 ## What this dataset is
 
 BIDS (raw) iEEG dataset: Spontaneous Low-Voltage Fast Onset Seizures In Human Mesial Temporal Lobe Epilepsy Are Caused By Specific Inhibitory/Excitatory Imbalance (microelectrode LFP during spontaneous LVF-onset seizures). This deposit contains 8 participant(s); 184 iEEG recording(s); task(s): seizure. Source record: https://zenodo.org/records/1245217.

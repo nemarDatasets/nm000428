@@ -38,7 +38,7 @@
 
 Unreleased (Oct 2026)
   - events.tsv (4 peri-ictal runs) + task-seizure_events.json: LVF windows per unit from db2.mat T_LVF (code/s1_lvf_events.py).
-  - README: sections 'LVF onset events of the peri-ictal recordings' and 'Overlap with nm000571'.
+  - README: section 'LVF onset events of the peri-ictal recordings' and an overlap note.
 
 1.0.2 2026-10-19
   - Units: the 19 sub-488 clip recordings declared µV with header resolution 3000/32768 µV/count (inferred from the noise floor of the same channels in the patient's long µV recording, not stated in the release); the clips of 428/439/461/462 stay n/a (README explains why); data unchanged (fix-20261019).

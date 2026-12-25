@@ -3,7 +3,7 @@
 int-valued; exact-subset test vs the long recordings (same channel label); within-group simultaneity (lag of max xcorr
 vs the group's first channel at 1 kHz). Usage: b3w10_lvf_survey2.py <srcdir> <out.json>"""
 import sys, re, os, json
-sys.path.insert(0, '/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005/tools/b3w1/pylib')
+sys.path.insert(0, '.')
 from pathlib import Path
 import numpy as np, h5py, scipy.io as sio
 

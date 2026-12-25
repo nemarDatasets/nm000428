@@ -308,15 +308,6 @@ second 489 recording (489_030) and the Wave_clus clips (`acq-clip`) have no onse
 names and scripts (e.g. clock strings such as `TJ049_sz2_14:14:4` without a time origin for the clip), so they get no
 events.
 
-## Overlap with nm000571 (IEEG Portal micro cohort, NEMAR deposit)
-
-The `acq-clip` recordings of sub-428 and sub-439 contain the IEEG Portal datasets `09_14_limbic_seizure_428` and
-`09_14_limbic_seizure_439` (nm000571 sub-N428 and sub-N439). Checked on every sample (Oct 2026): in all 19 clips (9 of
-sub-428, 10 of sub-439; 30 channels), the portal recording starts 200.0 s into the clip and the remaining 73-142 s of the
-clip equal the portal samples with opposite sign (portal channel `ch<n>` = clip channel `CSC<n>`, except sub-428 run-3
-`CSC46` = portal `ch1`). The first 200 s of each clip are not in the portal recordings. Count the overlapping seconds once
-(an external review reported the same overlap).
-
 ## Licence and ethics status (2026-12-04)
 
 - Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).

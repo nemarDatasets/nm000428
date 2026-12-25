@@ -1,6 +1,14 @@
 # Spontaneous Low-Voltage Fast Onset Seizures In Human Mesial Temporal Lobe Epilepsy Are Caused By Specific Inhibitory/Excitatory Imbalance
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+The original source files are not part of this NEMAR copy; they remain in the Zenodo record.
+
+## Source
+
+Zenodo record https://zenodo.org/records/1245217, doi:10.5281/zenodo.1245217 (published 2017-07-29), licence CC-BY-4.0.
+
+## Ethics
+
+From the article (doi:10.1002/ana.25325), quoted without changes: "The study was independently approved by the institutional review boards of UCLA and TJU, and all patients provided informed consent before participating in this research."
 
 ## What this dataset is
 
@@ -224,7 +232,7 @@ dataset holds the raw microelectrode signals of the Zenodo release; the macroele
   - `sub-428_task-seizure_acq-clip_run-9`: WC_in:b428 (b), 1 ch, 30000 Hz, 5.7 min
 - Release clips identical (sample by sample, x 3000/32768) to a stretch of a long recording are not written again
   (18 files; listed in code/conversion_report.json, with the start sample in the long recording).
-- Not converted (10 files; each is kept unchanged in `sourcedata/zenodo-1245217/`): 489_000_LEC2.mat (unreadable MAT file as released (scipy: could not read bytes); md5 matches Zenodo); WC_in_10TJU-49.mat (no 'data' vector and no sampling rate (variables: [('WC_in_10', [1, 8930110], 'double')]; no Wave_clus output for this group)); WC_in_11TJU-49.mat (no 'data' vector and no sampling rate (variables: [('WC_in_11', [1, 4662019], 'double')]; no Wave_clus output for this group)); WC_in_19TJU-49.mat (no 'data' vector and no sampling rate (variables: [('WC_in_19', [1, 9190558], 'double')]; no Wave_clus output for this group)); WC_in_24TJU-49.mat (no 'data' vector and no sampling rate (variables: [('WC_in_24', [1, 9099402], 'double')]; no Wave_clus output for this group)); WC_in_26TJU-49.mat (no 'data' vector and no sampling rate (variables: [('WC_in_26', [1, 9099402], 'double')]; no Wave_clus output for this group)); WC_in1_newTJU-492.mat (no sampling rate (no sr in file, Wave_clus output: None)); WC_in3_newTJU-492.mat (no sampling rate (no sr in file, Wave_clus output: None)); WC_in4_newTJU-492.mat (no sampling rate (no sr in file, Wave_clus output: None)); WC_in5_newTJU-492.mat (no sampling rate (no sr in file, Wave_clus output: None)).
+- Not converted (10 files; they remain in the Zenodo record): 489_000_LEC2.mat (unreadable MAT file as released (scipy: could not read bytes); md5 matches Zenodo); WC_in_10TJU-49.mat (no 'data' vector and no sampling rate (variables: [('WC_in_10', [1, 8930110], 'double')]; no Wave_clus output for this group)); WC_in_11TJU-49.mat (no 'data' vector and no sampling rate (variables: [('WC_in_11', [1, 4662019], 'double')]; no Wave_clus output for this group)); WC_in_19TJU-49.mat (no 'data' vector and no sampling rate (variables: [('WC_in_19', [1, 9190558], 'double')]; no Wave_clus output for this group)); WC_in_24TJU-49.mat (no 'data' vector and no sampling rate (variables: [('WC_in_24', [1, 9099402], 'double')]; no Wave_clus output for this group)); WC_in_26TJU-49.mat (no 'data' vector and no sampling rate (variables: [('WC_in_26', [1, 9099402], 'double')]; no Wave_clus output for this group)); WC_in1_newTJU-492.mat (no sampling rate (no sr in file, Wave_clus output: None)); WC_in3_newTJU-492.mat (no sampling rate (no sr in file, Wave_clus output: None)); WC_in4_newTJU-492.mat (no sampling rate (no sr in file, Wave_clus output: None)); WC_in5_newTJU-492.mat (no sampling rate (no sr in file, Wave_clus output: None)).
   The `TJU-49` clips (5 files) and the `newTJU-492` clips (4 files) have no sampling rate in the release (no `sr`, and no
   readable Wave_clus output with `par.sr` for these groups), so no rate is assumed for them. The 489_000 peri-ictal
   recording is written without LEC2 because `489_000_LEC2.mat` cannot be read (its 489_2wave_in_LEC2 clip is written).
@@ -248,22 +256,10 @@ Age, gender, iEEG seizure onset zone, surgery, pathology and outcome are copied 
 
 Elahian, Bahareh, Lado, Nathan, Misra, Amrit, Moxon, Karen, Fried, Itzhak, Sharan, Ashwini, Yeasin, Mohammed, Staba, Richard, Bragin, Anatol, Avoli, Massimo, Sperling, Michael, Weiss, Shennan. "Microelectrode LFP during spontaneous low-voltage fast (LVF) onset seizures in human mesial temporal lobe epilepsy". https://zenodo.org/records/1245217. This deposit is a signal-identical BIDS conversion of that release.
 
-## Sourcedata (`sourcedata/zenodo-1245217/`)
-Every release file except: (a) the signal .mat files converted losslessly above, (b) the clips identical to a long
-recording, and (c) the two unit databases `db2.mat` (5.3 GB) and `DBfinal.mat` (4.7 GB). (c) are processed per-unit
-databases (spike rasters at 10 kHz, LVF times, SOZ codes, ripple detections, Gaussian-smoothed rates); they stay on
-Zenodo (doi:10.5281/zenodo.1245217). Omitted from this public deposit: `Read me.rtf`, `Read_me.rtf`, `.xlsx`, and `.png` files. Kept: the MATLAB analysis code (`.m`), the Wave_clus
-outputs (`*wave_out*`, `WC_out*`, `WC-out*`: spike times, waveforms and clustering parameters), phase-analysis results
-(`*_PA*.mat`), spectrogram files (`stft*`), unit statistics (soz/nsoz CSV, xlsx) and a figure. These are processed
-analysis outputs of the release, kept unchanged; they are not raw signals.
-
 ## Privacy
 The release holds patient numbers, channel labels and signals. MAT-file headers carry 2017-2018 export timestamps
 (analysis dates, not recording dates); a few release scripts mention clip clock times (e.g. `TJ049_sz2_14:14:4`) of the
-seizure, without dates. No names, birth dates, recording dates or hospital record numbers were found (string scan of
-every .mat in sourcedata: 62 flagged strings, all MAT export headers). The only e-mail
-addresses are in code comments: the first author's address in one analysis script and the authors of two bundled
-third-party MATLAB functions (brewermap.m, swtest.m); they are left as released.
+seizure, without dates. A string scan of the .mat files of the release found no names, birth dates, recording dates or hospital record numbers.
 
 ## Reading channels with units n/a in MNE-Python (added 17 Oct 2026)
 
@@ -324,11 +320,7 @@ clip equal the portal samples with opposite sign (portal channel `ch<n>` = clip 
 ## Licence and ethics status (2026-12-04)
 
 - Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: Institutional review boards of UCLA and Thomas Jefferson University; all patients gave informed consent (article).
-
-## Current-Revision Sourcedata Privacy Check (2026-12-04)
-
-The `.xlsx`, `.png`, and `.rtf` files previously under `sourcedata/zenodo-1245217/` have been omitted from this public deposit. All 636 retained files in `sourcedata/zenodo-1245217/` (`.mat` files, MATLAB `.m` scripts, and `.csv` tables) are inventoried by SHA-256 in `code/privacy_screen_sourcedata_20261204.tsv` with zero participant identifiers.
+- Ethics approvals recorded in dataset_description.json: "The study was independently approved by the institutional review boards of UCLA and TJU, and all patients provided informed consent before participating in this research."
 
 ## At a glance
 

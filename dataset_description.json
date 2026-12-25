@@ -25,7 +25,7 @@
     "NIH NS033221 (I. Fried)"
   ],
   "EthicsApprovals": [
-    "Institutional review boards of UCLA and Thomas Jefferson University; all patients gave informed consent (article)"
+    "The study was independently approved by the institutional review boards of UCLA and TJU, and all patients provided informed consent before participating in this research."
   ],
   "HowToAcknowledge": "Cite Elahian B, Lado NE, Mankin E, et al. Low-voltage fast seizures in humans begin with increased interneuron firing. Ann Neurol 2018;84:588-600, doi:10.1002/ana.25325; and the Zenodo dataset doi:10.5281/zenodo.1245217.",
   "ReferencesAndLinks": [
@@ -56,5 +56,5 @@
       "Description": "Lossless repackaging of the per-channel MATLAB vectors into BrainVision (integer counts with the stated resolution). Code in code/."
     }
   ],
-  "Version": "1.0.8"
+  "Version": "1.0.9"
 }

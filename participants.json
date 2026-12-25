@@ -1,7 +1,4 @@
 {
-  "source_id": {
-    "Description": "Patient identifier used in the release file names and in the article (UCLA patient number, or TJU patient TJ049)"
-  },
   "site": {
     "Description": "Recording centre (article): UCLA = University of California, Los Angeles; TJU = Thomas Jefferson University"
   },
@@ -27,5 +24,8 @@
   },
   "outcome": {
     "Description": "Postoperative outcome (Table 1)"
+  },
+  "participant_id": {
+    "Description": "BIDS subject label"
   }
 }

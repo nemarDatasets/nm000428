@@ -1,4 +1,4 @@
-# Spontaneous Low-Voltage Fast Onset Seizures In Human Mesial Temporal Lobe Epilepsy Are Caused By Specific Inhibitory/Excitatory Imbalance
+# Spontaneous Low-Voltage Fast Onset Seizures in Human Mesial Temporal Lobe Epilepsy Are Caused by Specific Inhibitory/Excitatory Imbalance
 
 The original source files are not part of this NEMAR copy; they remain in the Zenodo record.
 
@@ -12,13 +12,13 @@ From the article (doi:10.1002/ana.25325), quoted without changes: "The study was
 
 ## What this dataset is
 
-BIDS (raw) iEEG dataset: Spontaneous Low-Voltage Fast Onset Seizures In Human Mesial Temporal Lobe Epilepsy Are Caused By Specific Inhibitory/Excitatory Imbalance (microelectrode LFP during spontaneous LVF-onset seizures). This deposit contains 8 participant(s); 184 iEEG recording(s); task(s): seizure. Source record: https://zenodo.org/records/1245217.
+BIDS (raw) iEEG dataset: Spontaneous Low-Voltage Fast Onset Seizures in Human Mesial Temporal Lobe Epilepsy Are Caused by Specific Inhibitory/Excitatory Imbalance (microelectrode LFP during spontaneous LVF-onset seizures). This deposit contains 8 participant(s); 184 iEEG recording(s); task(s): seizure. Source record: https://zenodo.org/records/1245217.
 Local field potentials recorded from microelectrodes (Behnke-Fried combined macro-/micro-depth electrodes) in patients
 with medically refractory temporal lobe epilepsy during spontaneous seizures with low-voltage fast (LVF) onset, at the
 University of California, Los Angeles (UCLA) and Thomas Jefferson University (TJU). Data of Elahian et al. (2018),
 "Low-voltage fast seizures in humans begin with increased interneuron firing", Ann Neurol 84:588-600
-(doi:10.1002/ana.25325), released on Zenodo as "Spontaneous Low-Voltage Fast Onset Seizures In Human Mesial Temporal
-Lobe Epilepsy Are Caused By Specific Inhibitory/Excitatory Imbalance" (doi:10.5281/zenodo.1245217, CC-BY-4.0).
+(doi:10.1002/ana.25325), released on Zenodo as "Spontaneous Low-Voltage Fast Onset Seizures in Human Mesial Temporal
+Lobe Epilepsy Are Caused by Specific Inhibitory/Excitatory Imbalance" (doi:10.5281/zenodo.1245217, CC-BY-4.0).
 
 Article (methods): 200 microelectrodes in 9 patients (7 UCLA, 2 TJU), 13 spontaneous seizures. Wide-bandwidth
 (0.001-8 kHz) iEEG and LFPs from macro- and microelectrode contacts, 40k samples/s, gain x10,000, Atlas system
@@ -254,7 +254,7 @@ Age, gender, iEEG seizure onset zone, surgery, pathology and outcome are copied 
 
 ## Citation and contact
 
-Elahian, Bahareh, Lado, Nathan, Misra, Amrit, Moxon, Karen, Fried, Itzhak, Sharan, Ashwini, Yeasin, Mohammed, Staba, Richard, Bragin, Anatol, Avoli, Massimo, Sperling, Michael, Weiss, Shennan. "Microelectrode LFP during spontaneous low-voltage fast (LVF) onset seizures in human mesial temporal lobe epilepsy". https://zenodo.org/records/1245217. This deposit is a signal-identical BIDS conversion of that release.
+Elahian, Bahareh, Lado, Nathan, Misra, Amrit, Moxon, Karen, Fried, Itzhak, Sharan, Ashwini, Yeasin, Mohammed, Staba, Richard, Bragin, Anatol, Avoli, Massimo, Sperling, Michael, Weiss, Shennan. "Spontaneous Low-Voltage Fast Onset Seizures in Human Mesial Temporal Lobe Epilepsy Are Caused by Specific Inhibitory/Excitatory Imbalance". https://zenodo.org/records/1245217. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Privacy
 The release holds patient numbers, channel labels and signals. MAT-file headers carry 2017-2018 export timestamps
@@ -308,6 +308,13 @@ second 489 recording (489_030) and the Wave_clus clips (`acq-clip`) have no onse
 names and scripts (e.g. clock strings such as `TJ049_sz2_14:14:4` without a time origin for the clip), so they get no
 events.
 
+## Overlap with recordings on the IEEG Portal
+
+The article states that some of the raw ictal recordings are also on the IEEG Portal (www.ieeg.org). The `acq-clip`
+recordings of sub-428 and sub-439 (19 recordings, 30 channels) partly hold the same signal as the portal recordings of
+those patients: from 200.0 s into each clip, the remaining 73-142 s equal the portal samples with opposite sign (compared
+sample by sample in October 2026). Count those seconds once if you use both sources.
+
 ## Licence and ethics status (2026-12-04)
 
 - Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
@@ -319,4 +326,4 @@ events.
 
 ## Conversion
 
-Converted to BIDS iEEG (`DatasetType`: `raw`) using b3w10_convert_lvf.py without altering the underlying signal values. Sidecar sampling frequency: 30000.0 Hz.
+Converted to BIDS iEEG (`DatasetType`: `raw`) using b3w10_convert_lvf.py without altering the underlying signal values. Sidecar sampling frequencies: 30000 Hz (68 recordings), 32556 Hz (23 recordings) and 40000 Hz (93 recordings).

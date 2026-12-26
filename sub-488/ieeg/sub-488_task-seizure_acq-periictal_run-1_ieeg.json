@@ -2,8 +2,8 @@
   "TaskName": "seizure",
   "TaskDescription": "Spontaneous low-voltage fast (LVF) onset seizure recorded during intracranial monitoring for epilepsy surgery evaluation; peri-ictal recording.",
   "Instructions": "n/a",
-  "InstitutionName": "University of California, Los Angeles (UCLA) or Thomas Jefferson University (TJU); see README",
-  "Manufacturer": "Neuralynx (UCLA: Atlas system, 40 kS/s per the article); see README",
+  "InstitutionName": "University of California, Los Angeles",
+  "Manufacturer": "n/a",
   "PowerLineFrequency": 60,
   "SoftwareFilters": "n/a",
   "HardwareFilters": {
@@ -11,11 +11,11 @@
       "Description": "wide bandwidth 0.001-8 kHz (Atlas) or 0.001-6 kHz (Cheetah / NeuroPort) per the article; per-recording settings not released"
     }
   },
-  "iEEGReference": "n/a (not stated in the release or the article)",
+  "iEEGReference": "n/a",
   "iEEGPlacementScheme": "Behnke-Fried combined macro-/micro-depth electrodes in mesial temporal structures (article); microelectrode (microwire) LFP channels only",
   "iEEGElectrodeGroups": "Channel label prefix = depth electrode (e.g. LA, LAH, LEC); trailing number = microwire on that electrode",
   "ElectricalStimulation": false,
-  "RecordingDescription": "Long peri-ictal microelectrode LFP recording 488_010 (release file prefix) containing a spontaneous LVF-onset seizure (article: 45-60 min peri-ictal recordings of patients 487, 488, 489).",
+  "RecordingDescription": "Long peri-ictal microelectrode LFP recording.",
   "SamplingFrequency": 40000.0,
   "RecordingDuration": 3599.076225,
   "RecordingType": "continuous",

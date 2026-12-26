@@ -1,5 +1,5 @@
 {
-  "Name": "Spontaneous Low-Voltage Fast Onset Seizures in Human Mesial Temporal Lobe Epilepsy Are Caused by Specific Inhibitory/Excitatory Imbalance",
+  "Name": "Spontaneous Low-Voltage Fast Onset Seizures In Human Mesial Temporal Lobe Epilepsy Are Caused By Specific Inhibitory/Excitatory Imbalance",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -47,14 +47,14 @@
     {
       "DOI": "10.5281/zenodo.1245217",
       "URL": "https://zenodo.org/records/1245217",
-      "Version": "Zenodo record 1245217 (published 2017-07-29)"
+      "Version": "1245217"
     }
   ],
   "GeneratedBy": [
     {
       "Name": "b3w10_convert_lvf.py",
-      "Description": "Lossless repackaging of the per-channel MATLAB vectors into BrainVision (integer counts with the stated resolution). Code in code/."
+      "Description": "Repackaged per-channel MATLAB vectors as multiplexed BrainVision samples. The README documents calibration and channel grouping."
     }
   ],
-  "Version": "1.0.10"
+  "Version": "1.0.11"
 }

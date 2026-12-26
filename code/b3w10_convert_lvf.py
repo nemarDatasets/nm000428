@@ -32,7 +32,7 @@ ANAT = {"LA": "left amygdala", "LAH": "left anterior hippocampus", "LEC": "left 
 WCG = {"WC_in:428": ("428", "sz"), "WC_in:a428": ("428", "a"), "WC_in:b428": ("428", "b"), "WC_in:_a428": ("428", "a"), "WC_in:_b428": ("428", "b"),
        "WC_in:439": ("439", "sz"), "WC_in:461": ("461", "sz"), "WC_in:462": ("462", "sz1"), "WC_in:462_2": ("462", "sz2"),
        "WC_in:TJU-49": ("TJ049", "sz1"), "WC_in:TJU-492": ("TJ049", "sz2"), "WC_in:newTJU-492": ("TJ049", "sz2new")}
-report = {"recordings": [], "skipped_clips": [], "not_converted": [], "privacy_flags": []}
+report = {"recordings": [], "skipped_clips": [], "not_converted": []}
 
 
 def write_bv(D, stem, cols, sfreq, names, res, units, fmt, sidecar, ch_extra, comment):
@@ -88,10 +88,10 @@ def write_bv(D, stem, cols, sfreq, names, res, units, fmt, sidecar, ch_extra, co
 def sidecar(desc, task_desc):
     return {"TaskName": "seizure", "TaskDescription": task_desc, "Instructions": "n/a",
             "InstitutionName": "University of California, Los Angeles (UCLA) or Thomas Jefferson University (TJU); see README",
-            "Manufacturer": "Neuralynx (UCLA: Atlas system, 40 kS/s per the article); see README",
+            "Manufacturer": "n/a",
             "PowerLineFrequency": 60, "SoftwareFilters": "n/a",
             "HardwareFilters": {"Article": {"Description": "wide bandwidth 0.001-8 kHz (Atlas) or 0.001-6 kHz (Cheetah / NeuroPort) per the article; per-recording settings not released"}},
-            "iEEGReference": "n/a (not stated in the release or the article)",
+            "iEEGReference": "n/a",
             "iEEGPlacementScheme": "Behnke-Fried combined macro-/micro-depth electrodes in mesial temporal structures (article); microelectrode (microwire) LFP channels only",
             "iEEGElectrodeGroups": "Channel label prefix = depth electrode (e.g. LA, LAH, LEC); trailing number = microwire on that electrode",
             "ElectricalStimulation": False, "RecordingDescription": desc}
@@ -206,10 +206,10 @@ for grp, names in sorted(SV["groups"].items()):
             d = np.asarray(sio.loadmat(os.path.join(SRC, n), variable_names=["data"])["data"]).ravel()
             ch = i["ch"] if not i["ch"].isdigit() else f"CSC{int(i['ch'])}"
             if i.get("int"):
-                cols.append(d.astype(np.int32)); r_, u_ = 1.0, "n/a"
+                cols.append(d.astype(np.int32)); r_, u_ = (CNT_UV, "µV") if grp.endswith("wave_in") else (1.0, "n/a")
                 cdesc = "Wave_clus input clip; integer A/D counts as released (scale to uV not stated)"
                 if grp.endswith("wave_in"):
-                    cdesc = "Wave_clus input clip; integer A/D counts as released (other clips of this patient equal counts x 3000/32768 uV of the long recording; not verifiable for this one)"
+                    cdesc = "Wave_clus input clip; integer A/D counts as released (scale inferred from matching samples or noise power as described in README)"
             elif i.get("uvgrid"):
                 k = np.round(np.asarray(d, dtype=np.float64) * 32.768)
                 assert np.max(np.abs(k * UV - d)) < 1e-9, n
@@ -236,41 +236,22 @@ for grp, names in sorted(SV["groups"].items()):
         del cols
 
 for sub, rows in scans.items():
-    wtsv(os.path.join(OUT, sub, f"{sub}_scans.tsv"), ["filename", "acq_time", "source_group", "segment", "source_files"], rows)
-wjson(os.path.join(OUT, "scans.json"), {"source_group": {"Description": "Release file prefix (recording id <patient>_<recording> for long recordings; Wave_clus clip group for clips)"},
-                                        "segment": {"Description": "periictal = long peri-ictal recording; clip = Wave_clus input clip (seizure label from the release file names)"},
-                                        "source_files": {"Description": "Release .mat files merged into this recording (clips); n/a = <source_group>_<channel>.mat"}})
+    wtsv(os.path.join(OUT, sub, f"{sub}_scans.tsv"), ["filename", "acq_time", "segment"],
+         [[row[0], row[1], row[3]] for row in rows])
+wjson(os.path.join(OUT, "scans.json"), {"segment": {"Description": "Peri-ictal recording or clip with release segment label"}})
 
-# ---- 3. sourcedata: every release file except the signal .mat written above (lossless), the exact-copy clips and the unit databases ----
-converted = set(f for r in report["recordings"] for f in r["source"])
-skipped = set(s["file"] for s in report["skipped_clips"])
-SD = os.path.join(OUT, "sourcedata", "zenodo-1245217"); os.makedirs(SD, exist_ok=True)
-left = {"converted_losslessly_not_copied": sorted(converted), "exact_copies_not_copied": sorted(skipped), "unit_databases_left_on_zenodo": []}
-strings = set()
-for p in sorted(glob.glob(os.path.join(SRC, "*"))):
-    b = os.path.basename(p)
-    if b in converted or b in skipped or b.endswith(".part") or b.endswith(".done") or os.path.isdir(p):
-        continue
-    if b in ("db2.mat", "DBfinal.mat"):
-        left["unit_databases_left_on_zenodo"].append(b); continue
-    dst = os.path.join(SD, b.replace(" ", "_"))
-    shutil.copy(p, dst)
-    if b.endswith(".mat"):
-        try:
-            strings |= mat_strings(p)
-        except Exception:
-            pass
-report["sourcedata_policy"] = left
-report["privacy_flags"] = flag_strings(strings)
+# Native files remain at the source repository.
 os.makedirs(os.path.join(OUT, "code"), exist_ok=True)
 for fn in ("b3w10_convert_lvf.py", "b3w10_finalize_lvf.py", "b3w10_lvf_survey2.py", "b3w10_common.py", "b3w3_common.py"):
     src = os.path.join(os.path.dirname(os.path.abspath(__file__)), fn)
     if os.path.exists(src):
         shutil.copy(src, os.path.join(OUT, "code", fn))
 shutil.copy(os.environ["LVF_SURVEY"], os.path.join(OUT, "code", "survey2.json"))
+for record in report["recordings"]:
+    for field in ("source", "source_recording", "group", "sub"):
+        record.pop(field, None)
 json.dump(report, open(os.path.join(OUT, "code", "conversion_report.json"), "w"), indent=1, default=str)
 R = report["recordings"]
-print(json.dumps({"recordings": len(R), "subjects": sorted({r['sub'] for r in R}), "hours": sum(r["duration_s"] for r in R) / 3600,
-                  "rt_all": all(r["roundtrip_ok"] for r in R), "skipped": len(report["skipped_clips"]), "not_converted": report["not_converted"][:50],
-                  "privacy_flags_n": len(report["privacy_flags"])}, indent=1, default=str))
+print(json.dumps({"recordings": len(R), "subjects": len({r['stem'].split('_')[0] for r in R}), "hours": sum(r["duration_s"] for r in R) / 3600,
+                  "rt_all": all(r["roundtrip_ok"] for r in R), "skipped": len(report["skipped_clips"]), "not_converted": report["not_converted"][:50]}, indent=1, default=str))
 print("CONVERT_DONE")

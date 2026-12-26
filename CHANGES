@@ -1,3 +1,8 @@
+1.0.11	2026-12-26
+  - Restored the title quoted in review and documented the scope of Zenodo 10.5281/zenodo.1245217, including omitted native files.
+  - Clarified calibration, recording sites, hardware uncertainty and the undocumented reference.
+  - Removed redundant source labels from scan tables and updated the conversion scripts to omit native copies and participant mappings.
+
 1.0.10	2026-12-26
   - README: corrected the sampling frequencies (30000, 32556 and 40000 Hz) and the title in the citation.
   - README: restored the note on signal shared with the IEEG Portal.
@@ -8,19 +13,19 @@
   - EthicsApprovals is now a verbatim quote from doi:10.1002/ana.25325.
   - participants.tsv: removed the source_id column.
 
-1.0.8 2026-12-15
+1.0.8	2026-12-15
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Bumped version and updated CHANGES date to 2026-12-15.
 
-1.0.7 2026-12-13
+1.0.7	2026-12-13
   - Update metadata date.
 
-1.0.6 2026-12-04
+1.0.6	2026-12-04
   - Restored exact Zenodo 1245217 title in dataset_description.json Name, README H1/overview, and .nemar/metadata.json title.
   - Updated README and code/privacy_screen_sourcedata_20261204.tsv after omitting 2 .rtf files from sourcedata/zenodo-1245217/ (636 files retained).
   - Version in dataset_description.json set to 1.0.6 (was 1.0.5).
 
-1.0.5 2026-12-04
+1.0.5	2026-12-04
   - aligned dataset Name with source metadata title.
   - updated root README wording for public deposit.
   - removed 6 auxiliary document/image/debris file(s).
@@ -30,14 +35,14 @@
   - repaired Conversion section pointer in README.
   - Version in dataset_description.json set to 1.0.5 (was 1.0.4).
 
-1.0.4 2026-12-02
+1.0.4	2026-12-02
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: README citation section.
   - Enrichment: README licence/ethics status.
   - Enrichment: README at-a-glance.
   - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
 
-1.0.3 2026-11-25
+1.0.3	2026-11-25
   - Replaced citation-slug dataset_description.json Name with concise human-readable title 'Microelectrode LFP during spontaneous low-voltage fast (LVF) onset seizures in human mesial temporal lobe epilepsy'; kept DatasetDOI, SourceDatasets, and ReferencesAndLinks unchanged.
   - Synchronized .nemar/metadata.json title and bumped dataset Version/CHANGES for BIDS validation.
 
@@ -45,11 +50,11 @@ Unreleased (Oct 2026)
   - events.tsv (4 peri-ictal runs) + task-seizure_events.json: LVF windows per unit from db2.mat T_LVF (code/s1_lvf_events.py).
   - README: section 'LVF onset events of the peri-ictal recordings' and an overlap note.
 
-1.0.2 2026-10-19
+1.0.2	2026-10-19
   - Units: the 19 sub-488 clip recordings declared µV with header resolution 3000/32768 µV/count (inferred from the noise floor of the same channels in the patient's long µV recording, not stated in the release); the clips of 428/439/461/462 stay n/a (README explains why); data unchanged (fix-20261019).
 
-1.0.1 2026-10-18
+1.0.1	2026-10-18
   - Units: SEEG channels of 48 recordings declared µV in channels.tsv and the .vhdr headers (resolution 0.091552734375 µV/count) (were n/a); data unchanged (fix-20261018).
 
-1.0.0 2026-10-08
+1.0.0	2026-10-08
   - BIDS conversion of Zenodo doi:10.5281/zenodo.1245217 for NEMAR.

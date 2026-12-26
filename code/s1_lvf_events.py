@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-"""LVF onset events for the peri-ictal recordings of nm000428 (Zenodo 1245217, Elahian et al. 2018).
+"""LVF onset events for the peri-ictal recordings in this dataset (Zenodo 1245217, Elahian et al. 2018).
 
-Source of the times: the release's unit database db2.mat (5.3 GB, not redistributed in nm000428; on Zenodo,
+Source of the times: the release's unit database db2.mat (5.3 GB, not redistributed here; on Zenodo,
 doi:10.5281/zenodo.1245217), structure `db`, field `T_LVF` = [LVF start, LVF end] in seconds from the first sample of
 the long recording (release script addLVFDB2.m: "T_raw : start and end of LVF [s]"). Which db rows belong to which long
 recording is taken from the release scripts clipProcess_<recording>.m, which load that recording and cut
 `data(1, Fs*lvf(1):Fs*lvf(2))` with `lvf = db.T_LVF(1,cc)` for `cc` in `loc`:
   clipProcess_487_038.m loc = 114:125, clipProcess_487_044.m loc = 126:147,
   clipProcess_488_010.m loc = 148:167, clipProcess_489_000.m loc = 168:193 (MATLAB 1-based rows).
-The nm000428 peri-ictal runs hold each long recording from its first sample (b3w10_convert_lvf.py), so onset = T_LVF(1).
+The peri-ictal runs hold each long recording from its first sample (b3w10_convert_lvf.py), so onset = T_LVF(1).
 One row per db unit (sorted unit): the LVF window the authors marked for that unit. 489_030 has no such script: no events.
 Usage: s1_lvf_events.py <db2.mat> <bids_root>   (writes sub-<p>/ieeg/<stem>_events.tsv and task-seizure_events.json)
 """

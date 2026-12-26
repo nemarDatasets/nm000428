@@ -1,43 +1,43 @@
-filename	acq_time	source_group	segment	source_files
-ieeg/sub-489_task-seizure_acq-periictal_run-1_ieeg.vhdr	n/a	489_000	periictal (long recording)	n/a
-ieeg/sub-489_task-seizure_acq-periictal_run-2_ieeg.vhdr	n/a	489_030	periictal (long recording)	n/a
-ieeg/sub-489_task-seizure_acq-clip_run-1_ieeg.vhdr	n/a	489_2wave_in	clip (wclip2)	489_2wave_in_LEC2.mat
-ieeg/sub-489_task-seizure_acq-clip_run-2_ieeg.vhdr	n/a	489_2wave_in	clip (wclip2)	489_2wave_in_LEC4.mat
-ieeg/sub-489_task-seizure_acq-clip_run-3_ieeg.vhdr	n/a	489_2wave_in	clip (wclip2)	489_2wave_in_LEC5.mat
-ieeg/sub-489_task-seizure_acq-clip_run-4_ieeg.vhdr	n/a	489_2wave_in	clip (wclip2)	489_2wave_in_LSTG1.mat
-ieeg/sub-489_task-seizure_acq-clip_run-5_ieeg.vhdr	n/a	489_2wave_in	clip (wclip2)	489_2wave_in_LSTG2.mat
-ieeg/sub-489_task-seizure_acq-clip_run-6_ieeg.vhdr	n/a	489_2wave_in	clip (wclip2)	489_2wave_in_LSTG3.mat
-ieeg/sub-489_task-seizure_acq-clip_run-7_ieeg.vhdr	n/a	489_2wave_in	clip (wclip2)	489_2wave_in_LSTG5.mat
-ieeg/sub-489_task-seizure_acq-clip_run-8_ieeg.vhdr	n/a	489_2wave_in	clip (wclip2)	489_2wave_in_LSTG6.mat
-ieeg/sub-489_task-seizure_acq-clip_run-9_ieeg.vhdr	n/a	489_2wave_in	clip (wclip2)	489_2wave_in_LSTG7.mat
-ieeg/sub-489_task-seizure_acq-clip_run-10_ieeg.vhdr	n/a	489_2wave_in	clip (wclip2)	489_2wave_in_LSTG8.mat
-ieeg/sub-489_task-seizure_acq-clip_run-11_ieeg.vhdr	n/a	489_2wave_in	clip (wclip2)	489_2wave_in_RAH2.mat
-ieeg/sub-489_task-seizure_acq-clip_run-12_ieeg.vhdr	n/a	489_2wave_in	clip (wclip2)	489_2wave_in_RAH3.mat
-ieeg/sub-489_task-seizure_acq-clip_run-13_ieeg.vhdr	n/a	489_2wave_in	clip (wclip2)	489_2wave_in_RAH4.mat
-ieeg/sub-489_task-seizure_acq-clip_run-14_ieeg.vhdr	n/a	489_2wave_in	clip (wclip2)	489_2wave_in_RAH6.mat
-ieeg/sub-489_task-seizure_acq-clip_run-15_ieeg.vhdr	n/a	489wave_in	clip (wclip1)	489wave_in_LA5.mat
-ieeg/sub-489_task-seizure_acq-clip_run-16_ieeg.vhdr	n/a	489wave_in	clip (wclip1)	489wave_in_LA6.mat
-ieeg/sub-489_task-seizure_acq-clip_run-17_ieeg.vhdr	n/a	489wave_in	clip (wclip1)	489wave_in_LA8.mat
-ieeg/sub-489_task-seizure_acq-clip_run-18_ieeg.vhdr	n/a	489wave_in	clip (wclip1)	489wave_in_LEC1.mat
-ieeg/sub-489_task-seizure_acq-clip_run-19_ieeg.vhdr	n/a	489wave_in	clip (wclip1)	489wave_in_LEC2.mat
-ieeg/sub-489_task-seizure_acq-clip_run-20_ieeg.vhdr	n/a	489wave_in	clip (wclip1)	489wave_in_LEC3.mat
-ieeg/sub-489_task-seizure_acq-clip_run-21_ieeg.vhdr	n/a	489wave_in	clip (wclip1)	489wave_in_LEC4.mat
-ieeg/sub-489_task-seizure_acq-clip_run-22_ieeg.vhdr	n/a	489wave_in	clip (wclip1)	489wave_in_LEC6.mat
-ieeg/sub-489_task-seizure_acq-clip_run-23_ieeg.vhdr	n/a	489wave_in	clip (wclip1)	489wave_in_LEC7.mat
-ieeg/sub-489_task-seizure_acq-clip_run-24_ieeg.vhdr	n/a	489wave_in	clip (wclip1)	489wave_in_LEC8.mat
-ieeg/sub-489_task-seizure_acq-clip_run-25_ieeg.vhdr	n/a	489wave_in	clip (wclip1)	489wave_in_LMH2.mat
-ieeg/sub-489_task-seizure_acq-clip_run-26_ieeg.vhdr	n/a	489wave_in	clip (wclip1)	489wave_in_LMH3.mat
-ieeg/sub-489_task-seizure_acq-clip_run-27_ieeg.vhdr	n/a	489wave_in	clip (wclip1)	489wave_in_LMH4.mat
-ieeg/sub-489_task-seizure_acq-clip_run-28_ieeg.vhdr	n/a	489wave_in	clip (wclip1)	489wave_in_LMH7.mat
-ieeg/sub-489_task-seizure_acq-clip_run-29_ieeg.vhdr	n/a	489wave_in	clip (wclip1)	489wave_in_LMH8.mat
-ieeg/sub-489_task-seizure_acq-clip_run-30_ieeg.vhdr	n/a	489wave_in	clip (wclip1)	489wave_in_LPGH4.mat
-ieeg/sub-489_task-seizure_acq-clip_run-31_ieeg.vhdr	n/a	489wave_in	clip (wclip1)	489wave_in_RAH1.mat
-ieeg/sub-489_task-seizure_acq-clip_run-32_ieeg.vhdr	n/a	489wave_in	clip (wclip1)	489wave_in_RAH2.mat
-ieeg/sub-489_task-seizure_acq-clip_run-33_ieeg.vhdr	n/a	489wave_in	clip (wclip1)	489wave_in_RAH4.mat
-ieeg/sub-489_task-seizure_acq-clip_run-34_ieeg.vhdr	n/a	489wave_in	clip (wclip1)	489wave_in_RAH5.mat
-ieeg/sub-489_task-seizure_acq-clip_run-35_ieeg.vhdr	n/a	489wave_in	clip (wclip1)	489wave_in_RAH6.mat
-ieeg/sub-489_task-seizure_acq-clip_run-36_ieeg.vhdr	n/a	489wave_in	clip (wclip1)	489wave_in_RAH7.mat
-ieeg/sub-489_task-seizure_acq-clip_run-37_ieeg.vhdr	n/a	489wave_in	clip (wclip1)	489wave_in_RAH8.mat
-ieeg/sub-489_task-seizure_acq-clip_run-38_ieeg.vhdr	n/a	489wave_in	clip (wclip1)	489wave_in_LA4.mat
-ieeg/sub-489_task-seizure_acq-clip_run-39_ieeg.vhdr	n/a	489wave_in	clip (wclip1)	489wave_in_LA3.mat
-ieeg/sub-489_task-seizure_acq-clip_run-40_ieeg.vhdr	n/a	489wave_in	clip (wclip1)	489wave_in_LA1.mat;489wave_in_LA2.mat
+filename	acq_time	segment
+ieeg/sub-489_task-seizure_acq-periictal_run-1_ieeg.vhdr	n/a	periictal (long recording)
+ieeg/sub-489_task-seizure_acq-periictal_run-2_ieeg.vhdr	n/a	periictal (long recording)
+ieeg/sub-489_task-seizure_acq-clip_run-1_ieeg.vhdr	n/a	clip (wclip2)
+ieeg/sub-489_task-seizure_acq-clip_run-2_ieeg.vhdr	n/a	clip (wclip2)
+ieeg/sub-489_task-seizure_acq-clip_run-3_ieeg.vhdr	n/a	clip (wclip2)
+ieeg/sub-489_task-seizure_acq-clip_run-4_ieeg.vhdr	n/a	clip (wclip2)
+ieeg/sub-489_task-seizure_acq-clip_run-5_ieeg.vhdr	n/a	clip (wclip2)
+ieeg/sub-489_task-seizure_acq-clip_run-6_ieeg.vhdr	n/a	clip (wclip2)
+ieeg/sub-489_task-seizure_acq-clip_run-7_ieeg.vhdr	n/a	clip (wclip2)
+ieeg/sub-489_task-seizure_acq-clip_run-8_ieeg.vhdr	n/a	clip (wclip2)
+ieeg/sub-489_task-seizure_acq-clip_run-9_ieeg.vhdr	n/a	clip (wclip2)
+ieeg/sub-489_task-seizure_acq-clip_run-10_ieeg.vhdr	n/a	clip (wclip2)
+ieeg/sub-489_task-seizure_acq-clip_run-11_ieeg.vhdr	n/a	clip (wclip2)
+ieeg/sub-489_task-seizure_acq-clip_run-12_ieeg.vhdr	n/a	clip (wclip2)
+ieeg/sub-489_task-seizure_acq-clip_run-13_ieeg.vhdr	n/a	clip (wclip2)
+ieeg/sub-489_task-seizure_acq-clip_run-14_ieeg.vhdr	n/a	clip (wclip2)
+ieeg/sub-489_task-seizure_acq-clip_run-15_ieeg.vhdr	n/a	clip (wclip1)
+ieeg/sub-489_task-seizure_acq-clip_run-16_ieeg.vhdr	n/a	clip (wclip1)
+ieeg/sub-489_task-seizure_acq-clip_run-17_ieeg.vhdr	n/a	clip (wclip1)
+ieeg/sub-489_task-seizure_acq-clip_run-18_ieeg.vhdr	n/a	clip (wclip1)
+ieeg/sub-489_task-seizure_acq-clip_run-19_ieeg.vhdr	n/a	clip (wclip1)
+ieeg/sub-489_task-seizure_acq-clip_run-20_ieeg.vhdr	n/a	clip (wclip1)
+ieeg/sub-489_task-seizure_acq-clip_run-21_ieeg.vhdr	n/a	clip (wclip1)
+ieeg/sub-489_task-seizure_acq-clip_run-22_ieeg.vhdr	n/a	clip (wclip1)
+ieeg/sub-489_task-seizure_acq-clip_run-23_ieeg.vhdr	n/a	clip (wclip1)
+ieeg/sub-489_task-seizure_acq-clip_run-24_ieeg.vhdr	n/a	clip (wclip1)
+ieeg/sub-489_task-seizure_acq-clip_run-25_ieeg.vhdr	n/a	clip (wclip1)
+ieeg/sub-489_task-seizure_acq-clip_run-26_ieeg.vhdr	n/a	clip (wclip1)
+ieeg/sub-489_task-seizure_acq-clip_run-27_ieeg.vhdr	n/a	clip (wclip1)
+ieeg/sub-489_task-seizure_acq-clip_run-28_ieeg.vhdr	n/a	clip (wclip1)
+ieeg/sub-489_task-seizure_acq-clip_run-29_ieeg.vhdr	n/a	clip (wclip1)
+ieeg/sub-489_task-seizure_acq-clip_run-30_ieeg.vhdr	n/a	clip (wclip1)
+ieeg/sub-489_task-seizure_acq-clip_run-31_ieeg.vhdr	n/a	clip (wclip1)
+ieeg/sub-489_task-seizure_acq-clip_run-32_ieeg.vhdr	n/a	clip (wclip1)
+ieeg/sub-489_task-seizure_acq-clip_run-33_ieeg.vhdr	n/a	clip (wclip1)
+ieeg/sub-489_task-seizure_acq-clip_run-34_ieeg.vhdr	n/a	clip (wclip1)
+ieeg/sub-489_task-seizure_acq-clip_run-35_ieeg.vhdr	n/a	clip (wclip1)
+ieeg/sub-489_task-seizure_acq-clip_run-36_ieeg.vhdr	n/a	clip (wclip1)
+ieeg/sub-489_task-seizure_acq-clip_run-37_ieeg.vhdr	n/a	clip (wclip1)
+ieeg/sub-489_task-seizure_acq-clip_run-38_ieeg.vhdr	n/a	clip (wclip1)
+ieeg/sub-489_task-seizure_acq-clip_run-39_ieeg.vhdr	n/a	clip (wclip1)
+ieeg/sub-489_task-seizure_acq-clip_run-40_ieeg.vhdr	n/a	clip (wclip1)

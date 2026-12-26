@@ -1,11 +1,5 @@
 {
-  "source_group": {
-    "Description": "Release file prefix (recording id <patient>_<recording> for long recordings; Wave_clus clip group for clips)"
-  },
   "segment": {
     "Description": "periictal = long peri-ictal recording; clip = Wave_clus input clip (seizure label from the release file names)"
-  },
-  "source_files": {
-    "Description": "Release .mat files merged into this recording (clips); n/a = <source_group>_<channel>.mat"
   }
 }

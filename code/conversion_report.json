@@ -6,10 +6,8 @@
    "n_channels": 14,
    "duration_s": 3599.6693,
    "roundtrip_ok": true,
-   "sub": "sub-487",
    "stem": "sub-487_task-seizure_acq-periictal_run-1",
    "kind": "periictal",
-   "source_recording": "487_038",
    "channels": [
     "LA1",
     "LA2",
@@ -25,22 +23,6 @@
     "LAH4",
     "LAH5",
     "LAH6"
-   ],
-   "source": [
-    "487_038_LA1.mat",
-    "487_038_LA2.mat",
-    "487_038_LA3.mat",
-    "487_038_LA4.mat",
-    "487_038_LA5.mat",
-    "487_038_LA6.mat",
-    "487_038_LA7.mat",
-    "487_038_LA8.mat",
-    "487_038_LAH1.mat",
-    "487_038_LAH2.mat",
-    "487_038_LAH3.mat",
-    "487_038_LAH4.mat",
-    "487_038_LAH5.mat",
-    "487_038_LAH6.mat"
    ]
   },
   {
@@ -49,10 +31,8 @@
    "n_channels": 23,
    "duration_s": 1420.436225,
    "roundtrip_ok": true,
-   "sub": "sub-487",
    "stem": "sub-487_task-seizure_acq-periictal_run-2",
    "kind": "periictal",
-   "source_recording": "487_044",
    "channels": [
     "LA1",
     "LA2",
@@ -77,31 +57,6 @@
     "LEC6",
     "LEC7",
     "LEC8"
-   ],
-   "source": [
-    "487_044_LA1.mat",
-    "487_044_LA2.mat",
-    "487_044_LA3.mat",
-    "487_044_LA4.mat",
-    "487_044_LA5.mat",
-    "487_044_LA6.mat",
-    "487_044_LA7.mat",
-    "487_044_LA8.mat",
-    "487_044_LAH1.mat",
-    "487_044_LAH2.mat",
-    "487_044_LAH3.mat",
-    "487_044_LAH4.mat",
-    "487_044_LAH5.mat",
-    "487_044_LAH7.mat",
-    "487_044_LAH8.mat",
-    "487_044_LEC1.mat",
-    "487_044_LEC2.mat",
-    "487_044_LEC3.mat",
-    "487_044_LEC4.mat",
-    "487_044_LEC5.mat",
-    "487_044_LEC6.mat",
-    "487_044_LEC7.mat",
-    "487_044_LEC8.mat"
    ]
   },
   {
@@ -110,10 +65,8 @@
    "n_channels": 10,
    "duration_s": 3599.076225,
    "roundtrip_ok": true,
-   "sub": "sub-488",
    "stem": "sub-488_task-seizure_acq-periictal_run-1",
    "kind": "periictal",
-   "source_recording": "488_010",
    "channels": [
     "RA1",
     "RA2",
@@ -125,18 +78,6 @@
     "REC6",
     "REC7",
     "REC8"
-   ],
-   "source": [
-    "488_010_RA1.mat",
-    "488_010_RA2.mat",
-    "488_010_RA4.mat",
-    "488_010_REC1.mat",
-    "488_010_REC2.mat",
-    "488_010_REC3.mat",
-    "488_010_REC5.mat",
-    "488_010_REC6.mat",
-    "488_010_REC7.mat",
-    "488_010_REC8.mat"
    ]
   },
   {
@@ -145,10 +86,8 @@
    "n_channels": 7,
    "duration_s": 3600.00145,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-periictal_run-1",
    "kind": "periictal",
-   "source_recording": "489_000",
    "channels": [
     "LA2",
     "LA3",
@@ -157,15 +96,6 @@
     "LA6",
     "LEC1",
     "LEC3"
-   ],
-   "source": [
-    "489_000_LA2.mat",
-    "489_000_LA3.mat",
-    "489_000_LA4.mat",
-    "489_000_LA5.mat",
-    "489_000_LA6.mat",
-    "489_000_LEC1.mat",
-    "489_000_LEC3.mat"
    ]
   },
   {
@@ -174,10 +104,8 @@
    "n_channels": 14,
    "duration_s": 3599.499,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-periictal_run-2",
    "kind": "periictal",
-   "source_recording": "489_030",
    "channels": [
     "LA1",
     "LA2",
@@ -193,22 +121,6 @@
     "LMH4",
     "LMH7",
     "LMH8"
-   ],
-   "source": [
-    "489_030_LA1.mat",
-    "489_030_LA2.mat",
-    "489_030_LEC1.mat",
-    "489_030_LEC2.mat",
-    "489_030_LEC3.mat",
-    "489_030_LEC4.mat",
-    "489_030_LEC6.mat",
-    "489_030_LEC7.mat",
-    "489_030_LEC8.mat",
-    "489_030_LMH2.mat",
-    "489_030_LMH3.mat",
-    "489_030_LMH4.mat",
-    "489_030_LMH7.mat",
-    "489_030_LMH8.mat"
    ]
   },
   {
@@ -217,16 +129,11 @@
    "n_channels": 1,
    "duration_s": 938.0,
    "roundtrip_ok": true,
-   "sub": "sub-487",
    "stem": "sub-487_task-seizure_acq-clip_run-1",
    "kind": "clip",
-   "group": "487wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "LAH1"
-   ],
-   "source": [
-    "487wave_in_LAH1.mat"
    ]
   },
   {
@@ -235,16 +142,11 @@
    "n_channels": 1,
    "duration_s": 935.0,
    "roundtrip_ok": true,
-   "sub": "sub-487",
    "stem": "sub-487_task-seizure_acq-clip_run-2",
    "kind": "clip",
-   "group": "487wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "LEC2"
-   ],
-   "source": [
-    "487wave_in_LEC2.mat"
    ]
   },
   {
@@ -253,16 +155,11 @@
    "n_channels": 1,
    "duration_s": 935.8,
    "roundtrip_ok": true,
-   "sub": "sub-487",
    "stem": "sub-487_task-seizure_acq-clip_run-3",
    "kind": "clip",
-   "group": "487wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "LEC3"
-   ],
-   "source": [
-    "487wave_in_LEC3.mat"
    ]
   },
   {
@@ -271,16 +168,11 @@
    "n_channels": 1,
    "duration_s": 940.0,
    "roundtrip_ok": true,
-   "sub": "sub-487",
    "stem": "sub-487_task-seizure_acq-clip_run-4",
    "kind": "clip",
-   "group": "487wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "LEC4"
-   ],
-   "source": [
-    "487wave_in_LEC4.mat"
    ]
   },
   {
@@ -289,16 +181,11 @@
    "n_channels": 1,
    "duration_s": 938.0,
    "roundtrip_ok": true,
-   "sub": "sub-487",
    "stem": "sub-487_task-seizure_acq-clip_run-5",
    "kind": "clip",
-   "group": "487wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "LEC5"
-   ],
-   "source": [
-    "487wave_in_LEC5.mat"
    ]
   },
   {
@@ -307,16 +194,11 @@
    "n_channels": 1,
    "duration_s": 940.0,
    "roundtrip_ok": true,
-   "sub": "sub-487",
    "stem": "sub-487_task-seizure_acq-clip_run-6",
    "kind": "clip",
-   "group": "487wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "LEC6"
-   ],
-   "source": [
-    "487wave_in_LEC6.mat"
    ]
   },
   {
@@ -325,16 +207,11 @@
    "n_channels": 1,
    "duration_s": 938.0,
    "roundtrip_ok": true,
-   "sub": "sub-487",
    "stem": "sub-487_task-seizure_acq-clip_run-7",
    "kind": "clip",
-   "group": "487wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "LEC7"
-   ],
-   "source": [
-    "487wave_in_LEC7.mat"
    ]
   },
   {
@@ -343,16 +220,11 @@
    "n_channels": 1,
    "duration_s": 938.0,
    "roundtrip_ok": true,
-   "sub": "sub-487",
    "stem": "sub-487_task-seizure_acq-clip_run-8",
    "kind": "clip",
-   "group": "487wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "LEC8"
-   ],
-   "source": [
-    "487wave_in_LEC8.mat"
    ]
   },
   {
@@ -361,16 +233,11 @@
    "n_channels": 1,
    "duration_s": 1210.0,
    "roundtrip_ok": true,
-   "sub": "sub-488",
    "stem": "sub-488_task-seizure_acq-clip_run-1",
    "kind": "clip",
-   "group": "488wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "LPGH4"
-   ],
-   "source": [
-    "488wave_in_LPGH4.mat"
    ]
   },
   {
@@ -379,16 +246,11 @@
    "n_channels": 1,
    "duration_s": 1210.0,
    "roundtrip_ok": true,
-   "sub": "sub-488",
    "stem": "sub-488_task-seizure_acq-clip_run-2",
    "kind": "clip",
-   "group": "488wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "LPGH5"
-   ],
-   "source": [
-    "488wave_in_LPGH5.mat"
    ]
   },
   {
@@ -397,16 +259,11 @@
    "n_channels": 1,
    "duration_s": 1210.0,
    "roundtrip_ok": true,
-   "sub": "sub-488",
    "stem": "sub-488_task-seizure_acq-clip_run-3",
    "kind": "clip",
-   "group": "488wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "LPGH6"
-   ],
-   "source": [
-    "488wave_in_LPGH6.mat"
    ]
   },
   {
@@ -415,16 +272,11 @@
    "n_channels": 1,
    "duration_s": 1210.0,
    "roundtrip_ok": true,
-   "sub": "sub-488",
    "stem": "sub-488_task-seizure_acq-clip_run-4",
    "kind": "clip",
-   "group": "488wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "LPGH7"
-   ],
-   "source": [
-    "488wave_in_LPGH7.mat"
    ]
   },
   {
@@ -433,16 +285,11 @@
    "n_channels": 1,
    "duration_s": 1215.0,
    "roundtrip_ok": true,
-   "sub": "sub-488",
    "stem": "sub-488_task-seizure_acq-clip_run-5",
    "kind": "clip",
-   "group": "488wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "LTP3"
-   ],
-   "source": [
-    "488wave_in_LTP3.mat"
    ]
   },
   {
@@ -451,16 +298,11 @@
    "n_channels": 1,
    "duration_s": 1215.0,
    "roundtrip_ok": true,
-   "sub": "sub-488",
    "stem": "sub-488_task-seizure_acq-clip_run-6",
    "kind": "clip",
-   "group": "488wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "LTP4"
-   ],
-   "source": [
-    "488wave_in_LTP4.mat"
    ]
   },
   {
@@ -469,16 +311,11 @@
    "n_channels": 1,
    "duration_s": 1215.0,
    "roundtrip_ok": true,
-   "sub": "sub-488",
    "stem": "sub-488_task-seizure_acq-clip_run-7",
    "kind": "clip",
-   "group": "488wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "LTP5"
-   ],
-   "source": [
-    "488wave_in_LTP5.mat"
    ]
   },
   {
@@ -487,16 +324,11 @@
    "n_channels": 1,
    "duration_s": 1210.0,
    "roundtrip_ok": true,
-   "sub": "sub-488",
    "stem": "sub-488_task-seizure_acq-clip_run-8",
    "kind": "clip",
-   "group": "488wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "LTP7"
-   ],
-   "source": [
-    "488wave_in_LTP7.mat"
    ]
   },
   {
@@ -505,16 +337,11 @@
    "n_channels": 1,
    "duration_s": 1210.0,
    "roundtrip_ok": true,
-   "sub": "sub-488",
    "stem": "sub-488_task-seizure_acq-clip_run-9",
    "kind": "clip",
-   "group": "488wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "LTP8"
-   ],
-   "source": [
-    "488wave_in_LTP8.mat"
    ]
   },
   {
@@ -523,16 +350,11 @@
    "n_channels": 1,
    "duration_s": 1215.0,
    "roundtrip_ok": true,
-   "sub": "sub-488",
    "stem": "sub-488_task-seizure_acq-clip_run-10",
    "kind": "clip",
-   "group": "488wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "RA1"
-   ],
-   "source": [
-    "488wave_in_RA1.mat"
    ]
   },
   {
@@ -541,16 +363,11 @@
    "n_channels": 1,
    "duration_s": 1215.0,
    "roundtrip_ok": true,
-   "sub": "sub-488",
    "stem": "sub-488_task-seizure_acq-clip_run-11",
    "kind": "clip",
-   "group": "488wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "RA2"
-   ],
-   "source": [
-    "488wave_in_RA2.mat"
    ]
   },
   {
@@ -559,16 +376,11 @@
    "n_channels": 1,
    "duration_s": 1215.0,
    "roundtrip_ok": true,
-   "sub": "sub-488",
    "stem": "sub-488_task-seizure_acq-clip_run-12",
    "kind": "clip",
-   "group": "488wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "RA4"
-   ],
-   "source": [
-    "488wave_in_RA4.mat"
    ]
   },
   {
@@ -577,16 +389,11 @@
    "n_channels": 1,
    "duration_s": 1210.0,
    "roundtrip_ok": true,
-   "sub": "sub-488",
    "stem": "sub-488_task-seizure_acq-clip_run-13",
    "kind": "clip",
-   "group": "488wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "REC1"
-   ],
-   "source": [
-    "488wave_in_REC1.mat"
    ]
   },
   {
@@ -595,16 +402,11 @@
    "n_channels": 1,
    "duration_s": 1210.0,
    "roundtrip_ok": true,
-   "sub": "sub-488",
    "stem": "sub-488_task-seizure_acq-clip_run-14",
    "kind": "clip",
-   "group": "488wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "REC2"
-   ],
-   "source": [
-    "488wave_in_REC2.mat"
    ]
   },
   {
@@ -613,16 +415,11 @@
    "n_channels": 1,
    "duration_s": 1208.0,
    "roundtrip_ok": true,
-   "sub": "sub-488",
    "stem": "sub-488_task-seizure_acq-clip_run-15",
    "kind": "clip",
-   "group": "488wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "REC3"
-   ],
-   "source": [
-    "488wave_in_REC3.mat"
    ]
   },
   {
@@ -631,16 +428,11 @@
    "n_channels": 1,
    "duration_s": 1210.0,
    "roundtrip_ok": true,
-   "sub": "sub-488",
    "stem": "sub-488_task-seizure_acq-clip_run-16",
    "kind": "clip",
-   "group": "488wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "REC4"
-   ],
-   "source": [
-    "488wave_in_REC4.mat"
    ]
   },
   {
@@ -649,16 +441,11 @@
    "n_channels": 1,
    "duration_s": 1210.0,
    "roundtrip_ok": true,
-   "sub": "sub-488",
    "stem": "sub-488_task-seizure_acq-clip_run-17",
    "kind": "clip",
-   "group": "488wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "REC5"
-   ],
-   "source": [
-    "488wave_in_REC5.mat"
    ]
   },
   {
@@ -667,16 +454,11 @@
    "n_channels": 1,
    "duration_s": 1210.0,
    "roundtrip_ok": true,
-   "sub": "sub-488",
    "stem": "sub-488_task-seizure_acq-clip_run-18",
    "kind": "clip",
-   "group": "488wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "REC6"
-   ],
-   "source": [
-    "488wave_in_REC6.mat"
    ]
   },
   {
@@ -685,16 +467,11 @@
    "n_channels": 1,
    "duration_s": 1210.0,
    "roundtrip_ok": true,
-   "sub": "sub-488",
    "stem": "sub-488_task-seizure_acq-clip_run-19",
    "kind": "clip",
-   "group": "488wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "LPGH1"
-   ],
-   "source": [
-    "488wave_in_LPGH1.mat"
    ]
   },
   {
@@ -703,16 +480,11 @@
    "n_channels": 1,
    "duration_s": 1172.0,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-clip_run-1",
    "kind": "clip",
-   "group": "489_2wave_in",
    "seizure_label": "wclip2",
    "channels": [
     "LEC2"
-   ],
-   "source": [
-    "489_2wave_in_LEC2.mat"
    ]
   },
   {
@@ -721,16 +493,11 @@
    "n_channels": 1,
    "duration_s": 1171.0,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-clip_run-2",
    "kind": "clip",
-   "group": "489_2wave_in",
    "seizure_label": "wclip2",
    "channels": [
     "LEC4"
-   ],
-   "source": [
-    "489_2wave_in_LEC4.mat"
    ]
   },
   {
@@ -739,16 +506,11 @@
    "n_channels": 1,
    "duration_s": 1169.0,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-clip_run-3",
    "kind": "clip",
-   "group": "489_2wave_in",
    "seizure_label": "wclip2",
    "channels": [
     "LEC5"
-   ],
-   "source": [
-    "489_2wave_in_LEC5.mat"
    ]
   },
   {
@@ -757,16 +519,11 @@
    "n_channels": 1,
    "duration_s": 1230.0,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-clip_run-4",
    "kind": "clip",
-   "group": "489_2wave_in",
    "seizure_label": "wclip2",
    "channels": [
     "LSTG1"
-   ],
-   "source": [
-    "489_2wave_in_LSTG1.mat"
    ]
   },
   {
@@ -775,16 +532,11 @@
    "n_channels": 1,
    "duration_s": 1230.0,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-clip_run-5",
    "kind": "clip",
-   "group": "489_2wave_in",
    "seizure_label": "wclip2",
    "channels": [
     "LSTG2"
-   ],
-   "source": [
-    "489_2wave_in_LSTG2.mat"
    ]
   },
   {
@@ -793,16 +545,11 @@
    "n_channels": 1,
    "duration_s": 1228.0,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-clip_run-6",
    "kind": "clip",
-   "group": "489_2wave_in",
    "seizure_label": "wclip2",
    "channels": [
     "LSTG3"
-   ],
-   "source": [
-    "489_2wave_in_LSTG3.mat"
    ]
   },
   {
@@ -811,16 +558,11 @@
    "n_channels": 1,
    "duration_s": 1228.0,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-clip_run-7",
    "kind": "clip",
-   "group": "489_2wave_in",
    "seizure_label": "wclip2",
    "channels": [
     "LSTG5"
-   ],
-   "source": [
-    "489_2wave_in_LSTG5.mat"
    ]
   },
   {
@@ -829,16 +571,11 @@
    "n_channels": 1,
    "duration_s": 1230.0,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-clip_run-8",
    "kind": "clip",
-   "group": "489_2wave_in",
    "seizure_label": "wclip2",
    "channels": [
     "LSTG6"
-   ],
-   "source": [
-    "489_2wave_in_LSTG6.mat"
    ]
   },
   {
@@ -847,16 +584,11 @@
    "n_channels": 1,
    "duration_s": 1236.0,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-clip_run-9",
    "kind": "clip",
-   "group": "489_2wave_in",
    "seizure_label": "wclip2",
    "channels": [
     "LSTG7"
-   ],
-   "source": [
-    "489_2wave_in_LSTG7.mat"
    ]
   },
   {
@@ -865,16 +597,11 @@
    "n_channels": 1,
    "duration_s": 1230.0,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-clip_run-10",
    "kind": "clip",
-   "group": "489_2wave_in",
    "seizure_label": "wclip2",
    "channels": [
     "LSTG8"
-   ],
-   "source": [
-    "489_2wave_in_LSTG8.mat"
    ]
   },
   {
@@ -883,16 +610,11 @@
    "n_channels": 1,
    "duration_s": 1197.0,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-clip_run-11",
    "kind": "clip",
-   "group": "489_2wave_in",
    "seizure_label": "wclip2",
    "channels": [
     "RAH2"
-   ],
-   "source": [
-    "489_2wave_in_RAH2.mat"
    ]
   },
   {
@@ -901,16 +623,11 @@
    "n_channels": 1,
    "duration_s": 1197.0,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-clip_run-12",
    "kind": "clip",
-   "group": "489_2wave_in",
    "seizure_label": "wclip2",
    "channels": [
     "RAH3"
-   ],
-   "source": [
-    "489_2wave_in_RAH3.mat"
    ]
   },
   {
@@ -919,16 +636,11 @@
    "n_channels": 1,
    "duration_s": 1197.0,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-clip_run-13",
    "kind": "clip",
-   "group": "489_2wave_in",
    "seizure_label": "wclip2",
    "channels": [
     "RAH4"
-   ],
-   "source": [
-    "489_2wave_in_RAH4.mat"
    ]
   },
   {
@@ -937,16 +649,11 @@
    "n_channels": 1,
    "duration_s": 1197.0,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-clip_run-14",
    "kind": "clip",
-   "group": "489_2wave_in",
    "seizure_label": "wclip2",
    "channels": [
     "RAH6"
-   ],
-   "source": [
-    "489_2wave_in_RAH6.mat"
    ]
   },
   {
@@ -955,16 +662,11 @@
    "n_channels": 1,
    "duration_s": 907.0,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-clip_run-15",
    "kind": "clip",
-   "group": "489wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "LA5"
-   ],
-   "source": [
-    "489wave_in_LA5.mat"
    ]
   },
   {
@@ -973,16 +675,11 @@
    "n_channels": 1,
    "duration_s": 907.1,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-clip_run-16",
    "kind": "clip",
-   "group": "489wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "LA6"
-   ],
-   "source": [
-    "489wave_in_LA6.mat"
    ]
   },
   {
@@ -991,16 +688,11 @@
    "n_channels": 1,
    "duration_s": 908.1,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-clip_run-17",
    "kind": "clip",
-   "group": "489wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "LA8"
-   ],
-   "source": [
-    "489wave_in_LA8.mat"
    ]
   },
   {
@@ -1009,16 +701,11 @@
    "n_channels": 1,
    "duration_s": 900.5,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-clip_run-18",
    "kind": "clip",
-   "group": "489wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "LEC1"
-   ],
-   "source": [
-    "489wave_in_LEC1.mat"
    ]
   },
   {
@@ -1027,16 +714,11 @@
    "n_channels": 1,
    "duration_s": 901.0,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-clip_run-19",
    "kind": "clip",
-   "group": "489wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "LEC2"
-   ],
-   "source": [
-    "489wave_in_LEC2.mat"
    ]
   },
   {
@@ -1045,16 +727,11 @@
    "n_channels": 1,
    "duration_s": 901.0,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-clip_run-20",
    "kind": "clip",
-   "group": "489wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "LEC3"
-   ],
-   "source": [
-    "489wave_in_LEC3.mat"
    ]
   },
   {
@@ -1063,16 +740,11 @@
    "n_channels": 1,
    "duration_s": 901.0,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-clip_run-21",
    "kind": "clip",
-   "group": "489wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "LEC4"
-   ],
-   "source": [
-    "489wave_in_LEC4.mat"
    ]
   },
   {
@@ -1081,16 +753,11 @@
    "n_channels": 1,
    "duration_s": 901.0,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-clip_run-22",
    "kind": "clip",
-   "group": "489wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "LEC6"
-   ],
-   "source": [
-    "489wave_in_LEC6.mat"
    ]
   },
   {
@@ -1099,16 +766,11 @@
    "n_channels": 1,
    "duration_s": 901.0,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-clip_run-23",
    "kind": "clip",
-   "group": "489wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "LEC7"
-   ],
-   "source": [
-    "489wave_in_LEC7.mat"
    ]
   },
   {
@@ -1117,16 +779,11 @@
    "n_channels": 1,
    "duration_s": 901.0,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-clip_run-24",
    "kind": "clip",
-   "group": "489wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "LEC8"
-   ],
-   "source": [
-    "489wave_in_LEC8.mat"
    ]
   },
   {
@@ -1135,16 +792,11 @@
    "n_channels": 1,
    "duration_s": 903.0,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-clip_run-25",
    "kind": "clip",
-   "group": "489wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "LMH2"
-   ],
-   "source": [
-    "489wave_in_LMH2.mat"
    ]
   },
   {
@@ -1153,16 +805,11 @@
    "n_channels": 1,
    "duration_s": 904.0,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-clip_run-26",
    "kind": "clip",
-   "group": "489wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "LMH3"
-   ],
-   "source": [
-    "489wave_in_LMH3.mat"
    ]
   },
   {
@@ -1171,16 +818,11 @@
    "n_channels": 1,
    "duration_s": 904.0,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-clip_run-27",
    "kind": "clip",
-   "group": "489wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "LMH4"
-   ],
-   "source": [
-    "489wave_in_LMH4.mat"
    ]
   },
   {
@@ -1189,16 +831,11 @@
    "n_channels": 1,
    "duration_s": 903.0,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-clip_run-28",
    "kind": "clip",
-   "group": "489wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "LMH7"
-   ],
-   "source": [
-    "489wave_in_LMH7.mat"
    ]
   },
   {
@@ -1207,16 +844,11 @@
    "n_channels": 1,
    "duration_s": 904.0,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-clip_run-29",
    "kind": "clip",
-   "group": "489wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "LMH8"
-   ],
-   "source": [
-    "489wave_in_LMH8.mat"
    ]
   },
   {
@@ -1225,16 +857,11 @@
    "n_channels": 1,
    "duration_s": 920.0,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-clip_run-30",
    "kind": "clip",
-   "group": "489wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "LPGH4"
-   ],
-   "source": [
-    "489wave_in_LPGH4.mat"
    ]
   },
   {
@@ -1243,16 +870,11 @@
    "n_channels": 1,
    "duration_s": 935.0,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-clip_run-31",
    "kind": "clip",
-   "group": "489wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "RAH1"
-   ],
-   "source": [
-    "489wave_in_RAH1.mat"
    ]
   },
   {
@@ -1261,16 +883,11 @@
    "n_channels": 1,
    "duration_s": 935.0,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-clip_run-32",
    "kind": "clip",
-   "group": "489wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "RAH2"
-   ],
-   "source": [
-    "489wave_in_RAH2.mat"
    ]
   },
   {
@@ -1279,16 +896,11 @@
    "n_channels": 1,
    "duration_s": 935.5,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-clip_run-33",
    "kind": "clip",
-   "group": "489wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "RAH4"
-   ],
-   "source": [
-    "489wave_in_RAH4.mat"
    ]
   },
   {
@@ -1297,16 +909,11 @@
    "n_channels": 1,
    "duration_s": 936.0,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-clip_run-34",
    "kind": "clip",
-   "group": "489wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "RAH5"
-   ],
-   "source": [
-    "489wave_in_RAH5.mat"
    ]
   },
   {
@@ -1315,16 +922,11 @@
    "n_channels": 1,
    "duration_s": 936.0,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-clip_run-35",
    "kind": "clip",
-   "group": "489wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "RAH6"
-   ],
-   "source": [
-    "489wave_in_RAH6.mat"
    ]
   },
   {
@@ -1333,16 +935,11 @@
    "n_channels": 1,
    "duration_s": 936.0,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-clip_run-36",
    "kind": "clip",
-   "group": "489wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "RAH7"
-   ],
-   "source": [
-    "489wave_in_RAH7.mat"
    ]
   },
   {
@@ -1351,16 +948,11 @@
    "n_channels": 1,
    "duration_s": 936.0,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-clip_run-37",
    "kind": "clip",
-   "group": "489wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "RAH8"
-   ],
-   "source": [
-    "489wave_in_RAH8.mat"
    ]
   },
   {
@@ -1369,16 +961,11 @@
    "n_channels": 1,
    "duration_s": 907.0,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-clip_run-38",
    "kind": "clip",
-   "group": "489wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "LA4"
-   ],
-   "source": [
-    "489wave_in_LA4.mat"
    ]
   },
   {
@@ -1387,16 +974,11 @@
    "n_channels": 1,
    "duration_s": 908.5,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-clip_run-39",
    "kind": "clip",
-   "group": "489wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "LA3"
-   ],
-   "source": [
-    "489wave_in_LA3.mat"
    ]
   },
   {
@@ -1405,18 +987,12 @@
    "n_channels": 2,
    "duration_s": 910.0,
    "roundtrip_ok": true,
-   "sub": "sub-489",
    "stem": "sub-489_task-seizure_acq-clip_run-40",
    "kind": "clip",
-   "group": "489wave_in",
    "seizure_label": "wclip1",
    "channels": [
     "LA1",
     "LA2"
-   ],
-   "source": [
-    "489wave_in_LA1.mat",
-    "489wave_in_LA2.mat"
    ]
   },
   {
@@ -1425,18 +1001,12 @@
    "n_channels": 2,
    "duration_s": 318.2,
    "roundtrip_ok": true,
-   "sub": "sub-428",
    "stem": "sub-428_task-seizure_acq-clip_run-1",
    "kind": "clip",
-   "group": "WC_in:428",
    "seizure_label": "sz",
    "channels": [
     "CSC41",
     "CSC43"
-   ],
-   "source": [
-    "WC_in_41428.mat",
-    "WC_in_43428.mat"
    ]
   },
   {
@@ -1445,16 +1015,11 @@
    "n_channels": 1,
    "duration_s": 319.0,
    "roundtrip_ok": true,
-   "sub": "sub-428",
    "stem": "sub-428_task-seizure_acq-clip_run-2",
    "kind": "clip",
-   "group": "WC_in:428",
    "seizure_label": "sz",
    "channels": [
     "CSC45"
-   ],
-   "source": [
-    "WC_in_45428.mat"
    ]
   },
   {
@@ -1463,16 +1028,11 @@
    "n_channels": 1,
    "duration_s": 273.0,
    "roundtrip_ok": true,
-   "sub": "sub-439",
    "stem": "sub-439_task-seizure_acq-clip_run-1",
    "kind": "clip",
-   "group": "WC_in:439",
    "seizure_label": "sz",
    "channels": [
     "CSC10"
-   ],
-   "source": [
-    "WC_in_10439.mat"
    ]
   },
   {
@@ -1481,20 +1041,13 @@
    "n_channels": 3,
    "duration_s": 274.0,
    "roundtrip_ok": true,
-   "sub": "sub-439",
    "stem": "sub-439_task-seizure_acq-clip_run-2",
    "kind": "clip",
-   "group": "WC_in:439",
    "seizure_label": "sz",
    "channels": [
     "CSC13",
     "CSC14",
     "CSC15"
-   ],
-   "source": [
-    "WC_in_13439.mat",
-    "WC_in_14439.mat",
-    "WC_in_15439.mat"
    ]
   },
   {
@@ -1503,16 +1056,11 @@
    "n_channels": 1,
    "duration_s": 274.8,
    "roundtrip_ok": true,
-   "sub": "sub-439",
    "stem": "sub-439_task-seizure_acq-clip_run-3",
    "kind": "clip",
-   "group": "WC_in:439",
    "seizure_label": "sz",
    "channels": [
     "CSC12"
-   ],
-   "source": [
-    "WC_in_12439.mat"
    ]
   },
   {
@@ -1521,16 +1069,11 @@
    "n_channels": 1,
    "duration_s": 278.5,
    "roundtrip_ok": true,
-   "sub": "sub-439",
    "stem": "sub-439_task-seizure_acq-clip_run-4",
    "kind": "clip",
-   "group": "WC_in:439",
    "seizure_label": "sz",
    "channels": [
     "CSC11"
-   ],
-   "source": [
-    "WC_in_11439.mat"
    ]
   },
   {
@@ -1539,16 +1082,11 @@
    "n_channels": 1,
    "duration_s": 291.2,
    "roundtrip_ok": true,
-   "sub": "sub-439",
    "stem": "sub-439_task-seizure_acq-clip_run-5",
    "kind": "clip",
-   "group": "WC_in:439",
    "seizure_label": "sz",
    "channels": [
     "CSC16"
-   ],
-   "source": [
-    "WC_in_16439.mat"
    ]
   },
   {
@@ -1557,16 +1095,11 @@
    "n_channels": 1,
    "duration_s": 298.0,
    "roundtrip_ok": true,
-   "sub": "sub-439",
    "stem": "sub-439_task-seizure_acq-clip_run-6",
    "kind": "clip",
-   "group": "WC_in:439",
    "seizure_label": "sz",
    "channels": [
     "CSC6"
-   ],
-   "source": [
-    "WC_in_6439.mat"
    ]
   },
   {
@@ -1575,16 +1108,11 @@
    "n_channels": 1,
    "duration_s": 300.0,
    "roundtrip_ok": true,
-   "sub": "sub-439",
    "stem": "sub-439_task-seizure_acq-clip_run-7",
    "kind": "clip",
-   "group": "WC_in:439",
    "seizure_label": "sz",
    "channels": [
     "CSC27"
-   ],
-   "source": [
-    "WC_in_27439.mat"
    ]
   },
   {
@@ -1593,16 +1121,11 @@
    "n_channels": 1,
    "duration_s": 300.1,
    "roundtrip_ok": true,
-   "sub": "sub-439",
    "stem": "sub-439_task-seizure_acq-clip_run-8",
    "kind": "clip",
-   "group": "WC_in:439",
    "seizure_label": "sz",
    "channels": [
     "CSC3"
-   ],
-   "source": [
-    "WC_in_3439.mat"
    ]
   },
   {
@@ -1611,16 +1134,11 @@
    "n_channels": 1,
    "duration_s": 300.9,
    "roundtrip_ok": true,
-   "sub": "sub-439",
    "stem": "sub-439_task-seizure_acq-clip_run-9",
    "kind": "clip",
-   "group": "WC_in:439",
    "seizure_label": "sz",
    "channels": [
     "CSC7"
-   ],
-   "source": [
-    "WC_in_7439.mat"
    ]
   },
   {
@@ -1629,18 +1147,12 @@
    "n_channels": 2,
    "duration_s": 320.0,
    "roundtrip_ok": true,
-   "sub": "sub-439",
    "stem": "sub-439_task-seizure_acq-clip_run-10",
    "kind": "clip",
-   "group": "WC_in:439",
    "seizure_label": "sz",
    "channels": [
     "CSC32",
     "CSC49"
-   ],
-   "source": [
-    "WC_in_32439.mat",
-    "WC_in_49439.mat"
    ]
   },
   {
@@ -1649,16 +1161,11 @@
    "n_channels": 1,
    "duration_s": 325.3,
    "roundtrip_ok": true,
-   "sub": "sub-461",
    "stem": "sub-461_task-seizure_acq-clip_run-1",
    "kind": "clip",
-   "group": "WC_in:461",
    "seizure_label": "sz",
    "channels": [
     "CSC34"
-   ],
-   "source": [
-    "WC_in_34461.mat"
    ]
   },
   {
@@ -1667,16 +1174,11 @@
    "n_channels": 1,
    "duration_s": 325.2,
    "roundtrip_ok": true,
-   "sub": "sub-461",
    "stem": "sub-461_task-seizure_acq-clip_run-2",
    "kind": "clip",
-   "group": "WC_in:461",
    "seizure_label": "sz",
    "channels": [
     "CSC35"
-   ],
-   "source": [
-    "WC_in_35461.mat"
    ]
   },
   {
@@ -1685,16 +1187,11 @@
    "n_channels": 1,
    "duration_s": 322.4,
    "roundtrip_ok": true,
-   "sub": "sub-461",
    "stem": "sub-461_task-seizure_acq-clip_run-3",
    "kind": "clip",
-   "group": "WC_in:461",
    "seizure_label": "sz",
    "channels": [
     "CSC36"
-   ],
-   "source": [
-    "WC_in_36461.mat"
    ]
   },
   {
@@ -1703,16 +1200,11 @@
    "n_channels": 1,
    "duration_s": 325.2,
    "roundtrip_ok": true,
-   "sub": "sub-461",
    "stem": "sub-461_task-seizure_acq-clip_run-4",
    "kind": "clip",
-   "group": "WC_in:461",
    "seizure_label": "sz",
    "channels": [
     "CSC37"
-   ],
-   "source": [
-    "WC_in_37461.mat"
    ]
   },
   {
@@ -1721,16 +1213,11 @@
    "n_channels": 1,
    "duration_s": 325.1,
    "roundtrip_ok": true,
-   "sub": "sub-461",
    "stem": "sub-461_task-seizure_acq-clip_run-5",
    "kind": "clip",
-   "group": "WC_in:461",
    "seizure_label": "sz",
    "channels": [
     "CSC38"
-   ],
-   "source": [
-    "WC_in_38461.mat"
    ]
   },
   {
@@ -1739,16 +1226,11 @@
    "n_channels": 1,
    "duration_s": 325.9,
    "roundtrip_ok": true,
-   "sub": "sub-461",
    "stem": "sub-461_task-seizure_acq-clip_run-6",
    "kind": "clip",
-   "group": "WC_in:461",
    "seizure_label": "sz",
    "channels": [
     "CSC39"
-   ],
-   "source": [
-    "WC_in_39461.mat"
    ]
   },
   {
@@ -1757,16 +1239,11 @@
    "n_channels": 1,
    "duration_s": 325.2,
    "roundtrip_ok": true,
-   "sub": "sub-461",
    "stem": "sub-461_task-seizure_acq-clip_run-7",
    "kind": "clip",
-   "group": "WC_in:461",
    "seizure_label": "sz",
    "channels": [
     "CSC40"
-   ],
-   "source": [
-    "WC_in_40461.mat"
    ]
   },
   {
@@ -1775,16 +1252,11 @@
    "n_channels": 1,
    "duration_s": 322.6,
    "roundtrip_ok": true,
-   "sub": "sub-461",
    "stem": "sub-461_task-seizure_acq-clip_run-8",
    "kind": "clip",
-   "group": "WC_in:461",
    "seizure_label": "sz",
    "channels": [
     "CSC41"
-   ],
-   "source": [
-    "WC_in_41461.mat"
    ]
   },
   {
@@ -1793,16 +1265,11 @@
    "n_channels": 1,
    "duration_s": 326.9,
    "roundtrip_ok": true,
-   "sub": "sub-461",
    "stem": "sub-461_task-seizure_acq-clip_run-9",
    "kind": "clip",
-   "group": "WC_in:461",
    "seizure_label": "sz",
    "channels": [
     "CSC42"
-   ],
-   "source": [
-    "WC_in_42461.mat"
    ]
   },
   {
@@ -1811,16 +1278,11 @@
    "n_channels": 1,
    "duration_s": 329.2,
    "roundtrip_ok": true,
-   "sub": "sub-461",
    "stem": "sub-461_task-seizure_acq-clip_run-10",
    "kind": "clip",
-   "group": "WC_in:461",
    "seizure_label": "sz",
    "channels": [
     "CSC43"
-   ],
-   "source": [
-    "WC_in_43461.mat"
    ]
   },
   {
@@ -1829,16 +1291,11 @@
    "n_channels": 1,
    "duration_s": 325.3,
    "roundtrip_ok": true,
-   "sub": "sub-461",
    "stem": "sub-461_task-seizure_acq-clip_run-11",
    "kind": "clip",
-   "group": "WC_in:461",
    "seizure_label": "sz",
    "channels": [
     "CSC45"
-   ],
-   "source": [
-    "WC_in_45461.mat"
    ]
   },
   {
@@ -1847,16 +1304,11 @@
    "n_channels": 1,
    "duration_s": 327.8,
    "roundtrip_ok": true,
-   "sub": "sub-461",
    "stem": "sub-461_task-seizure_acq-clip_run-12",
    "kind": "clip",
-   "group": "WC_in:461",
    "seizure_label": "sz",
    "channels": [
     "CSC48"
-   ],
-   "source": [
-    "WC_in_48461.mat"
    ]
   },
   {
@@ -1865,16 +1317,11 @@
    "n_channels": 1,
    "duration_s": 318.3,
    "roundtrip_ok": true,
-   "sub": "sub-461",
    "stem": "sub-461_task-seizure_acq-clip_run-13",
    "kind": "clip",
-   "group": "WC_in:461",
    "seizure_label": "sz",
    "channels": [
     "CSC49"
-   ],
-   "source": [
-    "WC_in_49461.mat"
    ]
   },
   {
@@ -1883,16 +1330,11 @@
    "n_channels": 1,
    "duration_s": 316.4,
    "roundtrip_ok": true,
-   "sub": "sub-461",
    "stem": "sub-461_task-seizure_acq-clip_run-14",
    "kind": "clip",
-   "group": "WC_in:461",
    "seizure_label": "sz",
    "channels": [
     "CSC50"
-   ],
-   "source": [
-    "WC_in_50461.mat"
    ]
   },
   {
@@ -1901,16 +1343,11 @@
    "n_channels": 1,
    "duration_s": 319.1,
    "roundtrip_ok": true,
-   "sub": "sub-461",
    "stem": "sub-461_task-seizure_acq-clip_run-15",
    "kind": "clip",
-   "group": "WC_in:461",
    "seizure_label": "sz",
    "channels": [
     "CSC51"
-   ],
-   "source": [
-    "WC_in_51461.mat"
    ]
   },
   {
@@ -1919,16 +1356,11 @@
    "n_channels": 1,
    "duration_s": 319.8,
    "roundtrip_ok": true,
-   "sub": "sub-461",
    "stem": "sub-461_task-seizure_acq-clip_run-16",
    "kind": "clip",
-   "group": "WC_in:461",
    "seizure_label": "sz",
    "channels": [
     "CSC52"
-   ],
-   "source": [
-    "WC_in_52461.mat"
    ]
   },
   {
@@ -1937,16 +1369,11 @@
    "n_channels": 1,
    "duration_s": 319.9,
    "roundtrip_ok": true,
-   "sub": "sub-461",
    "stem": "sub-461_task-seizure_acq-clip_run-17",
    "kind": "clip",
-   "group": "WC_in:461",
    "seizure_label": "sz",
    "channels": [
     "CSC53"
-   ],
-   "source": [
-    "WC_in_53461.mat"
    ]
   },
   {
@@ -1955,16 +1382,11 @@
    "n_channels": 1,
    "duration_s": 317.5,
    "roundtrip_ok": true,
-   "sub": "sub-461",
    "stem": "sub-461_task-seizure_acq-clip_run-18",
    "kind": "clip",
-   "group": "WC_in:461",
    "seizure_label": "sz",
    "channels": [
     "CSC54"
-   ],
-   "source": [
-    "WC_in_54461.mat"
    ]
   },
   {
@@ -1973,16 +1395,11 @@
    "n_channels": 1,
    "duration_s": 318.7,
    "roundtrip_ok": true,
-   "sub": "sub-461",
    "stem": "sub-461_task-seizure_acq-clip_run-19",
    "kind": "clip",
-   "group": "WC_in:461",
    "seizure_label": "sz",
    "channels": [
     "CSC55"
-   ],
-   "source": [
-    "WC_in_55461.mat"
    ]
   },
   {
@@ -1991,16 +1408,11 @@
    "n_channels": 1,
    "duration_s": 318.6,
    "roundtrip_ok": true,
-   "sub": "sub-461",
    "stem": "sub-461_task-seizure_acq-clip_run-20",
    "kind": "clip",
-   "group": "WC_in:461",
    "seizure_label": "sz",
    "channels": [
     "CSC56"
-   ],
-   "source": [
-    "WC_in_56461.mat"
    ]
   },
   {
@@ -2009,16 +1421,11 @@
    "n_channels": 1,
    "duration_s": 317.1,
    "roundtrip_ok": true,
-   "sub": "sub-461",
    "stem": "sub-461_task-seizure_acq-clip_run-21",
    "kind": "clip",
-   "group": "WC_in:461",
    "seizure_label": "sz",
    "channels": [
     "CSC57"
-   ],
-   "source": [
-    "WC_in_57461.mat"
    ]
   },
   {
@@ -2027,16 +1434,11 @@
    "n_channels": 1,
    "duration_s": 317.0,
    "roundtrip_ok": true,
-   "sub": "sub-461",
    "stem": "sub-461_task-seizure_acq-clip_run-22",
    "kind": "clip",
-   "group": "WC_in:461",
    "seizure_label": "sz",
    "channels": [
     "CSC58"
-   ],
-   "source": [
-    "WC_in_58461.mat"
    ]
   },
   {
@@ -2045,16 +1447,11 @@
    "n_channels": 1,
    "duration_s": 317.0,
    "roundtrip_ok": true,
-   "sub": "sub-461",
    "stem": "sub-461_task-seizure_acq-clip_run-23",
    "kind": "clip",
-   "group": "WC_in:461",
    "seizure_label": "sz",
    "channels": [
     "CSC59"
-   ],
-   "source": [
-    "WC_in_59461.mat"
    ]
   },
   {
@@ -2063,16 +1460,11 @@
    "n_channels": 1,
    "duration_s": 317.3,
    "roundtrip_ok": true,
-   "sub": "sub-461",
    "stem": "sub-461_task-seizure_acq-clip_run-24",
    "kind": "clip",
-   "group": "WC_in:461",
    "seizure_label": "sz",
    "channels": [
     "CSC60"
-   ],
-   "source": [
-    "WC_in_60461.mat"
    ]
   },
   {
@@ -2081,16 +1473,11 @@
    "n_channels": 1,
    "duration_s": 317.2,
    "roundtrip_ok": true,
-   "sub": "sub-461",
    "stem": "sub-461_task-seizure_acq-clip_run-25",
    "kind": "clip",
-   "group": "WC_in:461",
    "seizure_label": "sz",
    "channels": [
     "CSC62"
-   ],
-   "source": [
-    "WC_in_62461.mat"
    ]
   },
   {
@@ -2099,16 +1486,11 @@
    "n_channels": 1,
    "duration_s": 317.2,
    "roundtrip_ok": true,
-   "sub": "sub-461",
    "stem": "sub-461_task-seizure_acq-clip_run-26",
    "kind": "clip",
-   "group": "WC_in:461",
    "seizure_label": "sz",
    "channels": [
     "CSC63"
-   ],
-   "source": [
-    "WC_in_63461.mat"
    ]
   },
   {
@@ -2117,16 +1499,11 @@
    "n_channels": 1,
    "duration_s": 317.4,
    "roundtrip_ok": true,
-   "sub": "sub-461",
    "stem": "sub-461_task-seizure_acq-clip_run-27",
    "kind": "clip",
-   "group": "WC_in:461",
    "seizure_label": "sz",
    "channels": [
     "CSC64"
-   ],
-   "source": [
-    "WC_in_64461.mat"
    ]
   },
   {
@@ -2135,16 +1512,11 @@
    "n_channels": 1,
    "duration_s": 317.2,
    "roundtrip_ok": true,
-   "sub": "sub-461",
    "stem": "sub-461_task-seizure_acq-clip_run-28",
    "kind": "clip",
-   "group": "WC_in:461",
    "seizure_label": "sz",
    "channels": [
     "CSC21"
-   ],
-   "source": [
-    "WC_in_21461.mat"
    ]
   },
   {
@@ -2153,16 +1525,11 @@
    "n_channels": 1,
    "duration_s": 57.82,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-1",
    "kind": "clip",
-   "group": "WC_in:462",
    "seizure_label": "sz1",
    "channels": [
     "CSC111"
-   ],
-   "source": [
-    "WC_in_111462.mat"
    ]
   },
   {
@@ -2171,16 +1538,11 @@
    "n_channels": 1,
    "duration_s": 59.99,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-2",
    "kind": "clip",
-   "group": "WC_in:462",
    "seizure_label": "sz1",
    "channels": [
     "CSC113"
-   ],
-   "source": [
-    "WC_in_113462.mat"
    ]
   },
   {
@@ -2189,16 +1551,11 @@
    "n_channels": 1,
    "duration_s": 58.71,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-3",
    "kind": "clip",
-   "group": "WC_in:462",
    "seizure_label": "sz1",
    "channels": [
     "CSC114"
-   ],
-   "source": [
-    "WC_in_114462.mat"
    ]
   },
   {
@@ -2207,16 +1564,11 @@
    "n_channels": 1,
    "duration_s": 59.63,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-4",
    "kind": "clip",
-   "group": "WC_in:462",
    "seizure_label": "sz1",
    "channels": [
     "CSC115"
-   ],
-   "source": [
-    "WC_in_115462.mat"
    ]
   },
   {
@@ -2225,16 +1577,11 @@
    "n_channels": 1,
    "duration_s": 58.27,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-5",
    "kind": "clip",
-   "group": "WC_in:462",
    "seizure_label": "sz1",
    "channels": [
     "CSC116"
-   ],
-   "source": [
-    "WC_in_116462.mat"
    ]
   },
   {
@@ -2243,16 +1590,11 @@
    "n_channels": 1,
    "duration_s": 58.82,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-6",
    "kind": "clip",
-   "group": "WC_in:462",
    "seizure_label": "sz1",
    "channels": [
     "CSC117"
-   ],
-   "source": [
-    "WC_in_117462.mat"
    ]
   },
   {
@@ -2261,16 +1603,11 @@
    "n_channels": 1,
    "duration_s": 59.0,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-7",
    "kind": "clip",
-   "group": "WC_in:462",
    "seizure_label": "sz1",
    "channels": [
     "CSC118"
-   ],
-   "source": [
-    "WC_in_118462.mat"
    ]
   },
   {
@@ -2279,16 +1616,11 @@
    "n_channels": 1,
    "duration_s": 59.0,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-8",
    "kind": "clip",
-   "group": "WC_in:462",
    "seizure_label": "sz1",
    "channels": [
     "CSC119"
-   ],
-   "source": [
-    "WC_in_119462.mat"
    ]
   },
   {
@@ -2297,16 +1629,11 @@
    "n_channels": 1,
    "duration_s": 56.39,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-9",
    "kind": "clip",
-   "group": "WC_in:462",
    "seizure_label": "sz1",
    "channels": [
     "CSC120"
-   ],
-   "source": [
-    "WC_in_120462.mat"
    ]
   },
   {
@@ -2315,16 +1642,11 @@
    "n_channels": 1,
    "duration_s": 57.37,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-10",
    "kind": "clip",
-   "group": "WC_in:462",
    "seizure_label": "sz1",
    "channels": [
     "CSC80"
-   ],
-   "source": [
-    "WC_in_80462.mat"
    ]
   },
   {
@@ -2333,16 +1655,11 @@
    "n_channels": 1,
    "duration_s": 56.42,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-11",
    "kind": "clip",
-   "group": "WC_in:462",
    "seizure_label": "sz1",
    "channels": [
     "CSC81"
-   ],
-   "source": [
-    "WC_in_81462.mat"
    ]
   },
   {
@@ -2351,16 +1668,11 @@
    "n_channels": 1,
    "duration_s": 57.37,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-12",
    "kind": "clip",
-   "group": "WC_in:462",
    "seizure_label": "sz1",
    "channels": [
     "CSC82"
-   ],
-   "source": [
-    "WC_in_82462.mat"
    ]
   },
   {
@@ -2369,16 +1681,11 @@
    "n_channels": 1,
    "duration_s": 57.12,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-13",
    "kind": "clip",
-   "group": "WC_in:462",
    "seizure_label": "sz1",
    "channels": [
     "CSC88"
-   ],
-   "source": [
-    "WC_in_88462.mat"
    ]
   },
   {
@@ -2387,16 +1694,11 @@
    "n_channels": 1,
    "duration_s": 57.15,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-14",
    "kind": "clip",
-   "group": "WC_in:462",
    "seizure_label": "sz1",
    "channels": [
     "CSC97"
-   ],
-   "source": [
-    "WC_in_97462.mat"
    ]
   },
   {
@@ -2405,16 +1707,11 @@
    "n_channels": 1,
    "duration_s": 57.92,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-15",
    "kind": "clip",
-   "group": "WC_in:462",
    "seizure_label": "sz1",
    "channels": [
     "CSC98"
-   ],
-   "source": [
-    "WC_in_98462.mat"
    ]
   },
   {
@@ -2423,16 +1720,11 @@
    "n_channels": 1,
    "duration_s": 55.2,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-16",
    "kind": "clip",
-   "group": "WC_in:462",
    "seizure_label": "sz1",
    "channels": [
     "CSC105"
-   ],
-   "source": [
-    "WC_in_105462.mat"
    ]
   },
   {
@@ -2441,16 +1733,11 @@
    "n_channels": 1,
    "duration_s": 56.38,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-17",
    "kind": "clip",
-   "group": "WC_in:462",
    "seizure_label": "sz1",
    "channels": [
     "CSC109"
-   ],
-   "source": [
-    "WC_in_109462.mat"
    ]
   },
   {
@@ -2459,16 +1746,11 @@
    "n_channels": 1,
    "duration_s": 56.63,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-18",
    "kind": "clip",
-   "group": "WC_in:462",
    "seizure_label": "sz1",
    "channels": [
     "CSC106"
-   ],
-   "source": [
-    "WC_in_106462.mat"
    ]
   },
   {
@@ -2477,16 +1759,11 @@
    "n_channels": 1,
    "duration_s": 57.01,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-19",
    "kind": "clip",
-   "group": "WC_in:462",
    "seizure_label": "sz1",
    "channels": [
     "CSC104"
-   ],
-   "source": [
-    "WC_in_104462.mat"
    ]
   },
   {
@@ -2495,16 +1772,11 @@
    "n_channels": 1,
    "duration_s": 57.99,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-20",
    "kind": "clip",
-   "group": "WC_in:462",
    "seizure_label": "sz1",
    "channels": [
     "CSC108"
-   ],
-   "source": [
-    "WC_in_108462.mat"
    ]
   },
   {
@@ -2513,16 +1785,11 @@
    "n_channels": 1,
    "duration_s": 58.0,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-21",
    "kind": "clip",
-   "group": "WC_in:462",
    "seizure_label": "sz1",
    "channels": [
     "CSC107"
-   ],
-   "source": [
-    "WC_in_107462.mat"
    ]
   },
   {
@@ -2531,16 +1798,11 @@
    "n_channels": 1,
    "duration_s": 498.0,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-22",
    "kind": "clip",
-   "group": "WC_in:462_2",
    "seizure_label": "sz2",
    "channels": [
     "CSC10"
-   ],
-   "source": [
-    "WC_in_10462_2.mat"
    ]
   },
   {
@@ -2549,16 +1811,11 @@
    "n_channels": 1,
    "duration_s": 500.5,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-23",
    "kind": "clip",
-   "group": "WC_in:462_2",
    "seizure_label": "sz2",
    "channels": [
     "CSC2"
-   ],
-   "source": [
-    "WC_in2462_2.mat"
    ]
   },
   {
@@ -2567,20 +1824,13 @@
    "n_channels": 3,
    "duration_s": 501.0,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-24",
    "kind": "clip",
-   "group": "WC_in:462_2",
    "seizure_label": "sz2",
    "channels": [
     "CSC18",
     "CSC22",
     "CSC23"
-   ],
-   "source": [
-    "WC_in_18462_2.mat",
-    "WC_in_22462_2.mat",
-    "WC_in_23462_2.mat"
    ]
   },
   {
@@ -2589,16 +1839,11 @@
    "n_channels": 1,
    "duration_s": 501.4,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-25",
    "kind": "clip",
-   "group": "WC_in:462_2",
    "seizure_label": "sz2",
    "channels": [
     "CSC17"
-   ],
-   "source": [
-    "WC_in_17462_2.mat"
    ]
   },
   {
@@ -2607,16 +1852,11 @@
    "n_channels": 1,
    "duration_s": 501.7,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-26",
    "kind": "clip",
-   "group": "WC_in:462_2",
    "seizure_label": "sz2",
    "channels": [
     "CSC24"
-   ],
-   "source": [
-    "WC_in_24462_2.mat"
    ]
   },
   {
@@ -2625,20 +1865,13 @@
    "n_channels": 3,
    "duration_s": 502.0,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-27",
    "kind": "clip",
-   "group": "WC_in:462_2",
    "seizure_label": "sz2",
    "channels": [
     "CSC6",
     "CSC16",
     "CSC61"
-   ],
-   "source": [
-    "WC_in_6462_2.mat",
-    "WC_in_16462_2.mat",
-    "WC_in61462_2.mat"
    ]
   },
   {
@@ -2647,18 +1880,12 @@
    "n_channels": 2,
    "duration_s": 502.5,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-28",
    "kind": "clip",
-   "group": "WC_in:462_2",
    "seizure_label": "sz2",
    "channels": [
     "CSC3",
     "CSC5"
-   ],
-   "source": [
-    "WC_in3462_2.mat",
-    "WC_in_5462_2.mat"
    ]
   },
   {
@@ -2667,16 +1894,11 @@
    "n_channels": 1,
    "duration_s": 502.6,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-29",
    "kind": "clip",
-   "group": "WC_in:462_2",
    "seizure_label": "sz2",
    "channels": [
     "CSC4"
-   ],
-   "source": [
-    "WC_in_4462_2.mat"
    ]
   },
   {
@@ -2685,10 +1907,8 @@
    "n_channels": 9,
    "duration_s": 503.0,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-30",
    "kind": "clip",
-   "group": "WC_in:462_2",
    "seizure_label": "sz2",
    "channels": [
     "CSC7",
@@ -2700,17 +1920,6 @@
     "CSC15",
     "CSC53",
     "CSC59"
-   ],
-   "source": [
-    "WC_in_7462_2.mat",
-    "WC_in_8462_2.mat",
-    "WC_in_11462_2.mat",
-    "WC_in_12462_2.mat",
-    "WC_in_13462_2.mat",
-    "WC_in_14462_2.mat",
-    "WC_in_15462_2.mat",
-    "WC_in53462_2.mat",
-    "WC_in59462_2.mat"
    ]
   },
   {
@@ -2719,16 +1928,11 @@
    "n_channels": 1,
    "duration_s": 504.0,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-31",
    "kind": "clip",
-   "group": "WC_in:462_2",
    "seizure_label": "sz2",
    "channels": [
     "CSC25"
-   ],
-   "source": [
-    "WC_in_25462_2.mat"
    ]
   },
   {
@@ -2737,18 +1941,12 @@
    "n_channels": 2,
    "duration_s": 504.3,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-32",
    "kind": "clip",
-   "group": "WC_in:462_2",
    "seizure_label": "sz2",
    "channels": [
     "CSC29",
     "CSC30"
-   ],
-   "source": [
-    "WC_in_29462_2.mat",
-    "WC_in_30462_2.mat"
    ]
   },
   {
@@ -2757,20 +1955,13 @@
    "n_channels": 3,
    "duration_s": 504.4,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-33",
    "kind": "clip",
-   "group": "WC_in:462_2",
    "seizure_label": "sz2",
    "channels": [
     "CSC41",
     "CSC42",
     "CSC45"
-   ],
-   "source": [
-    "WC_in41462_2.mat",
-    "WC_in42462_2.mat",
-    "WC_in45462_2.mat"
    ]
   },
   {
@@ -2779,10 +1970,8 @@
    "n_channels": 7,
    "duration_s": 504.5,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-34",
    "kind": "clip",
-   "group": "WC_in:462_2",
    "seizure_label": "sz2",
    "channels": [
     "CSC43",
@@ -2792,15 +1981,6 @@
     "CSC48",
     "CSC62",
     "CSC64"
-   ],
-   "source": [
-    "WC_in43462_2.mat",
-    "WC_in44462_2.mat",
-    "WC_in46462_2.mat",
-    "WC_in47462_2.mat",
-    "WC_in48462_2.mat",
-    "WC_in62462_2.mat",
-    "WC_in64462_2.mat"
    ]
   },
   {
@@ -2809,16 +1989,11 @@
    "n_channels": 1,
    "duration_s": 504.7,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-35",
    "kind": "clip",
-   "group": "WC_in:462_2",
    "seizure_label": "sz2",
    "channels": [
     "CSC63"
-   ],
-   "source": [
-    "WC_in63462_2.mat"
    ]
   },
   {
@@ -2827,16 +2002,11 @@
    "n_channels": 1,
    "duration_s": 505.0,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-36",
    "kind": "clip",
-   "group": "WC_in:462_2",
    "seizure_label": "sz2",
    "channels": [
     "CSC26"
-   ],
-   "source": [
-    "WC_in_26462_2.mat"
    ]
   },
   {
@@ -2845,16 +2015,11 @@
    "n_channels": 1,
    "duration_s": 505.2,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-37",
    "kind": "clip",
-   "group": "WC_in:462_2",
    "seizure_label": "sz2",
    "channels": [
     "CSC32"
-   ],
-   "source": [
-    "WC_in_32462_2.mat"
    ]
   },
   {
@@ -2863,16 +2028,11 @@
    "n_channels": 1,
    "duration_s": 505.3,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-38",
    "kind": "clip",
-   "group": "WC_in:462_2",
    "seizure_label": "sz2",
    "channels": [
     "CSC31"
-   ],
-   "source": [
-    "WC_in_31462_2.mat"
    ]
   },
   {
@@ -2881,16 +2041,11 @@
    "n_channels": 1,
    "duration_s": 505.7,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-39",
    "kind": "clip",
-   "group": "WC_in:462_2",
    "seizure_label": "sz2",
    "channels": [
     "CSC28"
-   ],
-   "source": [
-    "WC_in_28462_2.mat"
    ]
   },
   {
@@ -2899,16 +2054,11 @@
    "n_channels": 1,
    "duration_s": 510.5,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-40",
    "kind": "clip",
-   "group": "WC_in:462_2",
    "seizure_label": "sz2",
    "channels": [
     "CSC65"
-   ],
-   "source": [
-    "WC_in65462_2.mat"
    ]
   },
   {
@@ -2917,16 +2067,11 @@
    "n_channels": 1,
    "duration_s": 515.0,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-41",
    "kind": "clip",
-   "group": "WC_in:462_2",
    "seizure_label": "sz2",
    "channels": [
     "CSC33"
-   ],
-   "source": [
-    "WC_in_33462_2.mat"
    ]
   },
   {
@@ -2935,16 +2080,11 @@
    "n_channels": 1,
    "duration_s": 518.1,
    "roundtrip_ok": true,
-   "sub": "sub-462",
    "stem": "sub-462_task-seizure_acq-clip_run-42",
    "kind": "clip",
-   "group": "WC_in:462_2",
    "seizure_label": "sz2",
    "channels": [
     "CSC27"
-   ],
-   "source": [
-    "WC_in_27462_2.mat"
    ]
   },
   {
@@ -2953,16 +2093,11 @@
    "n_channels": 1,
    "duration_s": 454.2999754269566,
    "roundtrip_ok": true,
-   "sub": "sub-TJ049",
    "stem": "sub-TJ049_task-seizure_acq-clip_run-1",
    "kind": "clip",
-   "group": "WC_in:TJU-492",
    "seizure_label": "sz2",
    "channels": [
     "CSC11"
-   ],
-   "source": [
-    "WC_in_11TJU-492.mat"
    ]
   },
   {
@@ -2971,16 +2106,11 @@
    "n_channels": 1,
    "duration_s": 512.0999815702174,
    "roundtrip_ok": true,
-   "sub": "sub-TJ049",
    "stem": "sub-TJ049_task-seizure_acq-clip_run-2",
    "kind": "clip",
-   "group": "WC_in:TJU-492",
    "seizure_label": "sz2",
    "channels": [
     "CSC12"
-   ],
-   "source": [
-    "WC_in_12TJU-492.mat"
    ]
   },
   {
@@ -2989,16 +2119,11 @@
    "n_channels": 1,
    "duration_s": 475.0,
    "roundtrip_ok": true,
-   "sub": "sub-TJ049",
    "stem": "sub-TJ049_task-seizure_acq-clip_run-3",
    "kind": "clip",
-   "group": "WC_in:TJU-492",
    "seizure_label": "sz2",
    "channels": [
     "CSC14"
-   ],
-   "source": [
-    "WC_in_14TJU-492.mat"
    ]
   },
   {
@@ -3007,16 +2132,11 @@
    "n_channels": 1,
    "duration_s": 464.8999877134783,
    "roundtrip_ok": true,
-   "sub": "sub-TJ049",
    "stem": "sub-TJ049_task-seizure_acq-clip_run-4",
    "kind": "clip",
-   "group": "WC_in:TJU-492",
    "seizure_label": "sz2",
    "channels": [
     "CSC15"
-   ],
-   "source": [
-    "WC_in_15TJU-492.mat"
    ]
   },
   {
@@ -3025,16 +2145,11 @@
    "n_channels": 1,
    "duration_s": 462.5999815702175,
    "roundtrip_ok": true,
-   "sub": "sub-TJ049",
    "stem": "sub-TJ049_task-seizure_acq-clip_run-5",
    "kind": "clip",
-   "group": "WC_in:TJU-492",
    "seizure_label": "sz2",
    "channels": [
     "CSC16"
-   ],
-   "source": [
-    "WC_in_16TJU-492.mat"
    ]
   },
   {
@@ -3043,16 +2158,11 @@
    "n_channels": 1,
    "duration_s": 470.0,
    "roundtrip_ok": true,
-   "sub": "sub-TJ049",
    "stem": "sub-TJ049_task-seizure_acq-clip_run-6",
    "kind": "clip",
-   "group": "WC_in:TJU-492",
    "seizure_label": "sz2",
    "channels": [
     "CSC19"
-   ],
-   "source": [
-    "WC_in_19TJU-492.mat"
    ]
   },
   {
@@ -3061,16 +2171,11 @@
    "n_channels": 1,
    "duration_s": 512.1999938567392,
    "roundtrip_ok": true,
-   "sub": "sub-TJ049",
    "stem": "sub-TJ049_task-seizure_acq-clip_run-7",
    "kind": "clip",
-   "group": "WC_in:TJU-492",
    "seizure_label": "sz2",
    "channels": [
     "CSC1"
-   ],
-   "source": [
-    "WC_in_1TJU-492.mat"
    ]
   },
   {
@@ -3079,16 +2184,11 @@
    "n_channels": 1,
    "duration_s": 462.2999754269566,
    "roundtrip_ok": true,
-   "sub": "sub-TJ049",
    "stem": "sub-TJ049_task-seizure_acq-clip_run-8",
    "kind": "clip",
-   "group": "WC_in:TJU-492",
    "seizure_label": "sz2",
    "channels": [
     "CSC22"
-   ],
-   "source": [
-    "WC_in_22TJU-492.mat"
    ]
   },
   {
@@ -3097,16 +2197,11 @@
    "n_channels": 1,
    "duration_s": 468.0,
    "roundtrip_ok": true,
-   "sub": "sub-TJ049",
    "stem": "sub-TJ049_task-seizure_acq-clip_run-9",
    "kind": "clip",
-   "group": "WC_in:TJU-492",
    "seizure_label": "sz2",
    "channels": [
     "CSC24"
-   ],
-   "source": [
-    "WC_in_24TJU-492.mat"
    ]
   },
   {
@@ -3115,16 +2210,11 @@
    "n_channels": 1,
    "duration_s": 475.0,
    "roundtrip_ok": true,
-   "sub": "sub-TJ049",
    "stem": "sub-TJ049_task-seizure_acq-clip_run-10",
    "kind": "clip",
-   "group": "WC_in:TJU-492",
    "seizure_label": "sz2",
    "channels": [
     "CSC26"
-   ],
-   "source": [
-    "WC_in_26TJU-492.mat"
    ]
   },
   {
@@ -3133,16 +2223,11 @@
    "n_channels": 1,
    "duration_s": 515.0,
    "roundtrip_ok": true,
-   "sub": "sub-TJ049",
    "stem": "sub-TJ049_task-seizure_acq-clip_run-11",
    "kind": "clip",
-   "group": "WC_in:TJU-492",
    "seizure_label": "sz2",
    "channels": [
     "CSC27"
-   ],
-   "source": [
-    "WC_in_27TJU-492.mat"
    ]
   },
   {
@@ -3151,16 +2236,11 @@
    "n_channels": 1,
    "duration_s": 515.0,
    "roundtrip_ok": true,
-   "sub": "sub-TJ049",
    "stem": "sub-TJ049_task-seizure_acq-clip_run-12",
    "kind": "clip",
-   "group": "WC_in:TJU-492",
    "seizure_label": "sz2",
    "channels": [
     "CSC28"
-   ],
-   "source": [
-    "WC_in_28TJU-492.mat"
    ]
   },
   {
@@ -3169,16 +2249,11 @@
    "n_channels": 1,
    "duration_s": 512.5,
    "roundtrip_ok": true,
-   "sub": "sub-TJ049",
    "stem": "sub-TJ049_task-seizure_acq-clip_run-13",
    "kind": "clip",
-   "group": "WC_in:TJU-492",
    "seizure_label": "sz2",
    "channels": [
     "CSC29"
-   ],
-   "source": [
-    "WC_in_29TJU-492.mat"
    ]
   },
   {
@@ -3187,16 +2262,11 @@
    "n_channels": 1,
    "duration_s": 513.0,
    "roundtrip_ok": true,
-   "sub": "sub-TJ049",
    "stem": "sub-TJ049_task-seizure_acq-clip_run-14",
    "kind": "clip",
-   "group": "WC_in:TJU-492",
    "seizure_label": "sz2",
    "channels": [
     "CSC30"
-   ],
-   "source": [
-    "WC_in_30TJU-492.mat"
    ]
   },
   {
@@ -3205,16 +2275,11 @@
    "n_channels": 1,
    "duration_s": 512.5,
    "roundtrip_ok": true,
-   "sub": "sub-TJ049",
    "stem": "sub-TJ049_task-seizure_acq-clip_run-15",
    "kind": "clip",
-   "group": "WC_in:TJU-492",
    "seizure_label": "sz2",
    "channels": [
     "CSC31"
-   ],
-   "source": [
-    "WC_in_31TJU-492.mat"
    ]
   },
   {
@@ -3223,16 +2288,11 @@
    "n_channels": 1,
    "duration_s": 491.6999938567392,
    "roundtrip_ok": true,
-   "sub": "sub-TJ049",
    "stem": "sub-TJ049_task-seizure_acq-clip_run-16",
    "kind": "clip",
-   "group": "WC_in:TJU-492",
    "seizure_label": "sz2",
    "channels": [
     "CSC32"
-   ],
-   "source": [
-    "WC_in_32TJU-492.mat"
    ]
   },
   {
@@ -3241,16 +2301,11 @@
    "n_channels": 1,
    "duration_s": 512.5999815702174,
    "roundtrip_ok": true,
-   "sub": "sub-TJ049",
    "stem": "sub-TJ049_task-seizure_acq-clip_run-17",
    "kind": "clip",
-   "group": "WC_in:TJU-492",
    "seizure_label": "sz2",
    "channels": [
     "CSC3"
-   ],
-   "source": [
-    "WC_in_3TJU-492.mat"
    ]
   },
   {
@@ -3259,16 +2314,11 @@
    "n_channels": 1,
    "duration_s": 511.1999938567392,
    "roundtrip_ok": true,
-   "sub": "sub-TJ049",
    "stem": "sub-TJ049_task-seizure_acq-clip_run-18",
    "kind": "clip",
-   "group": "WC_in:TJU-492",
    "seizure_label": "sz2",
    "channels": [
     "CSC4"
-   ],
-   "source": [
-    "WC_in_4TJU-492.mat"
    ]
   },
   {
@@ -3277,16 +2327,11 @@
    "n_channels": 1,
    "duration_s": 512.1999938567392,
    "roundtrip_ok": true,
-   "sub": "sub-TJ049",
    "stem": "sub-TJ049_task-seizure_acq-clip_run-19",
    "kind": "clip",
-   "group": "WC_in:TJU-492",
    "seizure_label": "sz2",
    "channels": [
     "CSC5"
-   ],
-   "source": [
-    "WC_in_5TJU-492.mat"
    ]
   },
   {
@@ -3295,16 +2340,11 @@
    "n_channels": 1,
    "duration_s": 465.8999877134783,
    "roundtrip_ok": true,
-   "sub": "sub-TJ049",
    "stem": "sub-TJ049_task-seizure_acq-clip_run-20",
    "kind": "clip",
-   "group": "WC_in:TJU-492",
    "seizure_label": "sz2",
    "channels": [
     "CSC9"
-   ],
-   "source": [
-    "WC_in_9TJU-492.mat"
    ]
   },
   {
@@ -3313,16 +2353,11 @@
    "n_channels": 1,
    "duration_s": 454.5999815702175,
    "roundtrip_ok": true,
-   "sub": "sub-TJ049",
    "stem": "sub-TJ049_task-seizure_acq-clip_run-21",
    "kind": "clip",
-   "group": "WC_in:TJU-492",
    "seizure_label": "sz2",
    "channels": [
     "CSC13"
-   ],
-   "source": [
-    "WC_in_13TJU-492.mat"
    ]
   },
   {
@@ -3331,16 +2366,11 @@
    "n_channels": 1,
    "duration_s": 462.0,
    "roundtrip_ok": true,
-   "sub": "sub-TJ049",
    "stem": "sub-TJ049_task-seizure_acq-clip_run-22",
    "kind": "clip",
-   "group": "WC_in:TJU-492",
    "seizure_label": "sz2",
    "channels": [
     "CSC10"
-   ],
-   "source": [
-    "WC_in_10TJU-492.mat"
    ]
   },
   {
@@ -3349,16 +2379,11 @@
    "n_channels": 1,
    "duration_s": 462.6999938567392,
    "roundtrip_ok": true,
-   "sub": "sub-TJ049",
    "stem": "sub-TJ049_task-seizure_acq-clip_run-23",
    "kind": "clip",
-   "group": "WC_in:TJU-492",
    "seizure_label": "sz2",
    "channels": [
     "CSC17"
-   ],
-   "source": [
-    "WC_in_17TJU-492.mat"
    ]
   },
   {
@@ -3367,16 +2392,11 @@
    "n_channels": 1,
    "duration_s": 317.3,
    "roundtrip_ok": true,
-   "sub": "sub-428",
    "stem": "sub-428_task-seizure_acq-clip_run-3",
    "kind": "clip",
-   "group": "WC_in:a428",
    "seizure_label": "a",
    "channels": [
     "CSC46"
-   ],
-   "source": [
-    "WC_in_46_a428.mat"
    ]
   },
   {
@@ -3385,16 +2405,11 @@
    "n_channels": 1,
    "duration_s": 318.0,
    "roundtrip_ok": true,
-   "sub": "sub-428",
    "stem": "sub-428_task-seizure_acq-clip_run-4",
    "kind": "clip",
-   "group": "WC_in:a428",
    "seizure_label": "a",
    "channels": [
     "CSC37"
-   ],
-   "source": [
-    "WC_in_37_a428.mat"
    ]
   },
   {
@@ -3403,18 +2418,12 @@
    "n_channels": 2,
    "duration_s": 318.2,
    "roundtrip_ok": true,
-   "sub": "sub-428",
    "stem": "sub-428_task-seizure_acq-clip_run-5",
    "kind": "clip",
-   "group": "WC_in:a428",
    "seizure_label": "a",
    "channels": [
     "CSC35",
     "CSC36"
-   ],
-   "source": [
-    "WC_in_35_a428.mat",
-    "WC_in_36_a428.mat"
    ]
   },
   {
@@ -3423,18 +2432,12 @@
    "n_channels": 2,
    "duration_s": 339.8,
    "roundtrip_ok": true,
-   "sub": "sub-428",
    "stem": "sub-428_task-seizure_acq-clip_run-6",
    "kind": "clip",
-   "group": "WC_in:b428",
    "seizure_label": "b",
    "channels": [
     "CSC46",
     "CSC48"
-   ],
-   "source": [
-    "WC_in_46_b428.mat",
-    "WC_in_48_b428.mat"
    ]
   },
   {
@@ -3443,22 +2446,14 @@
    "n_channels": 4,
    "duration_s": 341.6,
    "roundtrip_ok": true,
-   "sub": "sub-428",
    "stem": "sub-428_task-seizure_acq-clip_run-7",
    "kind": "clip",
-   "group": "WC_in:b428",
    "seizure_label": "b",
    "channels": [
     "CSC33",
     "CSC34",
     "CSC35",
     "CSC39"
-   ],
-   "source": [
-    "WC_in_33_b428.mat",
-    "WC_in_34_b428.mat",
-    "WC_in_35_b428.mat",
-    "WC_in_39_b428.mat"
    ]
   },
   {
@@ -3467,20 +2462,13 @@
    "n_channels": 3,
    "duration_s": 341.7,
    "roundtrip_ok": true,
-   "sub": "sub-428",
    "stem": "sub-428_task-seizure_acq-clip_run-8",
    "kind": "clip",
-   "group": "WC_in:b428",
    "seizure_label": "b",
    "channels": [
     "CSC36",
     "CSC37",
     "CSC40"
-   ],
-   "source": [
-    "WC_in_36_b428.mat",
-    "WC_in_37_b428.mat",
-    "WC_in_40_b428.mat"
    ]
   },
   {
@@ -3489,16 +2477,11 @@
    "n_channels": 1,
    "duration_s": 341.9,
    "roundtrip_ok": true,
-   "sub": "sub-428",
    "stem": "sub-428_task-seizure_acq-clip_run-9",
    "kind": "clip",
-   "group": "WC_in:b428",
    "seizure_label": "b",
    "channels": [
     "CSC38"
-   ],
-   "source": [
-    "WC_in_38_b428.mat"
    ]
   }
  ],
@@ -3636,70 +2619,6 @@
    "reason": "no sampling rate (no sr in file, Wave_clus output: None)"
   }
  ],
- "privacy_flags": [
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Fri Apr 13 15:30:53 2018",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Fri Apr 13 15:44:32 2018",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Fri Apr 13 15:55:36 2018",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Fri Apr 13 15:58:32 2018",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Fri Apr 13 17:15:26 2018",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Fri Jul 28 15:58:20 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Fri Jul 28 16:01:06 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Fri Jul 28 16:05:11 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Fri Jul 28 16:06:11 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Fri Jul 28 16:07:37 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Fri Jun  2 13:51:21 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Fri Jun  2 14:42:18 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Fri Jun  2 14:52:03 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Fri Jun  2 15:08:03 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Fri Jun 23 12:35:00 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Fri Jun 23 14:18:58 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Fri May 26 10:37:05 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Fri May 26 10:47:55 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Fri May 26 10:59:05 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Fri May 26 11:09:10 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Sat Apr 14 13:59:35 2018",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Sat Apr 14 15:01:20 2018",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Sat Apr 14 15:30:52 2018",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Sat Apr 14 15:34:37 2018",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Sat Jun  3 15:33:29 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Sat Jun  3 16:33:18 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Sun Jun  4 07:51:21 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Sun Jun  4 08:01:50 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Sun Jun  4 08:09:13 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Sun Jun  4 08:13:54 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Sun Jun 25 11:52:58 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Thu Jul  6 13:01:10 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Thu Jul  6 13:13:41 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Tue Jun 27 15:15:10 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Tue Jun 27 15:17:37 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Tue Jun 27 15:19:57 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Tue Jun 27 15:30:57 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Tue Jun 27 15:36:26 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Tue May 23 10:46:08 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Wed Jul  5 14:21:06 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Wed Jun 28 10:41:05 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Wed Jun 28 11:28:34 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Wed Jun 28 11:31:39 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Wed Jun 28 11:33:55 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Wed Jun 28 11:36:07 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Wed Jun 28 11:38:09 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Wed Jun 28 11:39:45 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Wed Jun 28 11:41:32 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Wed Jun 28 12:47:44 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Wed Jun 28 12:48:41 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Wed Jun 28 12:49:47 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Wed Jun 28 12:51:17 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Wed Jun 28 12:59:28 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Wed May 17 11:24:58 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Wed May 17 11:29:32 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Wed May 17 11:34:49 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Wed May 17 11:39:00 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Wed May 17 11:43:33 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Wed May 17 12:06:37 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Wed May 17 12:15:25 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Wed May 17 12:18:24 2017",
-  "__header__:MATLAB 5.0 MAT-file, Platform: GLNXA64, Created on: Wed May 17 12:20:07 2017"
- ],
  "group_sr": {
   "487wave_in": [
    40000.0
@@ -3739,314 +2658,5 @@
    30000.0
   ],
   "WC_in:newTJU-492": []
- },
- "sourcedata_policy": {
-  "converted_losslessly_not_copied": [
-   "487_038_LA1.mat",
-   "487_038_LA2.mat",
-   "487_038_LA3.mat",
-   "487_038_LA4.mat",
-   "487_038_LA5.mat",
-   "487_038_LA6.mat",
-   "487_038_LA7.mat",
-   "487_038_LA8.mat",
-   "487_038_LAH1.mat",
-   "487_038_LAH2.mat",
-   "487_038_LAH3.mat",
-   "487_038_LAH4.mat",
-   "487_038_LAH5.mat",
-   "487_038_LAH6.mat",
-   "487_044_LA1.mat",
-   "487_044_LA2.mat",
-   "487_044_LA3.mat",
-   "487_044_LA4.mat",
-   "487_044_LA5.mat",
-   "487_044_LA6.mat",
-   "487_044_LA7.mat",
-   "487_044_LA8.mat",
-   "487_044_LAH1.mat",
-   "487_044_LAH2.mat",
-   "487_044_LAH3.mat",
-   "487_044_LAH4.mat",
-   "487_044_LAH5.mat",
-   "487_044_LAH7.mat",
-   "487_044_LAH8.mat",
-   "487_044_LEC1.mat",
-   "487_044_LEC2.mat",
-   "487_044_LEC3.mat",
-   "487_044_LEC4.mat",
-   "487_044_LEC5.mat",
-   "487_044_LEC6.mat",
-   "487_044_LEC7.mat",
-   "487_044_LEC8.mat",
-   "487wave_in_LAH1.mat",
-   "487wave_in_LEC2.mat",
-   "487wave_in_LEC3.mat",
-   "487wave_in_LEC4.mat",
-   "487wave_in_LEC5.mat",
-   "487wave_in_LEC6.mat",
-   "487wave_in_LEC7.mat",
-   "487wave_in_LEC8.mat",
-   "488_010_RA1.mat",
-   "488_010_RA2.mat",
-   "488_010_RA4.mat",
-   "488_010_REC1.mat",
-   "488_010_REC2.mat",
-   "488_010_REC3.mat",
-   "488_010_REC5.mat",
-   "488_010_REC6.mat",
-   "488_010_REC7.mat",
-   "488_010_REC8.mat",
-   "488wave_in_LPGH1.mat",
-   "488wave_in_LPGH4.mat",
-   "488wave_in_LPGH5.mat",
-   "488wave_in_LPGH6.mat",
-   "488wave_in_LPGH7.mat",
-   "488wave_in_LTP3.mat",
-   "488wave_in_LTP4.mat",
-   "488wave_in_LTP5.mat",
-   "488wave_in_LTP7.mat",
-   "488wave_in_LTP8.mat",
-   "488wave_in_RA1.mat",
-   "488wave_in_RA2.mat",
-   "488wave_in_RA4.mat",
-   "488wave_in_REC1.mat",
-   "488wave_in_REC2.mat",
-   "488wave_in_REC3.mat",
-   "488wave_in_REC4.mat",
-   "488wave_in_REC5.mat",
-   "488wave_in_REC6.mat",
-   "489_000_LA2.mat",
-   "489_000_LA3.mat",
-   "489_000_LA4.mat",
-   "489_000_LA5.mat",
-   "489_000_LA6.mat",
-   "489_000_LEC1.mat",
-   "489_000_LEC3.mat",
-   "489_030_LA1.mat",
-   "489_030_LA2.mat",
-   "489_030_LEC1.mat",
-   "489_030_LEC2.mat",
-   "489_030_LEC3.mat",
-   "489_030_LEC4.mat",
-   "489_030_LEC6.mat",
-   "489_030_LEC7.mat",
-   "489_030_LEC8.mat",
-   "489_030_LMH2.mat",
-   "489_030_LMH3.mat",
-   "489_030_LMH4.mat",
-   "489_030_LMH7.mat",
-   "489_030_LMH8.mat",
-   "489_2wave_in_LEC2.mat",
-   "489_2wave_in_LEC4.mat",
-   "489_2wave_in_LEC5.mat",
-   "489_2wave_in_LSTG1.mat",
-   "489_2wave_in_LSTG2.mat",
-   "489_2wave_in_LSTG3.mat",
-   "489_2wave_in_LSTG5.mat",
-   "489_2wave_in_LSTG6.mat",
-   "489_2wave_in_LSTG7.mat",
-   "489_2wave_in_LSTG8.mat",
-   "489_2wave_in_RAH2.mat",
-   "489_2wave_in_RAH3.mat",
-   "489_2wave_in_RAH4.mat",
-   "489_2wave_in_RAH6.mat",
-   "489wave_in_LA1.mat",
-   "489wave_in_LA2.mat",
-   "489wave_in_LA3.mat",
-   "489wave_in_LA4.mat",
-   "489wave_in_LA5.mat",
-   "489wave_in_LA6.mat",
-   "489wave_in_LA8.mat",
-   "489wave_in_LEC1.mat",
-   "489wave_in_LEC2.mat",
-   "489wave_in_LEC3.mat",
-   "489wave_in_LEC4.mat",
-   "489wave_in_LEC6.mat",
-   "489wave_in_LEC7.mat",
-   "489wave_in_LEC8.mat",
-   "489wave_in_LMH2.mat",
-   "489wave_in_LMH3.mat",
-   "489wave_in_LMH4.mat",
-   "489wave_in_LMH7.mat",
-   "489wave_in_LMH8.mat",
-   "489wave_in_LPGH4.mat",
-   "489wave_in_RAH1.mat",
-   "489wave_in_RAH2.mat",
-   "489wave_in_RAH4.mat",
-   "489wave_in_RAH5.mat",
-   "489wave_in_RAH6.mat",
-   "489wave_in_RAH7.mat",
-   "489wave_in_RAH8.mat",
-   "WC_in2462_2.mat",
-   "WC_in3462_2.mat",
-   "WC_in41462_2.mat",
-   "WC_in42462_2.mat",
-   "WC_in43462_2.mat",
-   "WC_in44462_2.mat",
-   "WC_in45462_2.mat",
-   "WC_in46462_2.mat",
-   "WC_in47462_2.mat",
-   "WC_in48462_2.mat",
-   "WC_in53462_2.mat",
-   "WC_in59462_2.mat",
-   "WC_in61462_2.mat",
-   "WC_in62462_2.mat",
-   "WC_in63462_2.mat",
-   "WC_in64462_2.mat",
-   "WC_in65462_2.mat",
-   "WC_in_10439.mat",
-   "WC_in_104462.mat",
-   "WC_in_10462_2.mat",
-   "WC_in_105462.mat",
-   "WC_in_106462.mat",
-   "WC_in_107462.mat",
-   "WC_in_108462.mat",
-   "WC_in_109462.mat",
-   "WC_in_10TJU-492.mat",
-   "WC_in_111462.mat",
-   "WC_in_113462.mat",
-   "WC_in_11439.mat",
-   "WC_in_114462.mat",
-   "WC_in_11462_2.mat",
-   "WC_in_115462.mat",
-   "WC_in_116462.mat",
-   "WC_in_117462.mat",
-   "WC_in_118462.mat",
-   "WC_in_119462.mat",
-   "WC_in_11TJU-492.mat",
-   "WC_in_120462.mat",
-   "WC_in_12439.mat",
-   "WC_in_12462_2.mat",
-   "WC_in_12TJU-492.mat",
-   "WC_in_13439.mat",
-   "WC_in_13462_2.mat",
-   "WC_in_13TJU-492.mat",
-   "WC_in_14439.mat",
-   "WC_in_14462_2.mat",
-   "WC_in_14TJU-492.mat",
-   "WC_in_15439.mat",
-   "WC_in_15462_2.mat",
-   "WC_in_15TJU-492.mat",
-   "WC_in_16439.mat",
-   "WC_in_16462_2.mat",
-   "WC_in_16TJU-492.mat",
-   "WC_in_17462_2.mat",
-   "WC_in_17TJU-492.mat",
-   "WC_in_18462_2.mat",
-   "WC_in_19TJU-492.mat",
-   "WC_in_1TJU-492.mat",
-   "WC_in_21461.mat",
-   "WC_in_22462_2.mat",
-   "WC_in_22TJU-492.mat",
-   "WC_in_23462_2.mat",
-   "WC_in_24462_2.mat",
-   "WC_in_24TJU-492.mat",
-   "WC_in_25462_2.mat",
-   "WC_in_26462_2.mat",
-   "WC_in_26TJU-492.mat",
-   "WC_in_27439.mat",
-   "WC_in_27462_2.mat",
-   "WC_in_27TJU-492.mat",
-   "WC_in_28462_2.mat",
-   "WC_in_28TJU-492.mat",
-   "WC_in_29462_2.mat",
-   "WC_in_29TJU-492.mat",
-   "WC_in_30462_2.mat",
-   "WC_in_30TJU-492.mat",
-   "WC_in_31462_2.mat",
-   "WC_in_31TJU-492.mat",
-   "WC_in_32439.mat",
-   "WC_in_32462_2.mat",
-   "WC_in_32TJU-492.mat",
-   "WC_in_33462_2.mat",
-   "WC_in_33_b428.mat",
-   "WC_in_3439.mat",
-   "WC_in_34461.mat",
-   "WC_in_34_b428.mat",
-   "WC_in_35461.mat",
-   "WC_in_35_a428.mat",
-   "WC_in_35_b428.mat",
-   "WC_in_36461.mat",
-   "WC_in_36_a428.mat",
-   "WC_in_36_b428.mat",
-   "WC_in_37461.mat",
-   "WC_in_37_a428.mat",
-   "WC_in_37_b428.mat",
-   "WC_in_38461.mat",
-   "WC_in_38_b428.mat",
-   "WC_in_39461.mat",
-   "WC_in_39_b428.mat",
-   "WC_in_3TJU-492.mat",
-   "WC_in_40461.mat",
-   "WC_in_40_b428.mat",
-   "WC_in_41428.mat",
-   "WC_in_41461.mat",
-   "WC_in_42461.mat",
-   "WC_in_43428.mat",
-   "WC_in_43461.mat",
-   "WC_in_4462_2.mat",
-   "WC_in_45428.mat",
-   "WC_in_45461.mat",
-   "WC_in_46_a428.mat",
-   "WC_in_46_b428.mat",
-   "WC_in_48461.mat",
-   "WC_in_48_b428.mat",
-   "WC_in_49439.mat",
-   "WC_in_49461.mat",
-   "WC_in_4TJU-492.mat",
-   "WC_in_50461.mat",
-   "WC_in_51461.mat",
-   "WC_in_52461.mat",
-   "WC_in_53461.mat",
-   "WC_in_54461.mat",
-   "WC_in_5462_2.mat",
-   "WC_in_55461.mat",
-   "WC_in_56461.mat",
-   "WC_in_57461.mat",
-   "WC_in_58461.mat",
-   "WC_in_59461.mat",
-   "WC_in_5TJU-492.mat",
-   "WC_in_60461.mat",
-   "WC_in_62461.mat",
-   "WC_in_63461.mat",
-   "WC_in_6439.mat",
-   "WC_in_64461.mat",
-   "WC_in_6462_2.mat",
-   "WC_in_7439.mat",
-   "WC_in_7462_2.mat",
-   "WC_in_80462.mat",
-   "WC_in_81462.mat",
-   "WC_in_82462.mat",
-   "WC_in_8462_2.mat",
-   "WC_in_88462.mat",
-   "WC_in_97462.mat",
-   "WC_in_98462.mat",
-   "WC_in_9TJU-492.mat"
-  ],
-  "exact_copies_not_copied": [
-   "487wave_in_LA1.mat",
-   "487wave_in_LA2.mat",
-   "487wave_in_LA3.mat",
-   "487wave_in_LA4.mat",
-   "487wave_in_LA5.mat",
-   "487wave_in_LA6.mat",
-   "487wave_in_LA7.mat",
-   "487wave_in_LA8.mat",
-   "487wave_in_LAH2.mat",
-   "487wave_in_LAH3.mat",
-   "487wave_in_LAH6.mat",
-   "489_2wave_in_LA2.mat",
-   "489_2wave_in_LA3.mat",
-   "489_2wave_in_LA4.mat",
-   "489_2wave_in_LA5.mat",
-   "489_2wave_in_LA6.mat",
-   "489_2wave_in_LEC1.mat",
-   "489_2wave_in_LEC3.mat"
-  ],
-  "unit_databases_left_on_zenodo": [
-   "DBfinal.mat",
-   "db2.mat"
-  ]
  }
 }

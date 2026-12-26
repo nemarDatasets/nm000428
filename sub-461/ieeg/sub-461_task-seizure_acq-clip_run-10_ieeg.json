@@ -2,8 +2,8 @@
   "TaskName": "seizure",
   "TaskDescription": "Spontaneous low-voltage fast (LVF) onset seizure recorded during intracranial monitoring for epilepsy surgery evaluation; seizure clip used for spike sorting.",
   "Instructions": "n/a",
-  "InstitutionName": "University of California, Los Angeles (UCLA) or Thomas Jefferson University (TJU); see README",
-  "Manufacturer": "Neuralynx (UCLA: Atlas system, 40 kS/s per the article); see README",
+  "InstitutionName": "University of California, Los Angeles",
+  "Manufacturer": "n/a",
   "PowerLineFrequency": 60,
   "SoftwareFilters": "n/a",
   "HardwareFilters": {
@@ -11,11 +11,11 @@
       "Description": "wide bandwidth 0.001-8 kHz (Atlas) or 0.001-6 kHz (Cheetah / NeuroPort) per the article; per-recording settings not released"
     }
   },
-  "iEEGReference": "n/a (not stated in the release or the article)",
+  "iEEGReference": "n/a",
   "iEEGPlacementScheme": "Behnke-Fried combined macro-/micro-depth electrodes in mesial temporal structures (article); microelectrode (microwire) LFP channels only",
-  "iEEGElectrodeGroups": "Channel label prefix = depth electrode (e.g. LA, LAH, LEC); trailing number = microwire on that electrode",
+  "iEEGElectrodeGroups": "CSC labels indicate numbered channels. Electrode group assignments are unavailable.",
   "ElectricalStimulation": false,
-  "RecordingDescription": "Wave_clus input clip(s) of a spontaneous LVF-onset seizure; release group 'WC_in:461' (seizure label from file names: sz).",
+  "RecordingDescription": "Wave_clus input clip of a spontaneous LVF-onset seizure.",
   "SamplingFrequency": 30000.0,
   "RecordingDuration": 329.2,
   "RecordingType": "continuous",

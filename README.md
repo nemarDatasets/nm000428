@@ -39,3 +39,7 @@ The article reports that some ictal recordings are also available through the IE
 [The article's Methods](https://pmc.ncbi.nlm.nih.gov/articles/PMC6814155/) state the following.
 
 > The study was independently approved by the institutional review boards of UCLA and TJU, and all patients provided informed consent before participating in this research.
+
+## Quality control
+
+The [NeuralReport summary](derivatives/neuralreport/summary.json) covers all 184 recordings. The [HTML report](derivatives/neuralreport/report.html) uses the light tier with up to three participants. Interpret amplitudes in light of the calibration limits above.

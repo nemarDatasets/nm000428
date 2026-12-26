@@ -2,6 +2,10 @@
 
 This raw BIDS iEEG dataset contains microelectrode local field potentials from 8 participants with medically refractory temporal lobe epilepsy. The 184 BrainVision recordings cover spontaneous seizures with low-voltage fast (LVF) onset. They total 34.68 recording hours when summed across runs. Some clips cover simultaneous activity on different channels, so this sum exceeds the time under observation.
 
+## File layout
+
+Each participant directory contains a scan table and an `ieeg` directory. Each run has BrainVision signal, header and marker files, an iEEG JSON sidecar and a channel table. Electrode and coordinate system files apply across runs.
+
 ## Source
 
 [Zenodo record 1245217](https://zenodo.org/records/1245217), DOI [10.5281/zenodo.1245217](https://doi.org/10.5281/zenodo.1245217), published 2017-07-29 under CC-BY-4.0. Cite the dataset by Bahareh Elahian and colleagues and the accompanying [Elahian et al. article](https://doi.org/10.1002/ana.25325), *Low-voltage fast seizures in humans begin with increased interneuron firing*, Annals of Neurology 84, 588–600 (2018).

@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Spontaneous Low-Voltage Fast Onset Seizures In Human Mesial Temporal Lobe Epilepsy Are Caused By Specific Inhibitory/Excitatory Imbalance",
-  "description": "Raw BIDS iEEG dataset of microelectrode local field potentials from 8 participants with medically refractory mesial temporal lobe epilepsy, covering spontaneous seizures with low-voltage fast (LVF) onset. It contains 184 BrainVision recordings (about 34.7 hours summed across runs), including long peri-ictal recordings and Wave_clus input clips recorded with Behnke-Fried depth electrodes. The data support investigation of interneuron and excitatory firing imbalance at seizure onset.",
-  "methods_description": "Microelectrode recordings were acquired with Behnke-Fried depth electrodes using Neuralynx Atlas, Neuralynx Cheetah and Blackrock NeuroPort systems at 30000, 32556 or 40000 Hz. Per-channel MATLAB vectors from the original Zenodo deposit were repackaged as multiplexed BrainVision files with BIDS sidecars. Calibration resolution was inferred from the source data where possible. LVF windows from the unit database were converted into event tables.",
+  "description": "Raw BIDS iEEG dataset of microelectrode local field potential recordings from 8 patients with medically refractory mesial temporal lobe epilepsy, covering spontaneous seizures with low-voltage fast (LVF) onset. It contains 184 BrainVision recordings (about 34.7 hours summed across runs), including long peri-ictal recordings and shorter clips used for spike sorting. The data support investigation of interneuron and excitatory activity at seizure onset in human epilepsy.",
+  "methods_description": "Recordings were acquired with Behnke-Fried depth electrodes using Neuralynx (Atlas, Cheetah) and Blackrock NeuroPort systems at 30000, 32556 or 40000 Hz. Per-channel MATLAB vectors from the Zenodo deposit were repackaged as multiplexed BrainVision files with BIDS sidecars, channel tables and LVF event windows derived from the unit database. No resampling or filtering was applied during conversion.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -40,12 +40,12 @@
       "term": "local field potential"
     },
     {
-      "term": "interneurons"
+      "term": "Interneurons",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007395"
     },
     {
-      "term": "Seizures",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012640"
+      "term": "single units"
     }
   ],
   "related_identifiers": [
@@ -111,5 +111,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "0bb09e393dc25ca8164f83e6295374d4a31f2b4df5f8d0f0355547d48787bb4b"
+  "source_hash": "f0993c353a19f4d3680c1f17e6c89d5fa378332fd94da87f5c21e31b957907ed"
 }

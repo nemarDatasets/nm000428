@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Spontaneous Low-Voltage Fast Onset Seizures In Human Mesial Temporal Lobe Epilepsy Are Caused By Specific Inhibitory/Excitatory Imbalance",
-  "description": "Raw BIDS iEEG dataset of microelectrode local field potential recordings from 8 patients with medically refractory mesial temporal lobe epilepsy, covering spontaneous seizures with low-voltage fast (LVF) onset. It contains 184 BrainVision recordings (about 34.7 hours summed across runs), including long peri-ictal recordings and shorter clips used for spike sorting. The data support investigation of interneuron and excitatory activity at seizure onset in human epilepsy.",
-  "methods_description": "Recordings were acquired with Behnke-Fried depth electrodes using Neuralynx (Atlas, Cheetah) and Blackrock NeuroPort systems at 30000, 32556 or 40000 Hz. Per-channel MATLAB vectors from the Zenodo deposit were repackaged as multiplexed BrainVision files with BIDS sidecars, channel tables and LVF event windows derived from the unit database. No resampling or filtering was applied during conversion.",
+  "description": "This iEEG dataset contains microelectrode local field potential recordings from 8 patients with medically refractory mesial temporal lobe epilepsy, covering spontaneous seizures with low-voltage fast (LVF) onset. It comprises 184 BrainVision recordings (about 34.7 hours summed across runs) from Behnke-Fried depth electrodes, including long peri-ictal recordings and shorter clips used for spike sorting. The data support investigation of interneuron and excitatory firing at seizure onset and are a BIDS repackaging of a Zenodo deposit.",
+  "methods_description": "Microelectrode recordings were acquired with Behnke-Fried depth electrodes using Neuralynx and Blackrock systems at 30000, 32556 or 40000 Hz. The MATLAB channel vectors were repackaged as multiplexed BrainVision files with BIDS iEEG sidecars, channel tables and LVF event windows, without resampling or filtering. Calibration was inferred from source grids and overlapping samples where possible.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,13 +25,15 @@
       "term": "iEEG"
     },
     {
-      "term": "epilepsy"
-    },
-    {
-      "term": "mesial temporal lobe epilepsy"
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     },
     {
       "term": "low-voltage fast seizure onset"
+    },
+    {
+      "term": "mesial temporal lobe epilepsy"
     },
     {
       "term": "microelectrode"
@@ -40,12 +42,7 @@
       "term": "local field potential"
     },
     {
-      "term": "Interneurons",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007395"
-    },
-    {
-      "term": "single units"
+      "term": "interneurons"
     }
   ],
   "related_identifiers": [
@@ -98,7 +95,7 @@
     "ieeg"
   ],
   "sizes": [
-    "37.79 GB (437 files)"
+    "37.79 GB (369 files)"
   ],
   "formats": [
     ".eeg",
@@ -111,5 +108,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "f0993c353a19f4d3680c1f17e6c89d5fa378332fd94da87f5c21e31b957907ed"
+  "source_hash": "1fba3613a1983a2d4a1d9e6ee8f126d54ea06b9d7597f82f208988539069b14c"
 }

@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000428-blue)](https://doi.org/10.82901/nemar.nm000428)
+
 # Spontaneous Low-Voltage Fast Onset Seizures In Human Mesial Temporal Lobe Epilepsy Are Caused By Specific Inhibitory/Excitatory Imbalance
 
 This raw BIDS iEEG dataset contains microelectrode local field potentials from 8 participants with medically refractory temporal lobe epilepsy. The 184 BrainVision recordings cover spontaneous seizures with low-voltage fast (LVF) onset. They total 34.68 recording hours when summed across runs. Some clips cover simultaneous activity on different channels, so this sum exceeds the time under observation.

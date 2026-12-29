@@ -56,5 +56,6 @@
       "Description": "Repackaged per-channel MATLAB vectors as multiplexed BrainVision samples. The README documents calibration and channel grouping."
     }
   ],
-  "Version": "1.0.14"
+  "Version": "1.0.14",
+  "DatasetDOI": "10.82901/nemar.nm000428"
 }
